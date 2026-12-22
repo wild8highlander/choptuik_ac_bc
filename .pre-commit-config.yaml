@@ -22,7 +22,7 @@ repos:
       - id: mypy
         name: MyPy type check
         args: [--ignore-missing-imports, --no-error-summary]
-        files: ^python/src/
+        files: ^code/python/src/
 
   # ── Pre-commit hooks: misc quality checks ──────────────────
   - repo: https://github.com/pre-commit/pre-commit-hooks

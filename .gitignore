@@ -77,6 +77,9 @@ Thumbs.db
 *.fls
 *.synctex.gz
 
+# MkDocs build output
+docs/docs-site/site/
+
 # Coverage
 coverage.xml
 .coverage

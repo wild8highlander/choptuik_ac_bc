@@ -160,7 +160,9 @@ plugins:
   - mkdocstrings:             # Auto-generate API docs from docstrings
       handlers:
         python:
-          paths: [../python]
+          # Package sources live at code/python (restructured 2026-12):
+          # from docs/docs-site/ that is ../../code/python.
+          paths: [../../code/python]
           options:
             docstring_style: google
             docstring_options:

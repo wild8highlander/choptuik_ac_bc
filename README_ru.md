@@ -13,21 +13,21 @@
 через критический гравитационный коллапс Хоптюка, решённый *напрямую* из уравнений Эйнштейна —
 к термодинамике чёрных дыр (мост «Коллапс–Хокинг») и конфайнменту кварков (мост «Кварк–Хокинг»).
 
-**Автор и мейнтейнер:** Исхак Хамзатович Исаев — GitHub [@wild8highlander](https://github.com/wild8highlander) ·
-ORCID [0009-0003-7299-0701](https://orcid.org/0009-0003-7299-0701) · Нальчик, КБР *(единственный автор всех материалов)*
+**Автор и мейнтейнер:** Исхак Хамзатович Исаев — GitHub [@wild8highlander](https://github.com/wild8highlanderNone) ·
+ORCID [0009-0003-7299-0701](https://orcid.org/0009-0003-7299-0701None) · Нальчик, КБР *(единственный автор всех материалов)*
 
 ## Стена бейджей
 
 **Стек и рантайм**
 
 [![License: Isaev Proprietary](https://img.shields.io/badge/License-Isaev%20Proprietary-red.svg)](LICENSE)
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10+-blue.svg?logo=python&logoColor=white)](python/)
-[![Julia 1.9+](https://img.shields.io/badge/Julia-1.9+-955880.svg?logo=julia)](julia/)
-[![Java 17+](https://img.shields.io/badge/Java-17+-orange.svg?logo=openjdk)](java-webapp/)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10+-blue.svg?logo=python&logoColor=white)](code/python/)
+[![Julia 1.9+](https://img.shields.io/badge/Julia-1.9+-955880.svg?logo=julia)](code/julia/)
+[![Java 17+](https://img.shields.io/badge/Java-17+-orange.svg?logo=openjdk)](code/java-webapp/)
 [![Next.js 15 · 16](https://img.shields.io/badge/Next.js-15%20·%2016-black.svg?logo=next.js)](Interactive%20Viz/)
 [![TypeScript 5](https://img.shields.io/badge/TypeScript-5-3178C6.svg?logo=typescript&logoColor=white)](code/web/)
 [![React 19](https://img.shields.io/badge/React-19-61DAFB.svg?logo=react&logoColor=white)](Interactive%20Viz/)
-[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3-6DB33F.svg?logo=spring&logoColor=white)](java-webapp/)
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3-6DB33F.svg?logo=spring&logoColor=white)](code/java-webapp/)
 [![Docker](https://img.shields.io/badge/Docker-ready-2496ED.svg?logo=docker&logoColor=white)](docker/)
 [![Lean 4 + Mathlib](https://img.shields.io/badge/Lean%204-Mathlib-6b2c8f.svg?logo=lean&logoColor=white)](QHB/monolith/lean/)
 [![SymPy](https://img.shields.io/badge/SymPy-symbolic-3B5526.svg?logo=python&logoColor=white)](Einstein%20Direct/)
@@ -35,13 +35,13 @@ ORCID [0009-0003-7299-0701](https://orcid.org/0009-0003-7299-0701) · Нальч
 
 **Ворота качества**
 
-[![CI](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/ci.yml/badge.svg)](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/ci.yml)
-[![Lint](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/lint.yml/badge.svg)](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/lint.yml)
-[![Docs](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/pages.yml/badge.svg)](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/pages.yml)
-[![Periodic verify](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/periodic-verify.yml/badge.svg)](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/periodic-verify.yml)
+[![CI](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/ci.yml/badge.svgNone)](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/ci.yml)
+[![Lint](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/lint.yml/badge.svgNone)](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/lint.yml)
+[![Docs](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/pages.yml/badge.svgNone)](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/pages.yml)
+[![Periodic verify](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/periodic-verify.yml/badge.svgNone)](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/periodic-verify.yml)
 [![Pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit&logoColor=white)](.pre-commit-config.yaml)
-[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](python/pyproject.toml)
-[![Black](https://img.shields.io/badge/code%20style-black-000000.svg?logo=python&logoColor=white)](python/pyproject.toml)
+[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](code/python/pyproject.toml)
+[![Black](https://img.shields.io/badge/code%20style-black-000000.svg?logo=python&logoColor=white)](code/python/pyproject.toml)
 [![Codecov](https://img.shields.io/badge/Coverage-Codecov-f39f37?logo=codecov)](https://codecov.io/gh/wild8highlander/choptuik_ac_bc)
 [![Security](https://img.shields.io/badge/Security-OpenSSF%20Scorecard-yellow.svg)](https://securityscorecards.dev/viewer/?uri=github.com/wild8highlander/choptuik_ac_bc)
 [![Link check](https://img.shields.io/badge/links-markdown--link--check-blueviolet)](.github/workflows/link-check.yml)
@@ -51,15 +51,15 @@ ORCID [0009-0003-7299-0701](https://orcid.org/0009-0003-7299-0701) · Нальч
 [![Tests: ED](https://img.shields.io/badge/Tests%20ED-58%2F58%20%2B10-brightgreen.svg)](Einstein%20Direct/tests/)
 [![Tests: CHB](https://img.shields.io/badge/Tests%20CHB-63%2F63-brightgreen.svg)](Collapse%20Hawking%20Bridge/tests/)
 [![Tests: QHB](https://img.shields.io/badge/Tests%20QHB-154%20collected-brightgreen.svg)](QHB/tests/)
-[![Tests: monograph](https://img.shields.io/badge/Tests%20monograph-78%2F78-brightgreen.svg)](python/tests/)
-[![Julia testsets](https://img.shields.io/badge/Julia-16%20testsets-955880.svg?logo=julia)](julia/test/runtests.jl)
+[![Tests: monograph](https://img.shields.io/badge/Tests%20monograph-78%2F78-brightgreen.svg)](code/python/tests/)
+[![Julia testsets](https://img.shields.io/badge/Julia-16%20testsets-955880.svg?logo=julia)](code/julia/test/runtests.jl)
 [![Lean kernels](https://img.shields.io/badge/Lean-18%20closed-6b2c8f.svg?logo=lean&logoColor=white)](QHB/monolith/lean/)
 [![JSON verdicts](https://img.shields.io/badge/JSON%20verdicts-94-4c8bf5.svg)](Einstein%20Direct/results/)
 [![Reproducibility](https://img.shields.io/badge/rebuild-byte%20identical-success.svg)](QHB/data/rebuild_hashes.json)
 
 **Идентичность и сообщество**
 
-[![DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.15152720-blue.svg?logo=zenodo)](https://doi.org/10.5281/zenodo.15152720)
+[![DOI](https://img.shields.io/badge/Zenodo-%D0%B4%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%20%D0%BE%D0%B6%D0%B8%D0%B4%D0%B0%D0%B5%D1%82%D1%81%D1%8F-informational.svg?logo=zenodo)](https://zenodo.org/uploads/new)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--7299--0701-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-7299-0701)
 [![GitHub release](https://img.shields.io/github/v/release/wild8highlander/choptuik_ac_bc?logo=github)](https://github.com/wild8highlander/choptuik_ac_bc/releases)
 [![Release workflow](https://img.shields.io/badge/Release-sigstore%20signed-3F51B5.svg?logo=sigstore&logoColor=white)](.github/workflows/release.yml)
@@ -72,8 +72,8 @@ ORCID [0009-0003-7299-0701](https://orcid.org/0009-0003-7299-0701) · Нальч
 
 ---
 
-> 🇷🇺 **Язык:** этот README — на русском. English edition: [`README.md`](README.md) ·
-> Русские зеркала внутри пакетов: [`Collapse Hawking Bridge/README.ru.md`](Collapse%20Hawking%20Bridge/README.ru.md) · [`QHB/README.ru.md`](QHB/README.ru.md)
+> 🇷🇺 **Язык:** этот README — на русском. English edition: [`README.md`](README.mdNone) ·
+> Русские зеркала внутри пакетов: [`Collapse Hawking Bridge/README.ru.md`](Collapse%20Hawking%20Bridge/README.ru.mdNone) · [`QHB/README.ru.md`](QHB/README.ru.mdNone)
 
 > [!IMPORTANT]
 > **Дисциплина репозитория — одно правило, применяемое везде:**
@@ -90,36 +90,36 @@ ORCID [0009-0003-7299-0701](https://orcid.org/0009-0003-7299-0701) · Нальч
 
 ## Оглавление
 
-- [Репозиторий в числах](#репозиторий-в-числах)
-- [Карта репозитория](#карта-репозитория)
-- [Научная программа за 60 секунд](#научная-программа-за-60-секунд)
-- [Интеллект-карта репозитория](#интеллект-карта-репозитория)
-- [Хронология программы](#хронология-программы)
-- [★ Три поправки и их универсальность](#-три-поправки-и-их-универсальность)
-- [Программа I — Монография спинорных поправок: четыре реализации](#программа-i--монография-спинорных-поправок-четыре-реализации)
-- [Программа II — Einstein Direct: лаборатория прямого решения](#программа-ii--einstein-direct-лаборатория-прямого-решения)
-- [Программа III — theorems12: двадцать теорем-монографий](#программа-iii--theorems12-двадцать-теорем-монографий)
-- [Программа IV — Collapse Hawking Bridge](#программа-iv--collapse-hawking-bridge-v210)
-- [Программа V — QHB: Quark–Hawking Bridge](#программа-v--qhb-quarkhawking-bridge-v230)
-- [Программа VI — QCD Bridge Suite (Strong CP)](#программа-vi--qcd-bridge-suite-strong-cp)
-- [Программа VII — dsi_lab · VIII — audit_transfer](#программа-vii--dsi_lab--viii--audit_transfer)
-- [Галерея фигур](#галерея-фигур)
-- [Монографии и публикации — полный реестр](#монографии-и-публикации--полный-реестр)
-- [Документация: сайт, досье верификации, ноутбук](#документация-сайт-досье-верификации-ноутбук)
-- [Инфраструктура: CI/CD, Docker, Dev Container, Makefile](#инфраструктура-cicd-docker-dev-container-makefile)
-- [Архитектура конвейеров](#архитектура-конвейеров)
-- [Форматы отчётов и выводов](#форматы-отчётов-и-выводов)
-- [Структура проекта](#структура-проекта)
-- [Межъязыковая матрица близнецов](#межъязыковая-матрица)
-- [FAQ](#faq)
-- [Глоссарий терминов программы](#глоссарий)
-- [Все анимации репозитория](#анимации-все)
-- [Быстрый старт](#быстрый-старт)
-- [Индекс воспроизведения: каждое число → команда → JSON](#индекс-воспроизведения-каждое-число--команда--json)
-- [Реестр честности: доказано / подтверждено / отвергнуто / отозвано](#реестр-честности-доказано--подтверждено--отвергнуто--отозвано)
-- [Дорожная карта](#дорожная-карта)
-- [Функции GitHub этого репозитория](#функции-github-этого-репозитория)
-- [Цитирование](#цитирование) · [Автор](#автор) · [Лицензия](#лицензия) · [Благодарности](#благодарности)
+- [Репозиторий в числах](#репозиторий-в-числахNone)
+- [Карта репозитория](#карта-репозиторияNone)
+- [Научная программа за 60 секунд](#научная-программа-за-60-секундNone)
+- [Интеллект-карта репозитория](#интеллект-карта-репозиторияNone)
+- [Хронология программы](#хронология-программыNone)
+- [★ Три поправки и их универсальность](#-три-поправки-и-их-универсальностьNone)
+- [Программа I — Монография спинорных поправок: четыре реализации](#программа-i--монография-спинорных-поправок-четыре-реализацииNone)
+- [Программа II — Einstein Direct: лаборатория прямого решения](#программа-ii--einstein-direct-лаборатория-прямого-решенияNone)
+- [Программа III — theorems12: двадцать теорем-монографий](#программа-iii--theorems12-двадцать-теорем-монографийNone)
+- [Программа IV — Collapse Hawking Bridge](#программа-iv--collapse-hawking-bridge-v210None)
+- [Программа V — QHB: Quark–Hawking Bridge](#программа-v--qhb-quarkhawking-bridge-v230None)
+- [Программа VI — QCD Bridge Suite (Strong CP)](#программа-vi--qcd-bridge-suite-strong-cpNone)
+- [Программа VII — dsi_lab · VIII — audit_transfer](#программа-vii--dsi_lab--viii--audit_transferNone)
+- [Галерея фигур](#галерея-фигурNone)
+- [Монографии и публикации — полный реестр](#монографии-и-публикации--полный-реестрNone)
+- [Документация: сайт, досье верификации, ноутбук](#документация-сайт-досье-верификации-ноутбукNone)
+- [Инфраструктура: CI/CD, Docker, Dev Container, Makefile](#инфраструктура-cicd-docker-dev-container-makefileNone)
+- [Архитектура конвейеров](#архитектура-конвейеровNone)
+- [Форматы отчётов и выводов](#форматы-отчётов-и-выводовNone)
+- [Структура проекта](#структура-проектаNone)
+- [Межъязыковая матрица близнецов](#межъязыковая-матрицаNone)
+- [FAQ](#faqNone)
+- [Глоссарий терминов программы](#глоссарийNone)
+- [Все анимации репозитория](#анимации-всеNone)
+- [Быстрый старт](#быстрый-стартNone)
+- [Индекс воспроизведения: каждое число → команда → JSON](#индекс-воспроизведения-каждое-число--команда--jsonNone)
+- [Реестр честности: доказано / подтверждено / отвергнуто / отозвано](#реестр-честности-доказано--подтверждено--отвергнуто--отозваноNone)
+- [Дорожная карта](#дорожная-картаNone)
+- [Функции GitHub этого репозитория](#функции-github-этого-репозиторияNone)
+- [Цитирование](#цитированиеNone) · [Автор](#авторNone) · [Лицензия](#лицензияNone) · [Благодарности](#благодарностиNone)
 
 ---
 
@@ -131,15 +131,15 @@ ORCID [0009-0003-7299-0701](https://orcid.org/0009-0003-7299-0701) · Нальч
 | Исходный код | **274** Python · **19** Julia · **21** Java · 82 TSX + 25 TS · C/C++/Rust/Go/JS-близнецы | 7 языков программирования |
 | Автоматических тестов | **400+** pytest (58+10 Einstein Direct · 69 CHB · 154 QHB · 78 `python/` · **dsi_lab 51**) + **16** Julia-наборов + **18** закрытых Lean-ядер + **13** проверок вердиктов dsi_lab | все пинят числа из JSON-вердиктов |
 | JSON-вердиктов кампаний | **94** (47 Einstein Direct · 16+13 CHB · 31 QHB) | машиночитаемые результаты, у каждого — конфигурация прогона |
-| Монографий и PDF/DOCX-публикаций | **71** DOCX · **110** PDF (включая **80** файлов цикла из 20 теорем) | полный реестр — [ниже](#монографии-и-публикации--полный-реестр) |
+| Монографий и PDF/DOCX-публикаций | **71** DOCX · **110** PDF (включая **80** файлов цикла из 20 теорем) | полный реестр — [ниже](#монографии-и-публикации--полный-реестрNone) |
 | Фигур | **513** PNG (300–600 DPI, RU/EN × light/dark) | стиль «Ink & Gold», генерируются из JSON |
 | Анимаций | **46** (23 GIF + 23 MP4) | 4×RU/EN CHB · 9 4D-анимаций QCD Bridge · 3×RU/EN QHB legacy |
-| Исследовательских программ | **8** + инфраструктура | карта — [ниже](#интеллект-карта-репозитория) |
+| Исследовательских программ | **8** + инфраструктура | карта — [ниже](#интеллект-карта-репозиторияNone) |
 | Ядерных машинных теорем | **20** (theorems12) + **10** (CHB T1–T10) + **20** (QHB T1–T20) | каждая с вердиктом и фальсификатором |
 | Независимых аудитов | IVP-15 (CHB) · IVP-12 (QHB) · IVP-11 (legacy) · 9 вопросов OPEN9 | слепые проверки вне зафиксированных результатов |
-| CI-воркфлоу GitHub Actions | **11** | таблица — [ниже](#инфраструктура-cicd-docker-dev-container-makefile) |
+| CI-воркфлоу GitHub Actions | **11** | таблица — [ниже](#инфраструктура-cicd-docker-dev-container-makefileNone) |
 | Запускается на телефоне | ✅ Termux/Android | open9 standalone + push-комплект |
-| Лицензия | Isaev Proprietary (individual) | [LICENSE](LICENSE) |
+| Лицензия | Isaev Proprietary (individual) | [LICENSE](LICENSENone) |
 
 ---
 
@@ -147,15 +147,15 @@ ORCID [0009-0003-7299-0701](https://orcid.org/0009-0003-7299-0701) · Нальч
 
 | Пакет | Версия | Тема | Тесты | Свой README |
 |---|---|---|---|---|
-| [`python/`](python/) · [`julia/`](julia/) · [`java-webapp/`](java-webapp/) · [`Interactive Viz/`](Interactive%20Viz/) | v2.0.0 | спектральные инварианты, поправки b-C/a-C | 78 pytest · 16 testset'ов · CI | EN (в каждой папке) |
-| [`Einstein Direct/`](Einstein%20Direct/) | кампании v6→v22 | критический коллапс напрямую | 58 + 10 standalone | [README.md (RU)](Einstein%20Direct/README.md) · [README_EN.md](Einstein%20Direct/README_EN.md) |
-| [`theorems12/`](theorems12/) | 20 теорем (2026-09-30) | цикл машинных теорем | пинится ED-сьютом | [README.md](theorems12/README.md) |
-| [`Collapse Hawking Bridge/`](Collapse%20Hawking%20Bridge/) | 2.1.0 (2026-10-09) | коллапс → термодинамика ЧД | 63 | [README.md](Collapse%20Hawking%20Bridge/README.md) · [README.ru.md](Collapse%20Hawking%20Bridge/README.ru.md) |
-| [`QHB/`](QHB/) | 2.3.0 (2026-10-10) | конфайнмент → Хокинг | 154 collected | [README.md](QHB/README.md) · [README.ru.md](QHB/README.ru.md) |
-| [`QCD Bridge/`](QCD%20Bridge/) + [`code/`](code/) | v3.1 (2026-08-10) | сильная CP | кросс-сравнение в CI | [README.md](QCD%20Bridge/README.md) |
-| [`dsi_lab/`](dsi_lab/) | v2.0.0 (2026-10-12) | DSI-динамика инвариантов | 51 pytest · Lean 4 · 6 языков · анимации · монография EN/RU | [README.md](dsi_lab/README.md) · [README.ru.md](dsi_lab/README.ru.md) |
-| [`audit_transfer/`](audit_transfer/) | v1.0 (2026-09) | аудит монографии + замыкания | Python + Julia прогоны | [README.md](audit_transfer/README.md) |
-| [`docs-site/`](docs-site/) · [`verification/`](verification/) · [`notebooks/`](notebooks/) | — | документация и досье | — | [README.md](docs-site/README.md) |
+| [`python/`](code/python/None) · [`julia/`](code/julia/None) · [`java-webapp/`](code/java-webapp/None) · [`Interactive Viz/`](Interactive%20Viz/None) | v2.0.0 | спектральные инварианты, поправки b-C/a-C | 78 pytest · 16 testset'ов · CI | EN (в каждой папке) |
+| [`Einstein Direct/`](Einstein%20Direct/None) | кампании v6→v22 | критический коллапс напрямую | 58 + 10 standalone | [README.md (RU)](Einstein%20Direct/README.mdNone) · [README_EN.md](Einstein%20Direct/README_EN.mdNone) |
+| [`theorems12/`](theorems12/None) | 20 теорем (2026-09-30) | цикл машинных теорем | пинится ED-сьютом | [README.md](theorems12/README.mdNone) |
+| [`Collapse Hawking Bridge/`](Collapse%20Hawking%20Bridge/None) | 2.1.0 (2026-10-09) | коллапс → термодинамика ЧД | 63 | [README.md](Collapse%20Hawking%20Bridge/README.mdNone) · [README.ru.md](Collapse%20Hawking%20Bridge/README.ru.mdNone) |
+| [`QHB/`](QHB/None) | 2.3.0 (2026-10-10) | конфайнмент → Хокинг | 154 collected | [README.md](QHB/README.mdNone) · [README.ru.md](QHB/README.ru.mdNone) |
+| [`QCD Bridge/`](QCD%20Bridge/None) + [`code/`](code/None) | v3.1 (2026-08-10) | сильная CP | кросс-сравнение в CI | [README.md](QCD%20Bridge/README.mdNone) |
+| [`dsi_lab/`](dsi_lab/None) | v2.0.0 (2026-10-12) | DSI-динамика инвариантов | 51 pytest · Lean 4 · 6 языков · анимации · монография EN/RU | [README.md](dsi_lab/README.mdNone) · [README.ru.md](dsi_lab/README.ru.mdNone) |
+| [`audit_transfer/`](code/audit_transfer/None) | v1.0 (2026-09) | аудит монографии + замыкания | Python + Julia прогоны | [README.md](code/audit_transfer/README.mdNone) |
+| [`docs-site/`](docs/docs-site/None) · [`verification/`](verification/None) · [`notebooks/`](notebooks/None) | — | документация и досье | — | [README.md](docs/docs-site/README.mdNone) |
 
 ---
 
@@ -167,27 +167,27 @@ ORCID [0009-0003-7299-0701](https://orcid.org/0009-0003-7299-0701) · Нальч
 
 | Каталог | Роль | Стек | Точки входа / тесты |
 |---|---|---|---|
-| [`python/`](python/) | Программа I, каноническая реализация | Python 3.10+, NumPy/SciPy/mpmath | `python run.py` (CLI) · `pytest tests/` (78) |
-| [`julia/`](julia/) | Программа I, зеркало на Julia | Julia 1.9+ | `julia --project=. run.jl` · `Pkg.test()` (16 testset'ов) |
-| [`java-webapp/`](java-webapp/) | Программа I, веб-приложение | Java 17, Spring Boot, Thymeleaf | `mvn clean package` · `:8080` |
-| [`Interactive Viz/`](Interactive%20Viz/) | Программа I, real-time дашборд | Next.js 15, React 19, TS, Tailwind | `npm run dev` · `:3000` · 8 маршрутов |
-| [`Einstein Direct/`](Einstein%20Direct/) | Программа II, лаборатория прямого решения | Python + SymPy + NumPy | 60+ машин · `pytest tests/` (58+10) · 47 JSON-вердиктов |
-| [`theorems12/`](theorems12/) | Программа III, цикл теорем | публикации DOCX/PDF | 80 файлов · пинится ED-сьютом |
-| [`Collapse Hawking Bridge/`](Collapse%20Hawking%20Bridge/) | Программа IV | Python, NumPy-only движок | `make test validate data` · `pytest tests/` (63) |
-| [`QHB/`](QHB/) | Программа V | Python + Lean 4/Mathlib | `make all` · `pytest tests/` (154) · `lake build` (18 ядер) |
-| [`QCD Bridge/`](QCD%20Bridge/) | Программа VI, артефакты | PNG/PDF/SVG + GIF/MP4 | манифест фигур · конфиги · отчёты 7 форматов × 2 движка |
-| [`code/`](code/) | Программа VI, движки | Python · Julia · Java · Next.js | `code/python/run.py --config …` · кросс-сравнение в CI |
-| [`docs/qcd_bridge/`](docs/qcd_bridge/) | Программа VI, монография + JSON | PDF/TeX + JSON | `choptyuk_qcd_bridge.pdf` · honesty/lattice JSON |
-| [`dsi_lab/`](dsi_lab/) | Программа VII | Python + Lean 4 + C/C++/JS/Rust/Go/Julia | `make verify` (test + validate + run) · 7 JSON-вердиктов · `dsilab.validate` 13/13 |
-| [`audit_transfer/`](audit_transfer/) | Программа VIII | Python + Julia | `python3 audit_transfer/python/run_all.py` |
-| [`docs/`](docs/) | монографии (80 МБ), архитектура, REST API | DOCX/PDF/MD | `docs/monograph/` · `ARCHITECTURE.md` |
-| [`monograph/`](monograph/) | двуязычная верификационная монография + QCD DOCX | PDF/DOCX | издания без метаданных |
-| [`docs-site/`](docs-site/) | сайт MkDocs Material | mkdocs + MathJax | `mkdocs serve` · деплой через `pages.yml` |
-| [`verification/`](verification/) | досье верификации | MD (915 строк) | индекс claim → команда → JSON |
-| [`notebooks/`](notebooks/) | Jupyter-верификация | .ipynb (18 ячеек) | самодостаточен |
-| [`scripts/`](scripts/) | репо-левел раннеры + QCD-хелперы | Python/Bash | `run_all.sh` · `run_verify.sh` · `run_viz.sh` |
-| [`docker/`](docker/) | контейнерный стек | Dockerfile + Compose | 3 сервиса: verify · viz · webapp |
-| [`assets/`](assets/) · [`assets_logo/`](assets_logo/) | корневое лого (light/dark, PNG+SVG) + README-графики | PNG/SVG | генератор `make_root_logo.py` |
+| [`python/`](code/python/None) | Программа I, каноническая реализация | Python 3.10+, NumPy/SciPy/mpmath | `python run.py` (CLI) · `pytest tests/` (78) |
+| [`julia/`](code/julia/None) | Программа I, зеркало на Julia | Julia 1.9+ | `julia --project=. run.jl` · `Pkg.test()` (16 testset'ов) |
+| [`java-webapp/`](code/java-webapp/None) | Программа I, веб-приложение | Java 17, Spring Boot, Thymeleaf | `mvn clean package` · `:8080` |
+| [`Interactive Viz/`](Interactive%20Viz/None) | Программа I, real-time дашборд | Next.js 15, React 19, TS, Tailwind | `npm run dev` · `:3000` · 8 маршрутов |
+| [`Einstein Direct/`](Einstein%20Direct/None) | Программа II, лаборатория прямого решения | Python + SymPy + NumPy | 60+ машин · `pytest tests/` (58+10) · 47 JSON-вердиктов |
+| [`theorems12/`](theorems12/None) | Программа III, цикл теорем | публикации DOCX/PDF | 80 файлов · пинится ED-сьютом |
+| [`Collapse Hawking Bridge/`](Collapse%20Hawking%20Bridge/None) | Программа IV | Python, NumPy-only движок | `make test validate data` · `pytest tests/` (63) |
+| [`QHB/`](QHB/None) | Программа V | Python + Lean 4/Mathlib | `make all` · `pytest tests/` (154) · `lake build` (18 ядер) |
+| [`QCD Bridge/`](QCD%20Bridge/None) | Программа VI, артефакты | PNG/PDF/SVG + GIF/MP4 | манифест фигур · конфиги · отчёты 7 форматов × 2 движка |
+| [`code/`](code/None) | Программа VI, движки | Python · Julia · Java · Next.js | `code/python/run.py --config …` · кросс-сравнение в CI |
+| [`docs/qcd_bridge/`](docs/qcd_bridge/None) | Программа VI, монография + JSON | PDF/TeX + JSON | `choptyuk_qcd_bridge.pdf` · honesty/lattice JSON |
+| [`dsi_lab/`](dsi_lab/None) | Программа VII | Python + Lean 4 + C/C++/JS/Rust/Go/Julia | `make verify` (test + validate + run) · 7 JSON-вердиктов · `dsilab.validate` 13/13 |
+| [`audit_transfer/`](code/audit_transfer/None) | Программа VIII | Python + Julia | `python3 audit_transfer/python/run_all.py` |
+| [`docs/`](docs/None) | монографии (80 МБ), архитектура, REST API | DOCX/PDF/MD | `docs/monograph/` · `ARCHITECTURE.md` |
+| [`monograph/`](monograph/None) | двуязычная верификационная монография + QCD DOCX | PDF/DOCX | издания без метаданных |
+| [`docs-site/`](docs/docs-site/None) | сайт MkDocs Material | mkdocs + MathJax | `mkdocs serve` · деплой через `pages.yml` |
+| [`verification/`](verification/None) | досье верификации | MD (915 строк) | индекс claim → команда → JSON |
+| [`notebooks/`](notebooks/None) | Jupyter-верификация | .ipynb (18 ячеек) | самодостаточен |
+| [`scripts/`](scripts/None) | репо-левел раннеры + QCD-хелперы | Python/Bash | `run_all.sh` · `run_verify.sh` · `run_viz.sh` |
+| [`docker/`](docker/None) | контейнерный стек | Dockerfile + Compose | 3 сервиса: verify · viz · webapp |
+| [`assets/`](assets/None) · [`assets_logo/`](assets_logo/None) | корневое лого (light/dark, PNG+SVG) + README-графики | PNG/SVG | генератор `make_root_logo.py` |
 
 ---
 
@@ -236,10 +236,10 @@ $M \propto (A-A^*)^{\gamma}$ с универсальной экспоненто�
 | Квантовая вероятность QHB | T(0) (ВКБ) | 9.2146×10⁻¹³ < 10⁻¹² | измеренный закон (окно закрыто) |
 
 > [!NOTE]
-> Полный слой «что утверждается, а что нет» — в [`results/RESULTS.md`](Collapse%20Hawking%20Bridge/results/RESULTS.md)
-> (реестр 21 головного числа + регистр честности CHB), [`QHB/RESULTS.md`](QHB/RESULTS.md)
+> Полный слой «что утверждается, а что нет» — в [`results/RESULTS.md`](Collapse%20Hawking%20Bridge/results/RESULTS.mdNone)
+> (реестр 21 головного числа + регистр честности CHB), [`QHB/RESULTS.md`](QHB/RESULTS.mdNone)
 > (30 claim'ов с фальсификаторами и бюджетами неопределённостей) и
-> [`Einstein Direct/README_EN.md`](Einstein%20Direct/README_EN.md) (глубинный технический реестр из 33 разделов).
+> [`Einstein Direct/README_EN.md`](Einstein%20Direct/README_EN.mdNone) (глубинный технический реестр из 33 разделов).
 
 ---
 
@@ -297,7 +297,7 @@ mindmap
 **Как читать карту:** каждая ветка — самодостаточный пакет со своим `README.md`,
 тестами, JSON-вердиктами и командами воспроизведения. Связи между программами
 (универсальность трёх поправок, общие константы, сквозной реестр честности) —
-в [следующем разделе](#-три-поправки-и-их-универсальность).
+в [следующем разделе](#-три-поправки-и-их-универсальностьNone).
 
 <a id="хронология-программы"></a>
 
@@ -450,10 +450,10 @@ $$
 </table>
 
 > [!TIP]
-> Все 46 анимаций репозитория: CHB — [`animations/ru/`](Collapse%20Hawking%20Bridge/animations/ru/) и
-> [`animations/en/`](Collapse%20Hawking%20Bridge/animations/en/) (GIF + MP4 h264, детерминированы,
-> без RNG); QCD Bridge — [`QCD Bridge/animations/`](QCD%20Bridge/animations/) (9 4D-анимаций с манифестом);
-> QHB legacy — [`QHB/legacy_v1.2.0/animations/`](QHB/legacy_v1.2.0/animations/). Каждый кадр
+> Все 46 анимаций репозитория: CHB — [`animations/ru/`](Collapse%20Hawking%20Bridge/animations/ru/None) и
+> [`animations/en/`](Collapse%20Hawking%20Bridge/animations/en/None) (GIF + MP4 h264, детерминированы,
+> без RNG); QCD Bridge — [`QCD Bridge/animations/`](QCD%20Bridge/animations/None) (9 4D-анимаций с манифестом);
+> QHB legacy — [`QHB/legacy_v1.2.0/animations/`](QHB/legacy_v1.2.0/animations/None). Каждый кадр
 > генерируется из committed-данных (`FuncAnimation`, seed фиксирован).
 
 ### Как связаны три моста программы
@@ -497,10 +497,10 @@ flowchart TB
 
 | Реализация | Язык/стек | Тип | Каталог | Тесты |
 |---|---|---|---|---|
-| Полная верификация и симуляция | Python 3.10+ | CLI с интерактивным меню | [`python/`](python/) | **78** тест-функций |
-| Полная верификация и симуляция | Julia 1.9+ | REPL с интерактивным меню | [`julia/`](julia/) | **16** `@testset` |
-| Веб-приложение | Java 17 + Spring Boot | REST API + Web UI (:8080) | [`java-webapp/`](java-webapp/) | CI-прогон |
-| Интерактивная визуализация | Next.js 15 + React 19 | Real-time дашборд (:3000) | [`Interactive Viz/`](Interactive%20Viz/) | client-side compute |
+| Полная верификация и симуляция | Python 3.10+ | CLI с интерактивным меню | [`python/`](code/python/None) | **78** тест-функций |
+| Полная верификация и симуляция | Julia 1.9+ | REPL с интерактивным меню | [`julia/`](code/julia/None) | **16** `@testset` |
+| Веб-приложение | Java 17 + Spring Boot | REST API + Web UI (:8080) | [`java-webapp/`](code/java-webapp/None) | CI-прогон |
+| Интерактивная визуализация | Next.js 15 + React 19 | Real-time дашборд (:3000) | [`Interactive Viz/`](Interactive%20Viz/None) | client-side compute |
 
 Все реализации разделяют: интерактивную конфигурацию параметров (включая произвольную
 точность), проверку гипотез с пользовательскими спинорными структурами, отчёты в
@@ -536,7 +536,7 @@ PDF/SVG и полные журналы исполнения в каждом от
 - **4D спиново многообразие** — $\delta_{eff}$ конформно инвариантна; совместимость
   с Зайбергом–Виттеном ($b_2^+=3>1$). **K3**: $b_2=22$, разложение Ходжа
   $b_2=h^{1,1}+2h^{2,0}=20+2=22$, индекс Дирака $\hat A(K3)=2$.
-- **Сильная CP-проблема** (расширение v3.0, [Programma VI](#программа-vi--qcd-bridge-suite-strong-cp)).
+- **Сильная CP-проблема** (расширение v3.0, [Programma VI](#программа-vi--qcd-bridge-suite-strong-cpNone)).
 
 ### Расширенная верификация (v2.0)
 
@@ -554,7 +554,7 @@ PDF/SVG и полные журналы исполнения в каждом от
 
 ## Программа II — Einstein Direct: лаборатория прямого решения
 
-[`Einstein Direct/`](Einstein%20Direct/) — ядро второй исследовательской линии:
+[`Einstein Direct/`](Einstein%20Direct/None) — ядро второй исследовательской линии:
 проблема Хоптюка атакуется **напрямую** из классических уравнений Эйнштейна,
 выведенных из действия Гильберта; каждое утверждение машинно-верифицировано,
 каждый отрицательный результат — первоклассный исход.
@@ -657,11 +657,11 @@ python3 sympy_derivation.py && python3 roberts_test.py && python3 choptuik_scali
 
 ## Программа III — theorems12: двадцать теорем-монографий
 
-[`theorems12/`](theorems12/) — несущий монографический слой: **двадцать отдельных
+[`theorems12/`](theorems12/None) — несущий монографический слой: **двадцать отдельных
 монографий**, каждая фиксирует одну строгую машинную теорему программы прямого
 решения как самодостаточный документ. Каждая теорема выходит **сначала на английском
-([`monographs_en/`](theorems12/monographs_en/)), затем полным русским набором
-([`monographs_ru/`](theorems12/monographs_ru/))** — 80 файлов (DOCX + PDF × 20 × 2 языка).
+([`monographs_en/`](theorems12/monographs_en/None)), затем полным русским набором
+([`monographs_ru/`](theorems12/monographs_ru/None))** — 80 файлов (DOCX + PDF × 20 × 2 языка).
 Канонический цикл №1–12 покрывает точный символьный слой (№1–6, SymPy в точной
 арифметике над Q(√3) и Q(π)) и машинно-сертифицированный слой (№7–12: интервальные
 сертификаты, цензы, детерминированные кампании); дополнительная серия №13–20 извлечена
@@ -673,26 +673,26 @@ python3 sympy_derivation.py && python3 roberts_test.py && python3 choptuik_scali
 
 | № | Теорема | Формулировка (одной строкой) | Машина | EN | RU |
 |---|---|---|---|---|---|
-| 1 | Парные часы | GCD книг = $T_0h^2(4T_0h^2-27)/4$, $\tau^*=27/4$; кирпич: $\tau^*=1323/(196-\pi^2)$ — один общий корень, дефект 0.0 | `clock_closure_t1c.py` | [pdf](theorems12/monographs_en/theorem_01_clock_pair_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_01_clock_pair_RU.pdf) |
-| 2 | Лестница кирпичей | $\tau^*(\delta)=27/(4-\delta^2)$ точно на **12/12** ступенях $\delta_k=\pi/k$; часы инвариантны к кирпичу | `brick_scan_tick.py` | [pdf](theorems12/monographs_en/theorem_02_brick_ladder_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_02_brick_ladder_RU.pdf) |
-| 3 | Статическая факторизация | $UV_{\xi3}=2\,R1h\,Mdef_{\xi5}$ тождественно; $S\cap C$ = три семейства; ценз G1–G3: 0 новых ветвей | `global_static_search.py` | [pdf](theorems12/monographs_en/theorem_03_factorization_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_03_factorization_RU.pdf) |
-| 4 | Правило весов | Таблицы факторизуются как $(\lambda+p)\ldots F$ (12/12); $M_3^TM_3=(1+\lambda^2)M_2^TM_2$, ±i — фантомы | `sympy_third_order.py` | [pdf](theorems12/monographs_en/theorem_04_weight_rule_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_04_weight_rule_RU.pdf) |
-| 5 | dd-замыкание | rank Uk = 9 точно (Q(√3)); $B=[[0,-350/61],[0,0]]$ — нильпотент Jordan-2, $\delta_{mono}=0$ | `sympy_dd_closure.py` | [pdf](theorems12/monographs_en/theorem_05_dd_closure_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_05_dd_closure_RU.pdf) |
-| 6 | Плоская линия | Единственное многообразие решений через x* — плоская линия: F = r = V = 0 точно; поток покидает S: \|D_rV\| = (39.2±0.2)·A | `march_dae_nonlinear.py` | [pdf](theorems12/monographs_en/theorem_06_flat_line_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_06_flat_line_RU.pdf) |
-| 7 | Голономия | Голономия допустима только диагональная; точная семья $\tau^*(\kappa)=27/(2\kappa)$; Берри закрывает ln τ* до +0.062% | `sympy_spectrum_tau_star.py` | [pdf](theorems12/monographs_en/theorem_07_holonomy_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_07_holonomy_RU.pdf) |
-| 8 | Тождество + мягкий полюс | $\tau^*(\delta_C)=\tau^*_{T1c}=1323/(196-\pi^2)$ — два пути, одно число; полюс 45/8 прост, совпадает точно с корнем char(2) | `sympy_center_o7.py` + `puiseux_soft_pole.py` | [pdf](theorems12/monographs_en/theorem_08_identity_pole_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_08_identity_pole_RU.pdf) |
-| 9 | Ценз Кравчика | Интервальный ценз: 1 IN-бокс на точку конвенции, 511 OUT-боксов; 2D-срез: **OUT 100.00%** | `krawczyk_census.py` | [pdf](theorems12/monographs_en/theorem_09_krawczyk_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_09_krawczyk_RU.pdf) |
-| 10 | Структурный барьер | Идеал исключения книг = {0}; PSLQ-ноль с положительными контролями; π/7 трансцендентен ⇒ алгебраические книги не могут выбрать π/7 | `brick_selection.py` | [pdf](theorems12/monographs_en/theorem_10_barrier_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_10_barrier_RU.pdf) |
-| 11 | Стена глубины | Стена чувствительна к оконной политике: z 1.78 → 7.20 → **8.56** (корневой якорь, +19%); 4-й эхо-пик достигнут | `deep_echo_v21.py` + `v22` | [pdf](theorems12/monographs_en/theorem_11_depth_wall_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_11_depth_wall_RU.pdf) |
-| 12 | Кластер честных негативов | $\Delta_{eff}=0.611\pm0.446$ — **НЕ DSS** (3.44 исключена на 6.3σ); γ = 0.109±0.105 против 0.374; пол массы M ≈ 4·du; сертификат Π = I + B·T до z = 30 | `choptuik_scaling.py` + др. | [pdf](theorems12/monographs_en/theorem_12_honest_negatives_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_12_honest_negatives_RU.pdf) |
-| 13 | Спинорные поправки | Точные кванты $b_C=\pi^2/98$, $a_C=\pi^5/369754$; утечек κ в геометрии нет; фантомы ≤ 3.10% от kπ/30 | `sympy_spinor_corrections.py` | [pdf](theorems12/monographs_en/theorem_13_spinor_corrections_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_13_spinor_corrections_RU.pdf) |
-| 14 | Предиктор фигурного цикла | Цикл «пирамида–конус–чаша» несёт 36 компенсированных состояний внутри S; возвратный дефект 0.064, период 6 | `hexcycle_dae.py` | [pdf](theorems12/monographs_en/theorem_14_hexcycle_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_14_hexcycle_RU.pdf) |
-| 15 | Вторые потоки | Степень 22 = 9λ⁴·Q18; **0 подлинных мод на базовой линии** — переменные предельного цикла не добавляют линейной динамики | `second_flows_exact.py` | [pdf](theorems12/monographs_en/theorem_15_second_flows_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_15_second_flows_RU.pdf) |
-| 16 | Рекорд кольца | Многозумовая машина достигает **z = 9.3536** (7 Q-пиков); связка Торна 0.6687 vs 2/3 в данных; τ* честно неизмерен | `grid_machine_annulus.py` | [pdf](theorems12/monographs_en/theorem_16_annulus_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_16_annulus_RU.pdf) |
-| 17 | Валидация Робертса | Двухнулевой солвер воспроизводит точное решение Робертса (1984) со **сходимостью 2-го порядка** (ошибки ÷4 на удвоении сетки) | `roberts_test.py` | [pdf](theorems12/monographs_en/theorem_17_roberts_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_17_roberts_RU.pdf) |
-| 18 | Иерархия центра | Лестница O1–O5 выводит все центральные амплитуды; **χ-поправки исчезают при χ = 0** | `sympy_center.py` | [pdf](theorems12/monographs_en/theorem_18_center_hierarchy_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_18_center_hierarchy_RU.pdf) |
-| 19 | P4-замыкание Эйнштейна–Гильберта | Цикл форм живёт внутри **G = κT** (все уравнения станций ∝ компонентам); кольцо 4/3 и часы 1/3 выведены, не постулированы | `sympy_p4_einstein_hilbert.py` | [pdf](theorems12/monographs_en/theorem_19_p4_einstein_hilbert_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_19_p4_einstein_hilbert_RU.pdf) |
-| 20 | Вывод из Гильберта | Вся двойная нулевая система Эйнштейна–скаляра выведена из **действия Гильберта** за один SymPy-прогон (1.9 с); невязка Робертса 4×10⁻⁴¹ | `sympy_derivation.py` | [pdf](theorems12/monographs_en/theorem_20_hilbert_derivation_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_20_hilbert_derivation_RU.pdf) |
+| 1 | Парные часы | GCD книг = $T_0h^2(4T_0h^2-27)/4$, $\tau^*=27/4$; кирпич: $\tau^*=1323/(196-\pi^2)$ — один общий корень, дефект 0.0 | `clock_closure_t1c.py` | [pdf](theorems12/monographs_en/theorem_01_clock_pair_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_01_clock_pair_RU.pdfNone) |
+| 2 | Лестница кирпичей | $\tau^*(\delta)=27/(4-\delta^2)$ точно на **12/12** ступенях $\delta_k=\pi/k$; часы инвариантны к кирпичу | `brick_scan_tick.py` | [pdf](theorems12/monographs_en/theorem_02_brick_ladder_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_02_brick_ladder_RU.pdfNone) |
+| 3 | Статическая факторизация | $UV_{\xi3}=2\,R1h\,Mdef_{\xi5}$ тождественно; $S\cap C$ = три семейства; ценз G1–G3: 0 новых ветвей | `global_static_search.py` | [pdf](theorems12/monographs_en/theorem_03_factorization_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_03_factorization_RU.pdfNone) |
+| 4 | Правило весов | Таблицы факторизуются как $(\lambda+p)\ldots F$ (12/12); $M_3^TM_3=(1+\lambda^2)M_2^TM_2$, ±i — фантомы | `sympy_third_order.py` | [pdf](theorems12/monographs_en/theorem_04_weight_rule_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_04_weight_rule_RU.pdfNone) |
+| 5 | dd-замыкание | rank Uk = 9 точно (Q(√3)); $B=[[0,-350/61],[0,0]]$ — нильпотент Jordan-2, $\delta_{mono}=0$ | `sympy_dd_closure.py` | [pdf](theorems12/monographs_en/theorem_05_dd_closure_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_05_dd_closure_RU.pdfNone) |
+| 6 | Плоская линия | Единственное многообразие решений через x* — плоская линия: F = r = V = 0 точно; поток покидает S: \|D_rV\| = (39.2±0.2)·A | `march_dae_nonlinear.py` | [pdf](theorems12/monographs_en/theorem_06_flat_line_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_06_flat_line_RU.pdfNone) |
+| 7 | Голономия | Голономия допустима только диагональная; точная семья $\tau^*(\kappa)=27/(2\kappa)$; Берри закрывает ln τ* до +0.062% | `sympy_spectrum_tau_star.py` | [pdf](theorems12/monographs_en/theorem_07_holonomy_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_07_holonomy_RU.pdfNone) |
+| 8 | Тождество + мягкий полюс | $\tau^*(\delta_C)=\tau^*_{T1c}=1323/(196-\pi^2)$ — два пути, одно число; полюс 45/8 прост, совпадает точно с корнем char(2) | `sympy_center_o7.py` + `puiseux_soft_pole.py` | [pdf](theorems12/monographs_en/theorem_08_identity_pole_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_08_identity_pole_RU.pdfNone) |
+| 9 | Ценз Кравчика | Интервальный ценз: 1 IN-бокс на точку конвенции, 511 OUT-боксов; 2D-срез: **OUT 100.00%** | `krawczyk_census.py` | [pdf](theorems12/monographs_en/theorem_09_krawczyk_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_09_krawczyk_RU.pdfNone) |
+| 10 | Структурный барьер | Идеал исключения книг = {0}; PSLQ-ноль с положительными контролями; π/7 трансцендентен ⇒ алгебраические книги не могут выбрать π/7 | `brick_selection.py` | [pdf](theorems12/monographs_en/theorem_10_barrier_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_10_barrier_RU.pdfNone) |
+| 11 | Стена глубины | Стена чувствительна к оконной политике: z 1.78 → 7.20 → **8.56** (корневой якорь, +19%); 4-й эхо-пик достигнут | `deep_echo_v21.py` + `v22` | [pdf](theorems12/monographs_en/theorem_11_depth_wall_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_11_depth_wall_RU.pdfNone) |
+| 12 | Кластер честных негативов | $\Delta_{eff}=0.611\pm0.446$ — **НЕ DSS** (3.44 исключена на 6.3σ); γ = 0.109±0.105 против 0.374; пол массы M ≈ 4·du; сертификат Π = I + B·T до z = 30 | `choptuik_scaling.py` + др. | [pdf](theorems12/monographs_en/theorem_12_honest_negatives_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_12_honest_negatives_RU.pdfNone) |
+| 13 | Спинорные поправки | Точные кванты $b_C=\pi^2/98$, $a_C=\pi^5/369754$; утечек κ в геометрии нет; фантомы ≤ 3.10% от kπ/30 | `sympy_spinor_corrections.py` | [pdf](theorems12/monographs_en/theorem_13_spinor_corrections_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_13_spinor_corrections_RU.pdfNone) |
+| 14 | Предиктор фигурного цикла | Цикл «пирамида–конус–чаша» несёт 36 компенсированных состояний внутри S; возвратный дефект 0.064, период 6 | `hexcycle_dae.py` | [pdf](theorems12/monographs_en/theorem_14_hexcycle_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_14_hexcycle_RU.pdfNone) |
+| 15 | Вторые потоки | Степень 22 = 9λ⁴·Q18; **0 подлинных мод на базовой линии** — переменные предельного цикла не добавляют линейной динамики | `second_flows_exact.py` | [pdf](theorems12/monographs_en/theorem_15_second_flows_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_15_second_flows_RU.pdfNone) |
+| 16 | Рекорд кольца | Многозумовая машина достигает **z = 9.3536** (7 Q-пиков); связка Торна 0.6687 vs 2/3 в данных; τ* честно неизмерен | `grid_machine_annulus.py` | [pdf](theorems12/monographs_en/theorem_16_annulus_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_16_annulus_RU.pdfNone) |
+| 17 | Валидация Робертса | Двухнулевой солвер воспроизводит точное решение Робертса (1984) со **сходимостью 2-го порядка** (ошибки ÷4 на удвоении сетки) | `roberts_test.py` | [pdf](theorems12/monographs_en/theorem_17_roberts_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_17_roberts_RU.pdfNone) |
+| 18 | Иерархия центра | Лестница O1–O5 выводит все центральные амплитуды; **χ-поправки исчезают при χ = 0** | `sympy_center.py` | [pdf](theorems12/monographs_en/theorem_18_center_hierarchy_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_18_center_hierarchy_RU.pdfNone) |
+| 19 | P4-замыкание Эйнштейна–Гильберта | Цикл форм живёт внутри **G = κT** (все уравнения станций ∝ компонентам); кольцо 4/3 и часы 1/3 выведены, не постулированы | `sympy_p4_einstein_hilbert.py` | [pdf](theorems12/monographs_en/theorem_19_p4_einstein_hilbert_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_19_p4_einstein_hilbert_RU.pdfNone) |
+| 20 | Вывод из Гильберта | Вся двойная нулевая система Эйнштейна–скаляра выведена из **действия Гильберта** за один SymPy-прогон (1.9 с); невязка Робертса 4×10⁻⁴¹ | `sympy_derivation.py` | [pdf](theorems12/monographs_en/theorem_20_hilbert_derivation_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_20_hilbert_derivation_RU.pdfNone) |
 
 </details>
 
@@ -707,7 +707,7 @@ python3 sympy_derivation.py && python3 roberts_test.py && python3 choptuik_scali
 
 ## Программа IV — Collapse Hawking Bridge (v2.1.0)
 
-[`Collapse Hawking Bridge/`](Collapse%20Hawking%20Bridge/) — энциклопедический пакет,
+[`Collapse Hawking Bridge/`](Collapse%20Hawking%20Bridge/None) — энциклопедический пакет,
 строящий **безразмерный мост от критического коллапса к термодинамике чёрных дыр**:
 безразмерный профиль рождения универсален, а масштаб — единственный вклад начальных данных.
 
@@ -752,7 +752,7 @@ $$
 
 ### Движок изнутри (2 030 строк, NumPy-only)
 
-[`engine/solver.py`](Collapse%20Hawking%20Bridge/engine/solver.py) интегрирует систему
+[`engine/solver.py`](Collapse%20Hawking%20Bridge/engine/solver.pyNone) интегрирует систему
 сферического коллапса безмассового скалярного поля в двойных нулевых координатах
 
 $$
@@ -808,7 +808,7 @@ flowchart LR
 Мост $M_{BH}=M_{in}\cdot\tilde f(\varepsilon)$ применяется к пяти входным масштабам
 (планковский $m_P$, астероидный $10^{12}$ кг, CMB-контакт $4.50\cdot10^{22}$ кг,
 земной $M_\oplus$, солнечный $M_\odot$) и трём членам ансамбля — полная матрица
-15×23 лежит в [`data/bridge/bridge_master.csv`](Collapse%20Hawking%20Bridge/data/README.md)
+15×23 лежит в [`data/bridge/bridge_master.csv`](Collapse%20Hawking%20Bridge/data/README.mdNone)
 (23 столбца: identity · geometry · thermo · radiation · curvature · comparison):
 
 | Величина | $M_\odot$ (звёздный) | $10^{12}$ кг (астероидный) | $4.5016\cdot10^{22}$ кг (CMB) |
@@ -823,7 +823,7 @@ flowchart LR
 > Жирные значения — часть **12 контрольных величин**, которые независимо вычисляют
 > межъязыковые близнецы (C/C++/JS — исполнены и сверены с расхождением 7.08e-13);
 > они же пинятся тестами. Значения для остальных 12 из 15 строк матрицы — в
-> `bridge_master.csv` и 14-листовой книге [`bridge_workbook.xlsx`](Collapse%20Hawking%20Bridge/tables/README.md).
+> `bridge_master.csv` и 14-листовой книге [`bridge_workbook.xlsx`](Collapse%20Hawking%20Bridge/tables/README.mdNone).
 
 <details>
 <summary><b>🖼️ Карта всех 17 hi-res архитектур (600 DPI, 4440×2880, ×4 варианта)</b></summary>
@@ -851,7 +851,7 @@ flowchart LR
 | hq_16 | деталь Пейджа | кривые Пейджа, τ* = 1−2^(−3/2), Haar max dev 0.0042 бит |
 | hq_17 | валидация Робертса | ошибка vs N, порядки 2.03/2.09 |
 
-Пути: [`figures_hires/{en,ru}/{light,dark}/`](Collapse%20Hawking%20Bridge/figures_hires/ru/dark/) —
+Пути: [`figures_hires/{en,ru}/{light,dark}/`](Collapse%20Hawking%20Bridge/figures_hires/ru/dark/None) —
 17 файлов × 4 каталога = 68 PNG; регенерация: `python3 scripts/hires_figures.py [--figs …]`.
 
 </details>
@@ -923,23 +923,23 @@ flowchart LR
 
 Все три FAIL-находки устранены в **v2.0.1** (F-1: отозвана ложная сходимость A*;
 F-2: C3b пересчитана с по-сеточными порогами; F-3: честный мониторинг связей C1)
-и согласованы в **v2.1.0**. Протокол: [`independent_verification/PROTOCOL.md`](Collapse%20Hawking%20Bridge/independent_verification/PROTOCOL.md).
+и согласованы в **v2.1.0**. Протокол: [`independent_verification/PROTOCOL.md`](Collapse%20Hawking%20Bridge/independent_verification/PROTOCOL.mdNone).
 
 ### Что внутри пакета
 
 | Артефакт | Объём | Путь |
 |---|---|---|
-| Движок коллапса (двойные нули, RK2-Хойн, NumPy-only) | 2 030 строк | [`engine/solver.py`](Collapse%20Hawking%20Bridge/engine/solver.py) |
-| Пакет `chbridge` (константы, Хокинг, Пейдж, мост, лестницы, валидация 7/7 mpmath) | 6 модулей | [`chbridge/`](Collapse%20Hawking%20Bridge/chbridge/) |
-| Фигуры 300 DPI (7 × RU/EN × light/dark) | 28 PNG | [`figures/`](Collapse%20Hawking%20Bridge/figures/) |
-| Фигуры 600 DPI (17 архитектур × 4 варианта) | 68 PNG | [`figures_hires/`](Collapse%20Hawking%20Bridge/figures_hires/) |
-| Анимации (4 сюжета × RU/EN, GIF + MP4) | 16 файлов | [`animations/`](Collapse%20Hawking%20Bridge/animations/) |
-| Книга Excel (14 листов, только вычисленные значения) | 1 XLSX | [`tables/bridge_workbook.xlsx`](Collapse%20Hawking%20Bridge/tables/README.md) |
-| Монографии (теоремы T1–T10 + энциклопедическое приложение, RU/EN × DOCX/PDF) | 8 документов | [`monograph/`](Collapse%20Hawking%20Bridge/monograph/) |
-| Данные (13 CSV/JSON, побайтно детерминированная пересборка) | 13 файлов | [`data/bridge/`](Collapse%20Hawking%20Bridge/data/) |
-| Тесты | **63** (7 файлов) | [`tests/`](Collapse%20Hawking%20Bridge/tests/) |
-| Межъязыковые близнецы (12 контрольных величин, макс. расхождение 7.08e-13) | Python + **C · C++ · JavaScript** (VERIFIED) · **Julia · Rust · Go** (portable) | [`multilang/`](Collapse%20Hawking%20Bridge/multilang/) |
-| Скрипты с провенансом (фигуры/анимации/данные/логотип/книга — из вердиктов) | 9 скриптов | [`scripts/`](Collapse%20Hawking%20Bridge/scripts/) |
+| Движок коллапса (двойные нули, RK2-Хойн, NumPy-only) | 2 030 строк | [`engine/solver.py`](Collapse%20Hawking%20Bridge/engine/solver.pyNone) |
+| Пакет `chbridge` (константы, Хокинг, Пейдж, мост, лестницы, валидация 7/7 mpmath) | 6 модулей | [`chbridge/`](Collapse%20Hawking%20Bridge/chbridge/None) |
+| Фигуры 300 DPI (7 × RU/EN × light/dark) | 28 PNG | [`figures/`](Collapse%20Hawking%20Bridge/figures/None) |
+| Фигуры 600 DPI (17 архитектур × 4 варианта) | 68 PNG | [`figures_hires/`](Collapse%20Hawking%20Bridge/figures_hires/None) |
+| Анимации (4 сюжета × RU/EN, GIF + MP4) | 16 файлов | [`animations/`](Collapse%20Hawking%20Bridge/animations/None) |
+| Книга Excel (14 листов, только вычисленные значения) | 1 XLSX | [`tables/bridge_workbook.xlsx`](Collapse%20Hawking%20Bridge/tables/README.mdNone) |
+| Монографии (теоремы T1–T10 + энциклопедическое приложение, RU/EN × DOCX/PDF) | 8 документов | [`monograph/`](Collapse%20Hawking%20Bridge/monograph/None) |
+| Данные (13 CSV/JSON, побайтно детерминированная пересборка) | 13 файлов | [`data/bridge/`](Collapse%20Hawking%20Bridge/data/None) |
+| Тесты | **63** (7 файлов) | [`tests/`](Collapse%20Hawking%20Bridge/tests/None) |
+| Межъязыковые близнецы (12 контрольных величин, макс. расхождение 7.08e-13) | Python + **C · C++ · JavaScript** (VERIFIED) · **Julia · Rust · Go** (portable) | [`multilang/`](Collapse%20Hawking%20Bridge/multilang/None) |
+| Скрипты с провенансом (фигуры/анимации/данные/логотип/книга — из вердиктов) | 9 скриптов | [`scripts/`](Collapse%20Hawking%20Bridge/scripts/None) |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="Collapse%20Hawking%20Bridge/figures/ru/dark/fig_map.png">
@@ -960,13 +960,13 @@ F-2: C3b пересчитана с по-сеточными порогами; F-3
 > Термодинамическая панель: температура Хокинга $T_H=\hbar c^3/(8\pi GMk_B)$ и энтропия
 > $S_{BH}=k_Bc^3A/(4G\hbar)$ с золотой точкой CMB-контакта при 4.50×10²² кг; кривая Пейджа
 > трёх членов ансамбля (near_floor 0.2877 · mid 0.2684 · saturated 1.0) с изломом точно в
-> $\tau^*=1-2^{-3/2}$. Полный набор из 7 сюжетов — в [`figures/ru/`](Collapse%20Hawking%20Bridge/figures/ru/).
+> $\tau^*=1-2^{-3/2}$. Полный набор из 7 сюжетов — в [`figures/ru/`](Collapse%20Hawking%20Bridge/figures/ru/None).
 
 <a id="программа-v--qhb-quarkhawking-bridge-v230"></a>
 
 ## Программа V — QHB: Quark–Hawking Bridge (v2.3.0)
 
-[`QHB/`](QHB/) — программа, в которой **конфайнмент моделируется как уход в ложный
+[`QHB/`](QHB/None) — программа, в которой **конфайнмент моделируется как уход в ложный
 вакуум**: трёхкварковая система, соединённая Y-образной струной с вихревым якорем,
 туннелирует из конфайнментной долины; вероятность туннелирования
 **T(0) = 9.2146×10⁻¹³** действует как вентиль «свободных кварков нет». Пакет не
@@ -1025,7 +1025,7 @@ N = 10¹²), динамический дедлайн **t_lim = 4.04×10⁻¹¹**
 
 ### Карта статусов реестра claim'ов
 
-Реестр [`data/claims.json`](QHB/data/claims.json) — **30 утверждений**, каждое с RU/EN
+Реестр [`data/claims.json`](QHB/data/claims.jsonNone) — **30 утверждений**, каждое с RU/EN
 формулировкой, однострочным **фальсификатором**, 5-полевым бюджетом неопределённостей
 (statistical · systematic · model · numerical · external) и адресами таблиц:
 
@@ -1104,13 +1104,13 @@ C7 туннель · C8 бутстрап · C9 фазкарта · C10 моде�
 
 | Файл | Ядра | Что закрыто |
 |---|---|---|
-| [`QHB_T19_Mathlib.lean`](QHB/monolith/lean/QHB_T19_Mathlib.lean) | **8**, без `sorry` | полный порт T19: charpoly блочного оператора $\chi(C_0)=(\lambda^2+(2+\gamma)^2)\lambda^2(\lambda^2+3(1+2\gamma))$; тождество расщепления $\nu_{tr}^2-\nu_{int}^2=(\gamma-1)^2/(2\pi)^2$; вырождение при γ = 1; порог Синге γ < 1/2 |
-| [`QHB_Theorems.lean`](QHB/monolith/lean/QHB_Theorems.lean) | **10** | T14_sup_lemma, T14_worst_case, T16_gamma, T17 (2 ядра), T19 (3 ядра), T20_stall_monotone (**erratum v2.3.0**: знак монотонности исправлен), T20_cooling_deadline |
-| [`QHB_AxiomAudit.lean`](QHB/monolith/lean/QHB_AxiomAudit.lean) | аудит | `#print axioms` всех **18 ядер**; **CI падает при любом `sorryAx`** |
+| [`QHB_T19_Mathlib.lean`](QHB/monolith/lean/QHB_T19_Mathlib.leanNone) | **8**, без `sorry` | полный порт T19: charpoly блочного оператора $\chi(C_0)=(\lambda^2+(2+\gamma)^2)\lambda^2(\lambda^2+3(1+2\gamma))$; тождество расщепления $\nu_{tr}^2-\nu_{int}^2=(\gamma-1)^2/(2\pi)^2$; вырождение при γ = 1; порог Синге γ < 1/2 |
+| [`QHB_Theorems.lean`](QHB/monolith/lean/QHB_Theorems.leanNone) | **10** | T14_sup_lemma, T14_worst_case, T16_gamma, T17 (2 ядра), T19 (3 ядра), T20_stall_monotone (**erratum v2.3.0**: знак монотонности исправлен), T20_cooling_deadline |
+| [`QHB_AxiomAudit.lean`](QHB/monolith/lean/QHB_AxiomAudit.leanNone) | аудит | `#print axioms` всех **18 ядер**; **CI падает при любом `sorryAx`** |
 
 Сборка: `lake update && lake exe cache get! && lake build`, затем
 `lake env lean QHB_AxiomAudit.lean`. Слои верификации QHB (mermaid-схема в
-[`QHB/README.md`](QHB/README.md)): канон v1.3.0 → extra v2.0.0 (mpmath dps=100) →
+[`QHB/README.md`](QHB/README.mdNone)): канон v1.3.0 → extra v2.0.0 (mpmath dps=100) →
 роадмап v2.1.0 (R1–R7) → аналитический v2.2.0 (T19, космология, **5 лестниц сходимости**:
 время/шаг/объём/бюджет/выборка, RK4 порядок p = 4.0956) → github-слой v2.3.0
 (Mathlib, X1–X13, Iron-QA).
@@ -1119,9 +1119,9 @@ C7 туннель · C8 бутстрап · C9 фазкарта · C10 моде�
 
 Таблица внешних экспериментальных ограничений на ядра/странжлеты — X1 (de Rújula–Glashow 1984)
 до X13 (CTAO/HESS J1731-347 2025), включая X9 (SQM-ISS на МКС) и X10 (IceCube 2025) —
-с адресами строк в [`monolith/roadmap_research/roadmap_results.json`](QHB/monolith/roadmap_research/roadmap_results.json).
+с адресами строк в [`monolith/roadmap_research/roadmap_results.json`](QHB/monolith/roadmap_research/roadmap_results.jsonNone).
 Фальсификатор всего сравнительного слоя: подтверждённый кандидат-наггет выше любой X-строки.
-**Iron-QA ворота** (4 гейта в [`tools/`](QHB/tools/)): `check_json` (каждый JSON с layer-meta) ·
+**Iron-QA ворота** (4 гейта в [`tools/`](QHB/tools/None)): `check_json` (каждый JSON с layer-meta) ·
 `check_numbers` (магистральные числа через dotted-path с допусками) ·
 `check_release` (версия/CHANGELOG/суммы/ссылки) · `check_lean_kernels` (нет `sorry`).
 
@@ -1129,17 +1129,17 @@ C7 туннель · C8 бутстрап · C9 фазкарта · C10 моде�
 
 | Артефакт | Объём | Путь |
 |---|---|---|
-| Канонический пакет `qhb` (9 модулей: core, vortex, asymmetry, phase_map, claims, …) | ~1 500 строк | [`qhb/`](QHB/qhb/) |
-| Реестр утверждений | **30 claim'ов** (7 exact · 12 measured-law · 9 honest-negative · 1 hypothesis · 1 comparison) — у каждого RU/EN-формулировка, фальсификатор и 5-полевой бюджет | [`data/claims.json`](QHB/data/claims.json) |
-| Тесты | **154 collected** (63 функции, 7 файлов) | [`tests/`](QHB/tests/) |
-| Монография (17 глав + прил. A, RU/EN × PDF/DOCX) | 63/61 стр. | [`MONOGRAPH/`](QHB/MONOGRAPH/) |
-| Трёхтомник доков (теория/кампании/15 шагов, RU/EN) | 12 файлов | [`docs/monographs/`](QHB/docs/monographs/) |
-| Lean-слой | 18 закрытых ядер | [`monolith/lean/`](QHB/monolith/lean/) |
-| Аналитический слой v2.2.0 (T19 griddev 0.0 · космология: t_death = 673·t_c, t_lim = 4.04×10⁻¹¹, скала 22 порядков · 5 лестниц) | 4 скрипта + 3 JSON | [`monolith/analytic_layer/`](QHB/monolith/analytic_layer/) |
-| Роадмап-слой v2.1.0 (R1–R7) + extra-слой v2.0.0 (dps=100, кросс-версия 4.18×10⁻⁵) | скрипты + JSON | [`monolith/roadmap_research/`](QHB/monolith/roadmap_research/) |
-| Книга Excel (25 листов) | 1 XLSX | [`workbook/QHB_results_v1.3.0.xlsx`](QHB/workbook/) |
-| Лендинг GitHub Pages | index.html + баннеры | [`docs/index.html`](QHB/docs/index.html) |
-| Legacy-снимок v1.2.0 (11 кампаний, IVP-11, 3 анимации, двойники) | полный пакет | [`legacy_v1.2.0/`](QHB/legacy_v1.2.0/) |
+| Канонический пакет `qhb` (9 модулей: core, vortex, asymmetry, phase_map, claims, …) | ~1 500 строк | [`qhb/`](QHB/qhb/None) |
+| Реестр утверждений | **30 claim'ов** (7 exact · 12 measured-law · 9 honest-negative · 1 hypothesis · 1 comparison) — у каждого RU/EN-формулировка, фальсификатор и 5-полевой бюджет | [`data/claims.json`](QHB/data/claims.jsonNone) |
+| Тесты | **154 collected** (63 функции, 7 файлов) | [`tests/`](QHB/tests/None) |
+| Монография (17 глав + прил. A, RU/EN × PDF/DOCX) | 63/61 стр. | [`MONOGRAPH/`](QHB/MONOGRAPH/None) |
+| Трёхтомник доков (теория/кампании/15 шагов, RU/EN) | 12 файлов | [`docs/monographs/`](QHB/docs/monographs/None) |
+| Lean-слой | 18 закрытых ядер | [`monolith/lean/`](QHB/monolith/lean/None) |
+| Аналитический слой v2.2.0 (T19 griddev 0.0 · космология: t_death = 673·t_c, t_lim = 4.04×10⁻¹¹, скала 22 порядков · 5 лестниц) | 4 скрипта + 3 JSON | [`monolith/analytic_layer/`](QHB/monolith/analytic_layer/None) |
+| Роадмап-слой v2.1.0 (R1–R7) + extra-слой v2.0.0 (dps=100, кросс-версия 4.18×10⁻⁵) | скрипты + JSON | [`monolith/roadmap_research/`](QHB/monolith/roadmap_research/None) |
+| Книга Excel (25 листов) | 1 XLSX | [`workbook/QHB_results_v1.3.0.xlsx`](QHB/workbook/None) |
+| Лендинг GitHub Pages | index.html + баннеры | [`docs/index.html`](QHB/docs/index.htmlNone) |
+| Legacy-снимок v1.2.0 (11 кампаний, IVP-11, 3 анимации, двойники) | полный пакет | [`legacy_v1.2.0/`](QHB/legacy_v1.2.0/None) |
 
 ---
 
@@ -1159,13 +1159,13 @@ $$
 (проверено при решёточном $\kappa_T>2.62$, 95% CL, BF(GUE/Poi) ≥ 99; в best-fit
 $\hat\kappa_T=8.45$ — BF = 510, «decisive»). Новых полей, масштабов и симметрий не
 вводится. Полная цепь и аргумент эпистемической парности:
-[`docs/qcd_bridge/README.md`](docs/qcd_bridge/README.md).
+[`docs/qcd_bridge/README.md`](docs/qcd_bridge/README.mdNone).
 
 | Артефакт | Содержание |
 |---|---|
-| Монографии | [`docs/qcd_bridge/choptyuk_qcd_bridge.pdf`](docs/qcd_bridge/choptyuk_qcd_bridge.pdf) + RU/EN DOCX в [`monograph/`](monograph/) (9 секций, ~23 МБ каждый) |
-| [`code/`](code/) — движки | Python (канон) · Julia · Java (без внешних зависимостей) · Next.js web — отчёты в **7 форматах** в каждом |
-| [`QCD Bridge/`](QCD%20Bridge/) — артефакты | **55 фигур** (9 секций × 3D+4D × PNG 600 DPI + PDF + SVG), **19 анимаций** (9 MP4 + 9 GIF 4D + манифесты), конфиги верификации, образцы отчётов 7 форматов × 2 движка |
+| Монографии | [`docs/qcd_bridge/choptyuk_qcd_bridge.pdf`](docs/qcd_bridge/choptyuk_qcd_bridge.pdfNone) + RU/EN DOCX в [`monograph/`](monograph/None) (9 секций, ~23 МБ каждый) |
+| [`code/`](code/None) — движки | Python (канон) · Julia · Java (без внешних зависимостей) · Next.js web — отчёты в **7 форматах** в каждом |
+| [`QCD Bridge/`](QCD%20Bridge/None) — артефакты | **55 фигур** (9 секций × 3D+4D × PNG 600 DPI + PDF + SVG), **19 анимаций** (9 MP4 + 9 GIF 4D + манифесты), конфиги верификации, образцы отчётов 7 форматов × 2 движка |
 | 9 секций | O_χ RMT → RMT-свееп → лестница K3 → N-скейлинг → τ-релаксация → κ_T решётка → совпадение Кабиббо → CP-цепочка → джет-мост CMS HIN-25-012 |
 
 ```bash
@@ -1203,7 +1203,7 @@ SVG, манифест с параметрами и elapsed-временем ка
 
 ### VII. DSI laboratory — 7 детерминированных экспериментов
 
-[`dsi_lab/`](dsi_lab/) — самодостаточный пакет (без зависимостей от родительского репо,
+[`dsi_lab/`](dsi_lab/None) — самодостаточный пакет (без зависимостей от родительского репо,
 воспроизводимость ~1e-13) вокруг динамики спектральных инвариантов:
 
 | Эксперимент | Суть | Результат |
@@ -1217,15 +1217,15 @@ SVG, манифест с параметрами и elapsed-временем ка
 | exp7 | порог e ≥ 1 | теоремы A/B/C доказаны (тождество 5.9e-16 на 24 000 парах) |
 
 Артефакты: 7 JSON-вердиктов, 15 фигур × RU/EN, 8 отчётов (PDF+DOCX × EN/RU),
-**51 pytest-проверка**, пакет-движок [`dsilab/`](dsi_lab/dsilab/README.md),
-Lean 4-слой [`lean4/`](dsi_lab/lean4/README.md), шести-языковое ядро
-[`multilang/`](dsi_lab/multilang/README.md), логотип/аватары и стартовые
-анимации, реестр утверждений [`docs/claim_ledger.md`](dsi_lab/docs/claim_ledger.md)
-и монографии EN/RU [`monograph/`](dsi_lab/monograph/README.md).
+**51 pytest-проверка**, пакет-движок [`dsilab/`](dsi_lab/dsilab/README.mdNone),
+Lean 4-слой [`lean4/`](dsi_lab/lean4/README.mdNone), шести-языковое ядро
+[`multilang/`](dsi_lab/multilang/README.mdNone), логотип/аватары и стартовые
+анимации, реестр утверждений [`docs/claim_ledger.md`](dsi_lab/docs/claim_ledger.mdNone)
+и монографии EN/RU [`monograph/`](dsi_lab/monograph/README.mdNone).
 
 ### VIII. Audit & Transfer Appendix (v1.0)
 
-[`audit_transfer/`](audit_transfer/) — редакторски-верификационное приложение к монографиям:
+[`audit_transfer/`](code/audit_transfer/None) — редакторски-верификационное приложение к монографиям:
 три результата, полностью машинно-верифицированных (Python + Julia, детерминировано, ноль
 подгоночных параметров):
 
@@ -1268,11 +1268,11 @@ cd audit_transfer/julia && julia audit_transfer.jl   # Julia (только stdli
 </table>
 
 > [!TIP]
-> Полные наборы: CHB — 7 сюжетов × 4 варианта ([`figures/ru/dark/…`](Collapse%20Hawking%20Bridge/figures/ru/dark/))
-> и 17 архитектур × 4 варианта в 600 DPI ([`figures_hires/`](Collapse%20Hawking%20Bridge/figures_hires/ru/dark/));
-> Einstein Direct — 10 сюжетов ([`figures/fig_ru/`](Einstein%20Direct/figures/fig_ru/), [`fig_en/`](Einstein%20Direct/figures/fig_en/));
-> QCD Bridge — 9 секций × 3D+4D ([`QCD Bridge/figures/`](QCD%20Bridge/figures/), манифест прилагается);
-> QHB — 16 сюжетов роадмапа/аналитики ([`monolith/`](QHB/monolith/)) и ~200 фигур в [`QHB/docs/`](QHB/docs/).
+> Полные наборы: CHB — 7 сюжетов × 4 варианта ([`figures/ru/dark/…`](Collapse%20Hawking%20Bridge/figures/ru/dark/None))
+> и 17 архитектур × 4 варианта в 600 DPI ([`figures_hires/`](Collapse%20Hawking%20Bridge/figures_hires/ru/dark/None));
+> Einstein Direct — 10 сюжетов ([`figures/fig_ru/`](Einstein%20Direct/figures/fig_ru/None), [`fig_en/`](Einstein%20Direct/figures/fig_en/None));
+> QCD Bridge — 9 секций × 3D+4D ([`QCD Bridge/figures/`](QCD%20Bridge/figures/None), манифест прилагается);
+> QHB — 16 сюжетов роадмапа/аналитики ([`monolith/`](QHB/monolith/None)) и ~200 фигур в [`QHB/docs/`](QHB/docs/None).
 
 ---
 
@@ -1285,17 +1285,17 @@ cd audit_transfer/julia && julia audit_transfer.jl   # Julia (только stdli
 
 | Публикация | Языки | Форматы | Где |
 |---|---|---|---|
-| **«Спинорные поправки b-C и a-C и решение проблемы Хоптюка»** — исходная монография | RU · EN | DOCX + PDF + LaTeX | [`docs/monograph/`](docs/monograph/) (`Choptyuk_Monograph_*_Final` · `Braking_*_Enhanced`) |
-| **Двуязычная верификационная монография** — «что было верифицировано, как и с каким вердиктом»: полный честный отчёт всей программы, публикуется **без метаданных документа** | RU/EN | PDF + DOCX | [`monograph/verification_monograph_bilingual.pdf`](monograph/verification_monograph_bilingual.pdf) |
-| **QCD-мост: сильная CP** — спутниковая монография (9 секций) | RU · EN | DOCX (+ PDF в docs) | [`monograph/choptyuk_qcd_bridge_*.docx`](monograph/) |
-| **Цикл из 20 теорем** — двадцать самодостаточных монографий-теорем | EN + RU | DOCX + PDF × 20 × 2 = **80 файлов** | [`theorems12/`](theorems12/) |
-| **Einstein Direct**: отчёты кампаний (report), hexcycle-отчёты, монография открытых вопросов OPEN9 | RU · EN | PDF × 2 + PDF × 2 + DOCX/PDF × 2 | [`Einstein Direct/`](Einstein%20Direct/) + [`open9/monographs/`](Einstein%20Direct/open9/monographs/) |
-| **CHB**: том теорем T1–T10 + энциклопедическое приложение (13 частей) | RU · EN | DOCX + PDF × 2 × 2 = 8 документов | [`Collapse Hawking Bridge/monograph/`](Collapse%20Hawking%20Bridge/monograph/) |
-| **QHB**: единая монография (17 глав) + трёхтомник доков | RU · EN | PDF/DOCX × 2 + 12 файлов | [`QHB/MONOGRAPH/`](QHB/MONOGRAPH/) + [`QHB/docs/monographs/`](QHB/docs/monographs/) |
-| **QHB legacy v1.2.0**: теоремы + приложение | RU · EN | DOCX + PDF × 2 × 2 | [`QHB/legacy_v1.2.0/monograph/`](QHB/legacy_v1.2.0/monograph/) |
-| **DSI lab**: аналитическая атака + отчёт открытых проблем (+ обложки) | EN · RU | PDF + DOCX × 2 × 2 | [`dsi_lab/reports/`](dsi_lab/) |
-| **Audit & Transfer**: приложение «Аудит и перенос» + статья леммы Ш.3 | RU | PDF + LaTeX + обложки | [`audit_transfer/appendix/`](audit_transfer/appendix/) · [`lemma_article/`](audit_transfer/lemma_article/) |
-| Jupyter-ноутбук верификации (18 ячеек, self-contained) | — | .ipynb | [`notebooks/choptyuk_verification.ipynb`](notebooks/choptyuk_verification.ipynb) |
+| **«Спинорные поправки b-C и a-C и решение проблемы Хоптюка»** — исходная монография | RU · EN | DOCX + PDF + LaTeX | [`docs/monograph/`](docs/monograph/None) (`Choptyuk_Monograph_*_Final` · `Braking_*_Enhanced`) |
+| **Двуязычная верификационная монография** — «что было верифицировано, как и с каким вердиктом»: полный честный отчёт всей программы, публикуется **без метаданных документа** | RU/EN | PDF + DOCX | [`monograph/verification_monograph_bilingual.pdf`](monograph/verification_monograph_bilingual.pdfNone) |
+| **QCD-мост: сильная CP** — спутниковая монография (9 секций) | RU · EN | DOCX (+ PDF в docs) | [`monograph/choptyuk_qcd_bridge_*.docx`](monograph/None) |
+| **Цикл из 20 теорем** — двадцать самодостаточных монографий-теорем | EN + RU | DOCX + PDF × 20 × 2 = **80 файлов** | [`theorems12/`](theorems12/None) |
+| **Einstein Direct**: отчёты кампаний (report), hexcycle-отчёты, монография открытых вопросов OPEN9 | RU · EN | PDF × 2 + PDF × 2 + DOCX/PDF × 2 | [`Einstein Direct/`](Einstein%20Direct/None) + [`open9/monographs/`](Einstein%20Direct/open9/monographs/None) |
+| **CHB**: том теорем T1–T10 + энциклопедическое приложение (13 частей) | RU · EN | DOCX + PDF × 2 × 2 = 8 документов | [`Collapse Hawking Bridge/monograph/`](Collapse%20Hawking%20Bridge/monograph/None) |
+| **QHB**: единая монография (17 глав) + трёхтомник доков | RU · EN | PDF/DOCX × 2 + 12 файлов | [`QHB/MONOGRAPH/`](QHB/MONOGRAPH/None) + [`QHB/docs/monographs/`](QHB/docs/monographs/None) |
+| **QHB legacy v1.2.0**: теоремы + приложение | RU · EN | DOCX + PDF × 2 × 2 | [`QHB/legacy_v1.2.0/monograph/`](QHB/legacy_v1.2.0/monograph/None) |
+| **DSI lab**: аналитическая атака + отчёт открытых проблем (+ обложки) | EN · RU | PDF + DOCX × 2 × 2 | [`dsi_lab/reports/`](dsi_lab/None) |
+| **Audit & Transfer**: приложение «Аудит и перенос» + статья леммы Ш.3 | RU | PDF + LaTeX + обложки | [`audit_transfer/appendix/`](code/audit_transfer/appendix/None) · [`lemma_article/`](code/audit_transfer/lemma_article/None) |
+| Jupyter-ноутбук верификации (18 ячеек, self-contained) | — | .ipynb | [`notebooks/choptyuk_verification.ipynb`](notebooks/choptyuk_verification.ipynbNone) |
 
 ---
 
@@ -1305,11 +1305,11 @@ cd audit_transfer/julia && julia audit_transfer.jl   # Julia (только stdli
 
 | Ресурс | Что это | Ссылка |
 |---|---|---|
-| 🌐 **Сайт документации** | MkDocs Material (API, туториалы: quick-start, LIGO-анализ, интерактивное меню; математика: кривая Кляйна, K3, Дирак; разработка: CI/CD, релизы) | [wild8highlander.github.io/choptuik_ac_bc](https://wild8highlander.github.io/choptuik_ac_bc/) · исходники: [`docs-site/`](docs-site/) |
-| 📁 **Досье верификации** | 915-строчное самодостаточное досье **каждой** верификации: что проверено, какой машиной, какие числа, какой вердикт, какие оговорки и точная команда воспроизведения | [`verification/README.md`](verification/README.md) |
-| 🏛️ **Архитектура** | Mermaid-диаграмма «теория → 4 реализации → CI/CD» | [`docs/architecture/ARCHITECTURE.md`](docs/architecture/ARCHITECTURE.md) |
-| 🔌 **REST API** | документация Java-вебприложения (`/api/verify`, `/api/reports?format=…`) | [`docs/api/REST_API.md`](docs/api/REST_API.md) |
-| 📓 **Ноутбук** | пошаговая верификация: спинорные фазы → инварианты Кляйна → Дирак → формула Хоптюка → свипы → таблица «посчитано vs эталон» | [`notebooks/`](notebooks/) |
+| 🌐 **Сайт документации** | MkDocs Material (API, туториалы: quick-start, LIGO-анализ, интерактивное меню; математика: кривая Кляйна, K3, Дирак; разработка: CI/CD, релизы) | [wild8highlander.github.io/choptuik_ac_bc](https://wild8highlander.github.io/choptuik_ac_bc/None) · исходники: [`docs-site/`](docs/docs-site/None) |
+| 📁 **Досье верификации** | 915-строчное самодостаточное досье **каждой** верификации: что проверено, какой машиной, какие числа, какой вердикт, какие оговорки и точная команда воспроизведения | [`verification/README.md`](verification/README.mdNone) |
+| 🏛️ **Архитектура** | Mermaid-диаграмма «теория → 4 реализации → CI/CD» | [`docs/architecture/ARCHITECTURE.md`](docs/architecture/ARCHITECTURE.mdNone) |
+| 🔌 **REST API** | документация Java-вебприложения (`/api/verify`, `/api/reports?format=…`) | [`docs/api/REST_API.md`](docs/api/REST_API.mdNone) |
+| 📓 **Ноутбук** | пошаговая верификация: спинорные фазы → инварианты Кляйна → Дирак → формула Хоптюка → свипы → таблица «посчитано vs эталон» | [`notebooks/`](notebooks/None) |
 | 🗺️ **README каждой папки** | детальный англоязычный readme в каждом каталоге (167 markdown-файлов в репо) | — |
 
 Карта разделов сайта (`docs-site/docs/`):
@@ -1342,7 +1342,7 @@ cd audit_transfer/julia && julia audit_transfer.jl   # Julia (только stdli
 | `stale.yml` | ежедневно | авто-стайл зависших issues/PR |
 | `greeting.yml` | issues/PR opened | приветствие новых участников |
 | `labeler.yml` | PR/issues | авто-разметка по путям и заголовкам |
-| `link-check.yml` | push/PR по `*.md`, ежемесячно | markdown-link-check (config: [`mlc_config.json`](.github/mlc_config.json)) |
+| `link-check.yml` | push/PR по `*.md`, ежемесячно | markdown-link-check (config: [`mlc_config.json`](.github/mlc_config.jsonNone)) |
 
 ### Воспроизводимость — один командой
 
@@ -1356,27 +1356,27 @@ make docker-run   # полный прогон через Docker
 
 | Механизм | Детали |
 |---|---|
-| **Docker Compose (3 сервиса)** | [`docker/docker-compose.yml`](docker/): `python-verify` (3.12-slim + OpenBLAS), `interactive-viz` (node:20, :3000), `java-webapp` (maven + temurin 17, :8080) |
-| **Dev Container** | ubuntu-22.04 с предустановленными Python 3.12 (+JupyterLab), Julia 1.10, Java 17, Node 20; порты 3000/8080/8888; расширения VS Code; [`.devcontainer/`](.devcontainer/) |
+| **Docker Compose (3 сервиса)** | [`docker/docker-compose.yml`](docker/None): `python-verify` (3.12-slim + OpenBLAS), `interactive-viz` (node:20, :3000), `java-webapp` (maven + temurin 17, :8080) |
+| **Dev Container** | ubuntu-22.04 с предустановленными Python 3.12 (+JupyterLab), Julia 1.10, Java 17, Node 20; порты 3000/8080/8888; расширения VS Code; [`.devcontainer/`](.devcontainer/None) |
 | **Pre-commit (15 хуков)** | ruff + ruff-format, mypy, prettier, markdownlint, shellcheck, check-yaml/json/toml, detect-private-key, **no-commit-to-branch main**, лимит файлов 1 МБ |
 | **Dependabot (5 экосистем)** | pip ×2 (python + docs-site), npm (Interactive Viz), maven (java-webapp), github-actions |
 | **BLAS-дисциплина** | все числовые машины пинят число потоков BLAS = 1: многопоточный LAPACK перетасовывает околокритическую бисекцию и ломает воспроизводимость |
-| **Zenodo DOI** | постоянный DOI-архив каждого релиза: [10.5281/zenodo.15152720](https://doi.org/10.5281/zenodo.15152720) |
-| **Read the Docs** | конфиг [.readthedocs.yaml](.readthedocs.yaml) (Sphinx) |
-| **Codecov** | цель 80% (проект и патч), 5 компонентов ([codecov.yml](codecov.yml)) |
+| **Zenodo DOI** | постоянный DOI-архив каждого релиза: [DOI: назначается Zenodo при первой загрузке](https://zenodo.org/uploads/newNone) |
+| **Read the Docs** | конфиг [.readthedocs.yaml](.readthedocs.yamlNone) (Sphinx) |
+| **Codecov** | цель 80% (проект и патч), 5 компонентов ([codecov.yml](codecov.ymlNone)) |
 
 ### Детали четырёх реализаций (Программа I)
 
 | Реализация | Внутри |
 |---|---|
-| [`python/`](python/) | `src/` — 6 слоёв: **core** (klein_curve, spinor_phases, dirac_operator, choptyuk_formula, surfaces, hypothesis, qnm, enhanced_verification) · **verification** (verify_all, verify_enhanced) · **simulation** (свипы δ_C, λ₁) · **visualization** (600 DPI + PDF) · **reporting** (7 форматов) · **ui** (интерактивное меню); `config/` + 3 пресета (standard, high_precision, ligo_analysis); **78 тест-функций** |
-| [`julia/`](julia/) | 13 модулей `src/` (полное зеркало) + зонтичный `ChoptyukSpinor.jl`; `run.jl` CLI; **16 `@testset`** в `test/runtests.jl`; config + пресеты |
-| [`java-webapp/`](java-webapp/) | Spring Boot 17, порт 8080; **4 контроллера** (Web, Verification, Enhanced, Report) · **4 сервиса** (Verification, Simulation, Plot, Report) · **10 моделей** (KleinCurve, SpinorPhases, DiracOperator, ChoptyukFormula, K3Surface, TyukovskyEquation, EinsteinQNMCorrection, QNMEvent, SurfaceSpec, HypothesisConfig); Thymeleaf-страницы dashboard/verify/simulate/hypothesis/reports; Apache Commons Math + JFreeChart + iText + POI |
-| [`Interactive Viz/`](Interactive%20Viz/) | Next.js 15 + React 19 + TypeScript + Tailwind + recharts + mathjs; **8 маршрутов**: `/` (дашборд) · `/verify` · `/simulate` · `/hypothesis` · `/qnm` · `/surfaces` · `/structures` (64 структуры) · `/enhanced` (K3, Тюковский, GR QNM); компоненты live-chart, metric-card, parameter-slider, verification-status; всё считается client-side (`src/lib/compute.ts`) |
+| [`python/`](code/python/None) | `src/` — 6 слоёв: **core** (klein_curve, spinor_phases, dirac_operator, choptyuk_formula, surfaces, hypothesis, qnm, enhanced_verification) · **verification** (verify_all, verify_enhanced) · **simulation** (свипы δ_C, λ₁) · **visualization** (600 DPI + PDF) · **reporting** (7 форматов) · **ui** (интерактивное меню); `config/` + 3 пресета (standard, high_precision, ligo_analysis); **78 тест-функций** |
+| [`julia/`](code/julia/None) | 13 модулей `src/` (полное зеркало) + зонтичный `ChoptyukSpinor.jl`; `run.jl` CLI; **16 `@testset`** в `test/runtests.jl`; config + пресеты |
+| [`java-webapp/`](code/java-webapp/None) | Spring Boot 17, порт 8080; **4 контроллера** (Web, Verification, Enhanced, Report) · **4 сервиса** (Verification, Simulation, Plot, Report) · **10 моделей** (KleinCurve, SpinorPhases, DiracOperator, ChoptyukFormula, K3Surface, TyukovskyEquation, EinsteinQNMCorrection, QNMEvent, SurfaceSpec, HypothesisConfig); Thymeleaf-страницы dashboard/verify/simulate/hypothesis/reports; Apache Commons Math + JFreeChart + iText + POI |
+| [`Interactive Viz/`](Interactive%20Viz/None) | Next.js 15 + React 19 + TypeScript + Tailwind + recharts + mathjs; **8 маршрутов**: `/` (дашборд) · `/verify` · `/simulate` · `/hypothesis` · `/qnm` · `/surfaces` · `/structures` (64 структуры) · `/enhanced` (K3, Тюковский, GR QNM); компоненты live-chart, metric-card, parameter-slider, verification-status; всё считается client-side (`src/lib/compute.ts`) |
 
 ### Дизайн-система фигур «Ink & Gold»
 
-Все графики репозитория следуют единому стилю (модуль [`scripts/figstyle.py`](Collapse%20Hawking%20Bridge/scripts/figstyle.py)):
+Все графики репозитория следуют единому стилю (модуль [`scripts/figstyle.py`](Collapse%20Hawking%20Bridge/scripts/figstyle.pyNone)):
 
 - **тёмная тема**: фон `#0d0b08`, тушь `#f2ead8`, золото `#d4af37`; **светлая**: фон `#faf6ec`, тушь `#1c1a15`, золото `#a8811c`;
 - каждая фигура строится в двух языках (RU/EN — словарь из 28 ключей меток) и двух темах — 4 варианта на сюжет;
@@ -1400,12 +1400,12 @@ make docker-run   # полный прогон через Docker
 
 | Задача | Где | Сложность |
 |---|---|---|
-| воспроизвести любое число индекса воспроизведения и сверить JSON | [индекс](#индекс-воспроизведения-каждое-число--команда--json) | ★ |
-| исполнить близнецов Julia/Rust/Go CHB и задiffить 12 величин | [`multilang/`](Collapse%20Hawking%20Bridge/multilang/) | ★★ |
-| собрать Lean-слой QHB и проверить отсутствие `sorryAx` | [`monolith/lean/`](QHB/monolith/lean/) | ★★ |
+| воспроизвести любое число индекса воспроизведения и сверить JSON | [индекс](#индекс-воспроизведения-каждое-число--команда--jsonNone) | ★ |
+| исполнить близнецов Julia/Rust/Go CHB и задiffить 12 величин | [`multilang/`](Collapse%20Hawking%20Bridge/multilang/None) | ★★ |
+| собрать Lean-слой QHB и проверить отсутствие `sorryAx` | [`monolith/lean/`](QHB/monolith/lean/None) | ★★ |
 | перепроверить p = 0.879±0.050 (закон пола) независимым фитом | IVP-12 CHB | ★★★ |
 | перевести английский README пакета на русский (или наоборот) | любой пакет | ★★ |
-| новые X-строки внешних ограничений QHB (X14+) с веб-подтверждением | [`roadmap_research/`](QHB/monolith/roadmap_research/) | ★★ |
+| новые X-строки внешних ограничений QHB (X14+) с веб-подтверждением | [`roadmap_research/`](QHB/monolith/roadmap_research/None) | ★★ |
 
 <a id="архитектура-конвейеров"></a>
 
@@ -1733,7 +1733,7 @@ $b_{Ch}$ и якоре Δ·γ.
 теоремы T1–T20, парные часы, факторизации); **(2) детерминированные измерения** с бюджетами
 (A*, пол, эхо, зазор QHB); **(3) сравнения с литературой** (γ_Ch, Δ ≈ 3.44 — не подгонка);
 **(4) гипотезы** (QNM-фактор, сильная CP, септиниальная гипотеза) — всегда помечены
-и снабжены фальсификаторами. Реестр — в разделе [честности](#реестр-честности-доказано--подтверждено--отвергнуто--отозвано).
+и снабжены фальсификаторами. Реестр — в разделе [честности](#реестр-честности-доказано--подтверждено--отвергнуто--отозваноNone).
 </details>
 
 <details>
@@ -1758,8 +1758,8 @@ SymPy-вывод из действия Гильберта — 1.9 с.
 <summary><b>Q: Как внести вклад, если репозиторий одного автора?</b></summary>
 
 **A:** Самый ценный вклад — **воспроизведение** чисел (шаблон Verification Discrepancy)
-и независимые перепроверки машин. Процесс — в [CONTRIBUTING.md](CONTRIBUTING.md),
-модель управления — в [GOVERNANCE.md](GOVERNANCE.md), помощь — в [SUPPORT.md](SUPPORT.md).
+и независимые перепроверки машин. Процесс — в [CONTRIBUTING.md](CONTRIBUTING.mdNone),
+модель управления — в [GOVERNANCE.md](GOVERNANCE.mdNone), помощь — в [SUPPORT.md](SUPPORT.mdNone).
 PR проходят тот же CI и ревью CODEOWNERS.
 </details>
 
@@ -1767,15 +1767,15 @@ PR проходят тот же CI и ревью CODEOWNERS.
 <summary><b>Q: Почему русский главный README, а не английский?</b></summary>
 
 **A:** Автор — русскоязычный, и главный README написан на его рабочем языке; английская
-компактная витрина — [`README.md`](README.md). Внутри пакетов конвенция обратная:
-[`README.md`](Collapse%20Hawking%20Bridge/README.md) — EN, [`README.ru.md`](Collapse%20Hawking%20Bridge/README.ru.md) — RU-зеркало;
+компактная витрина — [`README.md`](README.mdNone). Внутри пакетов конвенция обратная:
+[`README.md`](Collapse%20Hawking%20Bridge/README.mdNone) — EN, [`README.ru.md`](Collapse%20Hawking%20Bridge/README.ru.mdNone) — RU-зеркало;
 научные термины в обоих языках унифицированы глоссарием выше.
 </details>
 
 <details>
 <summary><b>Q: Могу ли я использовать это в своей работе?</b></summary>
 
-**A:** Просмотр, цитирование и академическая ссылка — да ([LICENSE](LICENSE), Isaev Proprietary).
+**A:** Просмотр, цитирование и академическая ссылка — да ([LICENSE](LICENSENone), Isaev Proprietary).
 Копирование, модификация, распространение и коммерческое использование — только с письменного
 разрешения автора. Для цитирования отдельных пакетов — их `CITATION.cff` (кнопка «Cite this
 repository» на GitHub читает корневой файл автоматически).
@@ -1819,12 +1819,12 @@ repository» на GitHub читает корневой файл автомати
 
 | Сюжет | Формат | Языки | Что показывает | Где |
 |---|---|---|---|---|
-| **anim_01_evaporation** | GIF + MP4 h264 | RU · EN | переход Пейджа: M(t) = M₀(1−t/t_evap)^(1/3), фаза меняется точно при τ* = 1−2^(−3/2) | [CHB/ru](Collapse%20Hawking%20Bridge/animations/ru/) · [en](Collapse%20Hawking%20Bridge/animations/en/) |
+| **anim_01_evaporation** | GIF + MP4 h264 | RU · EN | переход Пейджа: M(t) = M₀(1−t/t_evap)^(1/3), фаза меняется точно при τ* = 1−2^(−3/2) | [CHB/ru](Collapse%20Hawking%20Bridge/animations/ru/None) · [en](Collapse%20Hawking%20Bridge/animations/en/None) |
 | **anim_02_bifurcation** | GIF + MP4 | RU · EN | рождение бифуркации f̃(ε) по 13 committed-прогонам + линия ε½ = 4.86e-3 | там же |
 | **anim_03_slowdown** | GIF + MP4 | RU · EN | критическое замедление v_qmax вдоль ln ε, фит v = a + b·ln ε (b = −0.0334) | там же |
 | **anim_04_floor_law** | GIF + MP4 | RU · EN | три по-сеточных пола (0.0155 / 8.575e-3 / 4.245e-3) приземляются по очереди + гида (13±1)/N | там же |
-| **fig_s1…s9_*_4d_anim** | GIF + MP4 | EN | 9 секций QCD-моста в 4D-эволюции (O_χ-спектр → RMT-свееп → лестница K3 → … → джет-мост) | [QCD Bridge/animations](QCD%20Bridge/animations/) |
-| **3 legacy-анимации QHB** | GIF + MP4 | RU · EN | зазор, фазовая карта, туннельное окно издания v1.2.0 | [QHB/legacy_v1.2.0/animations](QHB/legacy_v1.2.0/animations/) |
+| **fig_s1…s9_*_4d_anim** | GIF + MP4 | EN | 9 секций QCD-моста в 4D-эволюции (O_χ-спектр → RMT-свееп → лестница K3 → … → джет-мост) | [QCD Bridge/animations](QCD%20Bridge/animations/None) |
+| **3 legacy-анимации QHB** | GIF + MP4 | RU · EN | зазор, фазовая карта, туннельное окно издания v1.2.0 | [QHB/legacy_v1.2.0/animations](QHB/legacy_v1.2.0/animations/None) |
 
 Все анимации детерминированы (`FuncAnimation`, без RNG), генерируются скриптами из
 committed-данных (`make_animations.py` CHB; `generate_animations_4d.py` QCD Bridge) и
@@ -2071,25 +2071,25 @@ cd "Interactive Viz" && npm install && npm run dev                     # :3000
 | Функция | Состояние | Где |
 |---|---|---|
 | **README-форматирование** | Mermaid (mindmap + flowchart + timeline), KaTeX ($$…$$), alerts `[!NOTE]/[!TIP]/[!IMPORTANT]/[!WARNING]`, `<details>`, `<picture>` dark/light, HTML-таблицы, якоря, стена бейджей (40+) | этот файл |
-| **Actions (11 воркфлоу)** | CI-матрица 3 ОС × 3 Python, lint, Pages, Release (sigstore), Scorecard, periodic-verify, stale, greeting, labeler, link-check, verify-audit-transfer | [`.github/workflows/`](.github/workflows/) |
-| **Issue-шаблоны (7)** | Bug Report / Feature Request / Research Question (YAML) + New Surface / Verification Discrepancy (MD), blank issues отключены, contact links на Discussions | [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE/) |
-| **Discussion-шаблоны (3)** | New Mathematical Result · Q&A · Verification Discrepancy Report | [`.github/DISCUSSION_TEMPLATE/`](.github/DISCUSSION_TEMPLATE/) |
-| **PR-шаблон** | чекбоксы типов изменений + блок «Verification Impact» (4 уровня влияния на верификацию + Changed Constants) | [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md) |
-| **Release notes config** | автокатегории релизов (breaking / theorems / campaigns / docs / infra) — конфиг перенесён в `.github/release.yml`, где его читает GitHub | [`.github/release.yml`](.github/release.yml) |
-| **CODEOWNERS** | единственный владелец всех путей | [`CODEOWNERS`](CODEOWNERS) |
-| **SUPPORT / GOVERNANCE** | где получить помощь; модель единственного мейнтейнера | [`SUPPORT.md`](SUPPORT.md) · [`GOVERNANCE.md`](GOVERNANCE.md) |
-| **FUNDING** | GitHub Sponsors + Zenodo/DOI | [`.github/FUNDING.yml`](.github/FUNDING.yml) |
-| **CITATION.cff** | машиночитаемое цитирование (срабатывает кнопка «Cite this repository») | [`CITATION.cff`](CITATION.cff) |
-| **Zenodo DOI** | версионируемые снапшоты каждого релиза | [10.5281/zenodo.15152720](https://doi.org/10.5281/zenodo.15152720) |
-| **SECURITY.md** | политика безопасности (вычислительные ошибки → Verification Discrepancy issue) | [`SECURITY.md`](SECURITY.md) |
-| **GitHub Pages** | сайт MkDocs Material + онлайн-демо | [wild8highlander.github.io/choptuik_ac_bc](https://wild8highlander.github.io/choptuik_ac_bc/) |
-| **Dependabot** | 5 экосистем: pip ×2, npm, maven, github-actions | [`.github/dependabot.yml`](.github/dependabot.yml) |
-| **Авто-лейблы** | path-based + title-based конфиги | [`.github/labeler/`](.github/labeler/) |
-| **Code quality** | pre-commit (15 хуков), markdownlint-конфиг (`.markdownlint.jsonc` + `.markdownlintignore`), Codecov (80%), editorconfig | [`.pre-commit-config.yaml`](.pre-commit-config.yaml) |
+| **Actions (11 воркфлоу)** | CI-матрица 3 ОС × 3 Python, lint, Pages, Release (sigstore), Scorecard, periodic-verify, stale, greeting, labeler, link-check, verify-audit-transfer | [`.github/workflows/`](.github/workflows/None) |
+| **Issue-шаблоны (7)** | Bug Report / Feature Request / Research Question (YAML) + New Surface / Verification Discrepancy (MD), blank issues отключены, contact links на Discussions | [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE/None) |
+| **Discussion-шаблоны (3)** | New Mathematical Result · Q&A · Verification Discrepancy Report | [`.github/DISCUSSION_TEMPLATE/`](.github/DISCUSSION_TEMPLATE/None) |
+| **PR-шаблон** | чекбоксы типов изменений + блок «Verification Impact» (4 уровня влияния на верификацию + Changed Constants) | [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.mdNone) |
+| **Release notes config** | автокатегории релизов (breaking / theorems / campaigns / docs / infra) — конфиг перенесён в `.github/release.yml`, где его читает GitHub | [`.github/release.yml`](.github/release.ymlNone) |
+| **CODEOWNERS** | единственный владелец всех путей | [`CODEOWNERS`](CODEOWNERSNone) |
+| **SUPPORT / GOVERNANCE** | где получить помощь; модель единственного мейнтейнера | [`SUPPORT.md`](SUPPORT.mdNone) · [`GOVERNANCE.md`](GOVERNANCE.mdNone) |
+| **FUNDING** | GitHub Sponsors + Zenodo/DOI | [`.github/FUNDING.yml`](.github/FUNDING.ymlNone) |
+| **CITATION.cff** | машиночитаемое цитирование (срабатывает кнопка «Cite this repository») | [`CITATION.cff`](CITATION.cffNone) |
+| **Zenodo DOI** | версионируемые снапшоты каждого релиза | [DOI: назначается Zenodo при первой загрузке](https://zenodo.org/uploads/newNone) |
+| **SECURITY.md** | политика безопасности (вычислительные ошибки → Verification Discrepancy issue) | [`SECURITY.md`](SECURITY.mdNone) |
+| **GitHub Pages** | сайт MkDocs Material + онлайн-демо | [wild8highlander.github.io/choptuik_ac_bc](https://wild8highlander.github.io/choptuik_ac_bc/None) |
+| **Dependabot** | 5 экосистем: pip ×2, npm, maven, github-actions | [`.github/dependabot.yml`](.github/dependabot.ymlNone) |
+| **Авто-лейблы** | path-based + title-based конфиги | [`.github/labeler/`](.github/labeler/None) |
+| **Code quality** | pre-commit (15 хуков), markdownlint-конфиг (`.markdownlint.jsonc` + `.markdownlintignore`), Codecov (80%), editorconfig | [`.pre-commit-config.yaml`](.pre-commit-config.yamlNone) |
 | **Соц-превью и аватар** | баннер: `assets/logo/choptyuk_banner_dark.png` (Settings → Social preview); круглый аватар: `assets/logo/choptyuk_avatar_1024.png` | `assets/logo/` |
 | **Рекомендуемые topics** | `gravitation` · `numerical-relativity` · `critical-phenomena` · `qcd` · `lean4` · `julia` · `numpy` · `verification` | Settings → General → Topics |
-| **Контейнеры** | Dev Container (4 языка) + Docker Compose (3 сервиса) | [`.devcontainer/`](.devcontainer/) · [`docker/`](docker/) |
-| **.zenodo.json** | машиночитаемая метадата депозита | [`.zenodo.json`](.zenodo.json) |
+| **Контейнеры** | Dev Container (4 языка) + Docker Compose (3 сервиса) | [`.devcontainer/`](.devcontainer/None) · [`docker/`](docker/None) |
+| **.zenodo.json** | машиночитаемая метадата депозита | [`.zenodo.json`](.zenodo.jsonNone) |
 
 ---
 
@@ -2121,9 +2121,9 @@ cd "Interactive Viz" && npm install && npm run dev                     # :3000
 ```
 
 Для отдельных пакетов — их собственные `CITATION.cff`:
-[`Collapse Hawking Bridge/CITATION.cff`](Collapse%20Hawking%20Bridge/CITATION.cff) ·
-[`QHB/CITATION.cff`](QHB/CITATION.cff). Кнопка **«Cite this repository»** на GitHub
-читает корневой [`CITATION.cff`](CITATION.cff) автоматически.
+[`Collapse Hawking Bridge/CITATION.cff`](Collapse%20Hawking%20Bridge/CITATION.cffNone) ·
+[`QHB/CITATION.cff`](QHB/CITATION.cffNone). Кнопка **«Cite this repository»** на GitHub
+читает корневой [`CITATION.cff`](CITATION.cffNone) автоматически.
 
 ---
 
@@ -2131,17 +2131,17 @@ cd "Interactive Viz" && npm install && npm run dev                     # :3000
 
 ## Автор
 
-**Исхак Хамзатович Исаев** — GitHub [@wild8highlander](https://github.com/wild8highlander)
+**Исхак Хамзатович Исаев** — GitHub [@wild8highlander](https://github.com/wild8highlanderNone)
 *(единственный автор и мейнтейнер репозитория)*
 
-- GitHub: [@wild8highlander](https://github.com/wild8highlander) — единственный аккаунт-контрибутор
-- ORCID: [0009-0003-7299-0701](https://orcid.org/0009-0003-7299-0701)
-- Email: [aslan08_05@mail.ru](mailto:aslan08_05@mail.ru)
+- GitHub: [@wild8highlander](https://github.com/wild8highlanderNone) — единственный аккаунт-контрибутор
+- ORCID: [0009-0003-7299-0701](https://orcid.org/0009-0003-7299-0701None)
+- Email: [aslan08_05@mail.ru](mailto:aslan08_05@mail.ruNone)
 - Локация: Нальчик, Кабардино-Балкарская Республика
 
 Это **репозиторий одного автора**: все исследования, весь код, все кампании
 верификации и вся документация — работа одного автора, публикуемая исключительно
-под аккаунтом `wild8highlander` (см. также [`GOVERNANCE.md`](GOVERNANCE.md)).
+под аккаунтом `wild8highlander` (см. также [`GOVERNANCE.md`](GOVERNANCE.mdNone)).
 
 ---
 
@@ -2149,7 +2149,7 @@ cd "Interactive Viz" && npm install && npm run dev                     # :3000
 
 ## Лицензия
 
-Проект лицензирован под **Isaev Proprietary License** — см. [LICENSE](LICENSE).
+Проект лицензирован под **Isaev Proprietary License** — см. [LICENSE](LICENSENone).
 
 **Кратко:** лицензия проприетарная. Вы можете просматривать и цитировать работу
 в академических целях, но **не можете** копировать, модифицировать, распространять

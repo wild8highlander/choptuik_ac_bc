@@ -1,22 +1,22 @@
 # Auto-labeler configuration for pull requests and issues
 "math":
-  - python/src/core/**
-  - julia/src/**
-  - java-webapp/src/main/java/com/choptyuk/model/**
+  - code/python/src/core/**
+  - code/julia/src/**
+  - code/java-webapp/src/main/java/com/choptyuk/model/**
   - Interactive Viz/src/lib/compute.ts
 "visualization":
-  - python/src/visualization/**
-  - julia/src/visualization.jl
-  - java-webapp/src/main/java/com/choptyuk/service/PlotService.java
+  - code/python/src/visualization/**
+  - code/julia/src/visualization.jl
+  - code/java-webapp/src/main/java/com/choptyuk/service/PlotService.java
   - Interactive Viz/src/components/live-chart.tsx
   - Interactive Viz/src/app/simulate/**
   - Interactive Viz/src/app/structures/**
   - Interactive Viz/src/app/surfaces/**
   - Interactive Viz/src/app/qnm/**
 "reporting":
-  - python/src/reporting/**
-  - julia/src/reporting.jl
-  - java-webapp/src/main/java/com/choptyuk/service/ReportService.java
+  - code/python/src/reporting/**
+  - code/julia/src/reporting.jl
+  - code/java-webapp/src/main/java/com/choptyuk/service/ReportService.java
   - Interactive Viz/src/app/reports/**
 "ci":
   - .github/workflows/**
@@ -30,20 +30,20 @@
   - .zenodo.json
   - docs/**
 "python":
-  - python/**
+  - code/python/**
 "julia":
-  - julia/**
+  - code/julia/**
 "java":
-  - java-webapp/**
+  - code/java-webapp/**
 "web-app":
   - Interactive Viz/**
 "ligo":
-  - python/src/core/qnm.py
+  - code/python/src/core/qnm.py
   - julia/src/qnm.jl
   - java-webapp/src/main/java/com/choptyuk/model/QNMEvent.java
   - Interactive Viz/src/app/qnm/**
 "hypothesis-testing":
-  - python/src/core/hypothesis.py
+  - code/python/src/core/hypothesis.py
   - julia/src/hypothesis.jl
   - java-webapp/src/main/java/com/choptyuk/model/HypothesisConfig.java
   - Interactive Viz/src/app/hypothesis/**

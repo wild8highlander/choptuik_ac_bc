@@ -75,7 +75,9 @@ class KleinCurve:
         """Verify the defining relations A^2 = B^3 = (AB)^7 = -I.
 
         Args:
-            A, B, C: Generator matrices from self.generators().
+            A: First generator matrix from self.generators().
+            B: Second generator matrix from self.generators().
+            C: Third generator matrix from self.generators().
 
         Returns:
             Dict with boolean verification results and norms.

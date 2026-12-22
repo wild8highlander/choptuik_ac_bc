@@ -3,6 +3,11 @@
 # No paths-filter on purpose: with a filter the CI badge stays stale
 # (stuck on the last run) whenever a push touches other directories.
 # Matrix: Python 3.10/3.11/3.12 × ubuntu/macos/windows
+#
+# 2026-12 paths audit (v2.1 package): the repo was restructured — all
+# implementations now live under code/ (code/python, code/julia,
+# code/java-webapp), audit_transfer lives at code/audit_transfer, and the
+# docs site at docs/docs-site. This workflow was updated to match.
 
 name: CI
 
@@ -42,25 +47,25 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
           cache: pip
-          cache-dependency-path: python/requirements.txt
+          cache-dependency-path: code/python/requirements.txt
 
       - name: Install dependencies
-        working-directory: python
+        working-directory: code/python
         run: |
           pip install --upgrade pip
           pip install -r requirements.txt
           pip install pytest pytest-cov pytest-xdist ruff mypy
 
       - name: Lint with ruff
-        working-directory: python
+        working-directory: code/python
         run: ruff check src/ tests/ --ignore E501 || true
 
       - name: Type check with mypy
-        working-directory: python
+        working-directory: code/python
         run: mypy src/ --ignore-missing-imports || true
 
       - name: Run tests with coverage
-        working-directory: python
+        working-directory: code/python
         # NOTE: uses "\\" line continuations, which require bash. Windows
         # runners default to pwsh, where "\\" is NOT a continuation character
         # (that made all windows matrix jobs fail with exit code 1); the
@@ -78,16 +83,20 @@ jobs:
         uses: codecov/codecov-action@v4
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
-          files: python/coverage.xml
-          directory: python
+          files: code/python/coverage.xml
+          directory: code/python
           flags: python,unittests
           name: codecov-python
           fail_ci_if_error: false
           verbose: true
 
       - name: Run verification in non-interactive mode
-        working-directory: python
-        run: python run.py --mode verify --non-interactive || true
+        working-directory: code/python
+        # run.py (the CLI entry in code/python) accepts modes
+        # verify_all/verify_section/custom/interactive/figures — NOT "verify".
+        # config/run.py (the legacy non-interactive runner) accepts "verify".
+        # Use verify_all of the main CLI here.
+        run: python run.py --mode verify_all --non-interactive || true
 
   # ── Julia CI ───────────────────────────────────────────────
   julia-ci:
@@ -116,7 +125,7 @@ jobs:
       # Retry to ride out transient registry / pkg-server failures
       # (root cause of the long-standing "Julia registry issue")
       - name: Install Julia dependencies
-        working-directory: julia
+        working-directory: code/julia
         shell: bash
         run: |
           for attempt in 1 2 3; do
@@ -133,7 +142,7 @@ jobs:
           exit 1
 
       - name: Run Julia tests
-        working-directory: julia
+        working-directory: code/julia
         run: julia --project=. -e 'using Pkg; Pkg.test()'
 
   # ── Java CI ────────────────────────────────────────────────
@@ -157,7 +166,7 @@ jobs:
           cache: maven
 
       - name: Build and test
-        working-directory: java-webapp
+        working-directory: code/java-webapp
         run: mvn clean verify
 
   # ── Next.js CI ─────────────────────────────────────────────
@@ -188,7 +197,7 @@ jobs:
         working-directory: "Interactive Viz"
         run: npm run build
 
-  # ── Web dashboard (code/web) ────────────────────────────
+  # ── Web dashboard (code/web) ────────────────────────────────
   webapp-ci:
     name: Web dashboard (code/web)
     runs-on: ubuntu-latest
@@ -202,6 +211,7 @@ jobs:
         with:
           node-version: 20
           cache: npm
+          # code/web has no lockfile yet; fall back to caching the manifest
           cache-dependency-path: code/web/package.json
 
       - name: Install dependencies
@@ -234,16 +244,16 @@ jobs:
         with:
           python-version: '3.12'
           cache: pip
-          cache-dependency-path: python/requirements.txt
+          cache-dependency-path: code/python/requirements.txt
 
       - name: Install dependencies
-        working-directory: python
+        working-directory: code/python
         run: |
           pip install --upgrade pip
           pip install -r requirements.txt
 
       - name: Verify mathematical constants match reference
-        working-directory: python
+        working-directory: code/python
         run: |
           python -c "
           from src.core.choptyuk_formula import ChoptyukFormula

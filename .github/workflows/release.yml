@@ -29,24 +29,24 @@ jobs:
         with:
           python-version: ${{ env.PYTHON_VERSION }}
           cache: pip
-          cache-dependency-path: python/requirements.txt
+          cache-dependency-path: code/python/requirements.txt
 
       - name: Install build tools
         run: pip install build twine
 
       - name: Build sdist and wheel
-        working-directory: python
+        working-directory: code/python
         run: python -m build --outdir dist/
 
       - name: Verify distribution
-        working-directory: python
+        working-directory: code/python
         run: twine check dist/*
 
       - name: Upload dist artifacts
         uses: actions/upload-artifact@v4
         with:
           name: python-dist
-          path: python/dist/
+          path: code/python/dist/
           retention-days: 5
 
   # ── Run full test suite before release ─────────────────────
@@ -63,22 +63,23 @@ jobs:
         with:
           python-version: ${{ env.PYTHON_VERSION }}
           cache: pip
-          cache-dependency-path: python/requirements.txt
+          cache-dependency-path: code/python/requirements.txt
 
       - name: Install dependencies
-        working-directory: python
+        working-directory: code/python
         run: |
           pip install --upgrade pip
           pip install -r requirements.txt
           pip install pytest pytest-cov
 
       - name: Run full test suite
-        working-directory: python
+        working-directory: code/python
         run: python -m pytest tests/ -v --tb=short -x
 
       - name: Run verification
-        working-directory: python
-        run: python run.py --mode verify --non-interactive
+        working-directory: code/python
+        # run.py accepts verify_all (not "verify"); config/run.py accepts "verify".
+        run: python run.py --mode verify_all --non-interactive
 
   # ── Sign with sigstore ─────────────────────────────────────
   sign:
@@ -210,10 +211,10 @@ jobs:
         with:
           python-version: ${{ env.PYTHON_VERSION }}
           cache: pip
-          cache-dependency-path: docs-site/requirements.txt
+          cache-dependency-path: docs/docs-site/requirements.txt
 
       - name: Install MkDocs
-        run: pip install -r docs-site/requirements.txt
+        run: pip install -r docs/docs-site/requirements.txt
 
       - name: Set up mike remote
         run: |
@@ -221,7 +222,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
       - name: Deploy documentation (mike)
-        working-directory: docs-site
+        working-directory: docs/docs-site
         run: |
           VERSION="${GITHUB_REF#refs/tags/}"
           mike deploy --push --update-aliases "${VERSION#v}" latest

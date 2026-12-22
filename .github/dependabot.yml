@@ -6,7 +6,7 @@ version: 2
 updates:
   # ── Python (pip) ───────────────────────────────────────────
   - package-ecosystem: pip
-    directory: /python
+    directory: /code/python
     schedule:
       interval: weekly
       day: monday
@@ -22,7 +22,7 @@ updates:
 
   # ── Python (pip) for docs-site ─────────────────────────────
   - package-ecosystem: pip
-    directory: /docs-site
+    directory: /docs/docs-site
     schedule:
       interval: monthly
     labels:
@@ -49,7 +49,7 @@ updates:
 
   # ── Maven (Java) ───────────────────────────────────────────
   - package-ecosystem: maven
-    directory: /java-webapp
+    directory: /code/java-webapp
     schedule:
       interval: weekly
       day: wednesday

@@ -46,7 +46,8 @@ class Simulator:
             n_points: Number of points in sweep.
             lambda_D2: Dirac eigenvalue (fixed).
             k: Structural constant.
-            c4, c6: Higher-order coefficients.
+            c4: Fourth-order coefficient.
+            c6: Sixth-order coefficient.
 
         Returns:
             Dict with arrays of delta_C values and computed results.

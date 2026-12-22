@@ -14,21 +14,21 @@ Choptuik critical gravitational collapse, attacked *directly* from the Einstein 
 to black-hole thermodynamics (the Collapse–Hawking Bridge) and quark confinement
 (the Quark–Hawking Bridge).
 
-**Author & maintainer:** Ishak Khamzatovich Isaev — GitHub [@wild8highlander](https://github.com/wild8highlander) ·
-ORCID [0009-0003-7299-0701](https://orcid.org/0009-0003-7299-0701) · Nalchik, Kabardino-Balkarian Republic *(sole author of all materials)*
+**Author & maintainer:** Ishak Khamzatovich Isaev — GitHub [@wild8highlander](https://github.com/wild8highlanderNone) ·
+ORCID [0009-0003-7299-0701](https://orcid.org/0009-0003-7299-0701None) · Nalchik, Kabardino-Balkarian Republic *(sole author of all materials)*
 
 ## Badge wall
 
 **Stack & runtime**
 
 [![License: Isaev Proprietary](https://img.shields.io/badge/License-Isaev%20Proprietary-red.svg)](LICENSE)
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10+-blue.svg?logo=python&logoColor=white)](python/)
-[![Julia 1.9+](https://img.shields.io/badge/Julia-1.9+-955880.svg?logo=julia)](julia/)
-[![Java 17+](https://img.shields.io/badge/Java-17+-orange.svg?logo=openjdk)](java-webapp/)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10+-blue.svg?logo=python&logoColor=white)](code/python/)
+[![Julia 1.9+](https://img.shields.io/badge/Julia-1.9+-955880.svg?logo=julia)](code/julia/)
+[![Java 17+](https://img.shields.io/badge/Java-17+-orange.svg?logo=openjdk)](code/java-webapp/)
 [![Next.js 15 · 16](https://img.shields.io/badge/Next.js-15%20·%2016-black.svg?logo=next.js)](Interactive%20Viz/)
 [![TypeScript 5](https://img.shields.io/badge/TypeScript-5-3178C6.svg?logo=typescript&logoColor=white)](code/web/)
 [![React 19](https://img.shields.io/badge/React-19-61DAFB.svg?logo=react&logoColor=white)](Interactive%20Viz/)
-[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3-6DB33F.svg?logo=spring&logoColor=white)](java-webapp/)
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3-6DB33F.svg?logo=spring&logoColor=white)](code/java-webapp/)
 [![Docker](https://img.shields.io/badge/Docker-ready-2496ED.svg?logo=docker&logoColor=white)](docker/)
 [![Lean 4 + Mathlib](https://img.shields.io/badge/Lean%204-Mathlib-6b2c8f.svg?logo=lean&logoColor=white)](QHB/monolith/lean/)
 [![SymPy](https://img.shields.io/badge/SymPy-symbolic-3B5526.svg?logo=python&logoColor=white)](Einstein%20Direct/)
@@ -36,13 +36,13 @@ ORCID [0009-0003-7299-0701](https://orcid.org/0009-0003-7299-0701) · Nalchik, K
 
 **Quality gates**
 
-[![CI](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/ci.yml/badge.svg)](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/ci.yml)
-[![Lint](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/lint.yml/badge.svg)](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/lint.yml)
-[![Docs](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/pages.yml/badge.svg)](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/pages.yml)
-[![Periodic verify](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/periodic-verify.yml/badge.svg)](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/periodic-verify.yml)
+[![CI](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/ci.yml/badge.svgNone)](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/ci.yml)
+[![Lint](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/lint.yml/badge.svgNone)](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/lint.yml)
+[![Docs](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/pages.yml/badge.svgNone)](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/pages.yml)
+[![Periodic verify](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/periodic-verify.yml/badge.svgNone)](https://github.com/wild8highlander/choptuik_ac_bc/actions/workflows/periodic-verify.yml)
 [![Pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit&logoColor=white)](.pre-commit-config.yaml)
-[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](python/pyproject.toml)
-[![Black](https://img.shields.io/badge/code%20style-black-000000.svg?logo=python&logoColor=white)](python/pyproject.toml)
+[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](code/python/pyproject.toml)
+[![Black](https://img.shields.io/badge/code%20style-black-000000.svg?logo=python&logoColor=white)](code/python/pyproject.toml)
 [![Codecov](https://img.shields.io/badge/Coverage-Codecov-f39f37?logo=codecov)](https://codecov.io/gh/wild8highlander/choptuik_ac_bc)
 [![Security](https://img.shields.io/badge/Security-OpenSSF%20Scorecard-yellow.svg)](https://securityscorecards.dev/viewer/?uri=github.com/wild8highlander/choptuik_ac_bc)
 [![Link check](https://img.shields.io/badge/links-markdown--link--check-blueviolet)](.github/workflows/link-check.yml)
@@ -52,15 +52,15 @@ ORCID [0009-0003-7299-0701](https://orcid.org/0009-0003-7299-0701) · Nalchik, K
 [![Tests: ED](https://img.shields.io/badge/Tests%20ED-58%2F58%20%2B10-brightgreen.svg)](Einstein%20Direct/tests/)
 [![Tests: CHB](https://img.shields.io/badge/Tests%20CHB-63%2F63-brightgreen.svg)](Collapse%20Hawking%20Bridge/tests/)
 [![Tests: QHB](https://img.shields.io/badge/Tests%20QHB-154%20collected-brightgreen.svg)](QHB/tests/)
-[![Tests: monograph](https://img.shields.io/badge/Tests%20monograph-78%2F78-brightgreen.svg)](python/tests/)
-[![Julia testsets](https://img.shields.io/badge/Julia-16%20testsets-955880.svg?logo=julia)](julia/test/runtests.jl)
+[![Tests: monograph](https://img.shields.io/badge/Tests%20monograph-78%2F78-brightgreen.svg)](code/python/tests/)
+[![Julia testsets](https://img.shields.io/badge/Julia-16%20testsets-955880.svg?logo=julia)](code/julia/test/runtests.jl)
 [![Lean kernels](https://img.shields.io/badge/Lean-18%20closed-6b2c8f.svg?logo=lean&logoColor=white)](QHB/monolith/lean/)
 [![JSON verdicts](https://img.shields.io/badge/JSON%20verdicts-94-4c8bf5.svg)](Einstein%20Direct/results/)
 [![Reproducibility](https://img.shields.io/badge/rebuild-byte%20identical-success.svg)](QHB/data/rebuild_hashes.json)
 
 **Identity & community**
 
-[![DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.15152720-blue.svg?logo=zenodo)](https://doi.org/10.5281/zenodo.15152720)
+[![DOI](https://img.shields.io/badge/Zenodo-deposit%20pending-informational.svg?logo=zenodo)](https://zenodo.org/uploads/new)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--7299--0701-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-7299-0701)
 [![GitHub release](https://img.shields.io/github/v/release/wild8highlander/choptuik_ac_bc?logo=github)](https://github.com/wild8highlander/choptuik_ac_bc/releases)
 [![Release workflow](https://img.shields.io/badge/Release-sigstore%20signed-3F51B5.svg?logo=sigstore&logoColor=white)](.github/workflows/release.yml)
@@ -72,9 +72,9 @@ ORCID [0009-0003-7299-0701](https://orcid.org/0009-0003-7299-0701) · Nalchik, K
 [![Languages](https://img.shields.io/github/languages/count/wild8highlander/choptuik_ac_bc?logo=github)](#repository-map)
 
 > 🇬🇧 **Language:** this README is the English flagship. The Russian flagship is
-> [`README_ru.md`](README_ru.md) (mind maps, campaign ledgers, full glossary). Russian mirrors
-> inside packages: [`Collapse Hawking Bridge/README.ru.md`](Collapse%20Hawking%20Bridge/README.ru.md) ·
-> [`QHB/README.ru.md`](QHB/README.ru.md). Package convention is the reverse:
+> [`README_ru.md`](README_ru.mdNone) (mind maps, campaign ledgers, full glossary). Russian mirrors
+> inside packages: [`Collapse Hawking Bridge/README.ru.md`](Collapse%20Hawking%20Bridge/README.ru.mdNone) ·
+> [`QHB/README.ru.md`](QHB/README.ru.mdNone). Package convention is the reverse:
 > `README.md` — EN · `README.ru.md` — RU.
 
 > [!IMPORTANT]
@@ -94,27 +94,27 @@ ORCID [0009-0003-7299-0701](https://orcid.org/0009-0003-7299-0701) · Nalchik, K
 
 ## Table of contents
 
-- [The repository in numbers](#the-repository-in-numbers)
-- [The science in 60 seconds](#the-science-in-60-seconds) · [Key constants](#key-constants-of-the-programme)
-- [★ The three corrections and their universality](#-the-three-corrections-and-their-universality) · [Step-by-step derivations](#step-by-step-derivations) · [How the three bridges connect](#how-the-three-bridges-connect)
-- [Programme I — the monograph suite in four implementations](#programme-i--the-monograph-suite-in-four-implementations)
-- [Programme II — Einstein Direct: the direct-solution laboratory](#programme-ii--einstein-direct-the-direct-solution-laboratory)
-- [Programme III — theorems12: twenty theorem-monographs](#programme-iii--theorems12-twenty-theorem-monographs)
-- [Programme IV — Collapse Hawking Bridge](#programme-iv--collapse-hawking-bridge-v210)
-- [Programme V — QHB: the Quark–Hawking Bridge](#programme-v--qhb-the-quarkhawking-bridge-v230)
-- [Programme VI — QCD Bridge Suite (strong CP)](#programme-vi--qcd-bridge-suite-strong-cp)
-- [Programme VII — dsi_lab · Programme VIII — audit_transfer](#programme-vii--dsi-lab--programme-viii--audit-transfer)
-- [Figure gallery](#figure-gallery) · [Monographs & publications registry](#monographs--publications-registry)
-- [Documentation: site, verification dossier, notebook](#documentation-site-verification-dossier-notebook)
-- [Repository map](#repository-map) — all 21 top-level directories
-- [Infrastructure: CI/CD, Docker, Dev Container, Makefile](#infrastructure-cicd-docker-dev-container-makefile)
-- [Pipeline architectures](#pipeline-architectures) · [Report formats](#report-formats-and-verdict-styles)
-- [Project structure](#project-structure) · [Cross-language twins matrix](#the-cross-language-twins-matrix)
-- [Reproduction index: every number → command → JSON](#reproduction-index-every-number--command--json)
-- [Honesty ledger](#the-honesty-ledger-proven--confirmed--rejected--retracted)
-- [Roadmap](#roadmap) · [GitHub features map](#github-features-of-this-repository)
-- [Quick start](#quick-start) · [FAQ](#faq) · [Glossary](#glossary-of-programme-terms) · [All animations](#all-animations-of-the-repository)
-- [Citation](#citation) · [License & authorship](#license--authorship) · [Acknowledgments](#acknowledgments)
+- [The repository in numbers](#the-repository-in-numbersNone)
+- [The science in 60 seconds](#the-science-in-60-secondsNone) · [Key constants](#key-constants-of-the-programmeNone)
+- [★ The three corrections and their universality](#-the-three-corrections-and-their-universalityNone) · [Step-by-step derivations](#step-by-step-derivationsNone) · [How the three bridges connect](#how-the-three-bridges-connectNone)
+- [Programme I — the monograph suite in four implementations](#programme-i--the-monograph-suite-in-four-implementationsNone)
+- [Programme II — Einstein Direct: the direct-solution laboratory](#programme-ii--einstein-direct-the-direct-solution-laboratoryNone)
+- [Programme III — theorems12: twenty theorem-monographs](#programme-iii--theorems12-twenty-theorem-monographsNone)
+- [Programme IV — Collapse Hawking Bridge](#programme-iv--collapse-hawking-bridge-v210None)
+- [Programme V — QHB: the Quark–Hawking Bridge](#programme-v--qhb-the-quarkhawking-bridge-v230None)
+- [Programme VI — QCD Bridge Suite (strong CP)](#programme-vi--qcd-bridge-suite-strong-cpNone)
+- [Programme VII — dsi_lab · Programme VIII — audit_transfer](#programme-vii--dsi-lab--programme-viii--audit-transferNone)
+- [Figure gallery](#figure-galleryNone) · [Monographs & publications registry](#monographs--publications-registryNone)
+- [Documentation: site, verification dossier, notebook](#documentation-site-verification-dossier-notebookNone)
+- [Repository map](#repository-mapNone) — all 21 top-level directories
+- [Infrastructure: CI/CD, Docker, Dev Container, Makefile](#infrastructure-cicd-docker-dev-container-makefileNone)
+- [Pipeline architectures](#pipeline-architecturesNone) · [Report formats](#report-formats-and-verdict-stylesNone)
+- [Project structure](#project-structureNone) · [Cross-language twins matrix](#the-cross-language-twins-matrixNone)
+- [Reproduction index: every number → command → JSON](#reproduction-index-every-number--command--jsonNone)
+- [Honesty ledger](#the-honesty-ledger-proven--confirmed--rejected--retractedNone)
+- [Roadmap](#roadmapNone) · [GitHub features map](#github-features-of-this-repositoryNone)
+- [Quick start](#quick-startNone) · [FAQ](#faqNone) · [Glossary](#glossary-of-programme-termsNone) · [All animations](#all-animations-of-the-repositoryNone)
+- [Citation](#citationNone) · [License & authorship](#license--authorshipNone) · [Acknowledgments](#acknowledgmentsNone)
 
 ---
 
@@ -134,21 +134,21 @@ ORCID [0009-0003-7299-0701](https://orcid.org/0009-0003-7299-0701) · Nalchik, K
 | Independent audits | IVP-15 (CHB) · IVP-12 (QHB) · IVP-11 (legacy) · OPEN9 (ED) | blind checks outside the committed results |
 | GitHub Actions workflows | **11** | table below |
 | Runs on a phone | ✅ Termux/Android | open9 standalone + push kit |
-| License | Isaev Proprietary (individual) | [LICENSE](LICENSE) |
+| License | Isaev Proprietary (individual) | [LICENSE](LICENSENone) |
 
 ### Package navigation
 
 | Package | Version | Topic | Tests | Own README |
 |---|---|---|---|---|
-| [`python/`](python/) · [`julia/`](julia/) · [`java-webapp/`](java-webapp/) · [`Interactive Viz/`](Interactive%20Viz/) | v2.0.0 | spectral invariants, b-C/a-C corrections | 78 pytest · 16 testsets · CI | EN (in each folder) |
-| [`Einstein Direct/`](Einstein%20Direct/) | campaigns v6→v22 | critical collapse, attacked directly | 58 + 10 standalone | [README.md (RU)](Einstein%20Direct/README.md) · [README_EN.md](Einstein%20Direct/README_EN.md) |
-| [`theorems12/`](theorems12/) | 20 theorems (2026-09-30) | machine-theorem cycle | pinned by the ED suite | [README.md](theorems12/README.md) |
-| [`Collapse Hawking Bridge/`](Collapse%20Hawking%20Bridge/) | 2.1.0 (2026-10-09) | collapse → black-hole thermodynamics | 63 | [README.md](Collapse%20Hawking%20Bridge/README.md) · [README.ru.md](Collapse%20Hawking%20Bridge/README.ru.md) |
-| [`QHB/`](QHB/) | 2.3.0 (2026-10-10) | confinement → Hawking | 154 collected | [README.md](QHB/README.md) · [README.ru.md](QHB/README.ru.md) |
-| [`QCD Bridge/`](QCD%20Bridge/) + [`code/`](code/) | v3.1 (2026-08-10) | strong CP | cross-comparison in CI | [README.md](QCD%20Bridge/README.md) |
-| [`dsi_lab/`](dsi_lab/) | v2.0.0 (2026-10-12) | DSI dynamics of invariants | 51 pytest · Lean 4 · 6 languages · animations · monograph EN/RU | [README.md](dsi_lab/README.md) · [README.ru.md](dsi_lab/README.ru.md) |
-| [`audit_transfer/`](audit_transfer/) | v1.0 (2026-09) | monograph audit + closures | Python + Julia runs | [README.md](audit_transfer/README.md) |
-| [`docs-site/`](docs-site/) · [`verification/`](verification/) · [`notebooks/`](notebooks/) | — | documentation & dossier | — | [README.md](docs-site/README.md) |
+| [`python/`](code/python/None) · [`julia/`](code/julia/None) · [`java-webapp/`](code/java-webapp/None) · [`Interactive Viz/`](Interactive%20Viz/None) | v2.0.0 | spectral invariants, b-C/a-C corrections | 78 pytest · 16 testsets · CI | EN (in each folder) |
+| [`Einstein Direct/`](Einstein%20Direct/None) | campaigns v6→v22 | critical collapse, attacked directly | 58 + 10 standalone | [README.md (RU)](Einstein%20Direct/README.mdNone) · [README_EN.md](Einstein%20Direct/README_EN.mdNone) |
+| [`theorems12/`](theorems12/None) | 20 theorems (2026-09-30) | machine-theorem cycle | pinned by the ED suite | [README.md](theorems12/README.mdNone) |
+| [`Collapse Hawking Bridge/`](Collapse%20Hawking%20Bridge/None) | 2.1.0 (2026-10-09) | collapse → black-hole thermodynamics | 63 | [README.md](Collapse%20Hawking%20Bridge/README.mdNone) · [README.ru.md](Collapse%20Hawking%20Bridge/README.ru.mdNone) |
+| [`QHB/`](QHB/None) | 2.3.0 (2026-10-10) | confinement → Hawking | 154 collected | [README.md](QHB/README.mdNone) · [README.ru.md](QHB/README.ru.mdNone) |
+| [`QCD Bridge/`](QCD%20Bridge/None) + [`code/`](code/None) | v3.1 (2026-08-10) | strong CP | cross-comparison in CI | [README.md](QCD%20Bridge/README.mdNone) |
+| [`dsi_lab/`](dsi_lab/None) | v2.0.0 (2026-10-12) | DSI dynamics of invariants | 51 pytest · Lean 4 · 6 languages · animations · monograph EN/RU | [README.md](dsi_lab/README.mdNone) · [README.ru.md](dsi_lab/README.ru.mdNone) |
+| [`audit_transfer/`](code/audit_transfer/None) | v1.0 (2026-09) | monograph audit + closures | Python + Julia runs | [README.md](code/audit_transfer/README.mdNone) |
+| [`docs-site/`](docs/docs-site/None) · [`verification/`](verification/None) · [`notebooks/`](notebooks/None) | — | documentation & dossier | — | [README.md](docs/docs-site/README.mdNone) |
 
 ---
 
@@ -194,9 +194,9 @@ no-free-quarks gate, 18 closed Lean/Mathlib kernels).
 
 > [!NOTE]
 > The full "what is claimed vs what is not" layer lives in
-> [`results/RESULTS.md`](Collapse%20Hawking%20Bridge/results/RESULTS.md) (the CHB registry of
-> 21 headline numbers + honesty register), [`QHB/RESULTS.md`](QHB/RESULTS.md) (30 claims with
-> falsifiers and uncertainty budgets) and [`Einstein Direct/README_EN.md`](Einstein%20Direct/README_EN.md)
+> [`results/RESULTS.md`](Collapse%20Hawking%20Bridge/results/RESULTS.mdNone) (the CHB registry of
+> 21 headline numbers + honesty register), [`QHB/RESULTS.md`](QHB/RESULTS.mdNone) (30 claims with
+> falsifiers and uncertainty budgets) and [`Einstein Direct/README_EN.md`](Einstein%20Direct/README_EN.mdNone)
 > (a 33-section deep technical register).
 
 ---
@@ -320,10 +320,10 @@ question, not a fit.
 </table>
 
 > [!TIP]
-> All 46 animations of the repository: CHB — [`animations/en/`](Collapse%20Hawking%20Bridge/animations/en/)
-> and [`animations/ru/`](Collapse%20Hawking%20Bridge/animations/ru/) (GIF + MP4 h264, deterministic,
-> no RNG); QCD Bridge — [`QCD Bridge/animations/`](QCD%20Bridge/animations/) (9 4D animations with a
-> manifest); QHB legacy — [`QHB/legacy_v1.2.0/animations/`](QHB/legacy_v1.2.0/animations/). Every frame
+> All 46 animations of the repository: CHB — [`animations/en/`](Collapse%20Hawking%20Bridge/animations/en/None)
+> and [`animations/ru/`](Collapse%20Hawking%20Bridge/animations/ru/None) (GIF + MP4 h264, deterministic,
+> no RNG); QCD Bridge — [`QCD Bridge/animations/`](QCD%20Bridge/animations/None) (9 4D animations with a
+> manifest); QHB legacy — [`QHB/legacy_v1.2.0/animations/`](QHB/legacy_v1.2.0/animations/None). Every frame
 > is generated from committed data (`FuncAnimation`, seed fixed).
 
 ### How the three bridges connect
@@ -361,14 +361,14 @@ the common theorem cycle.
 
 | # | Programme | Directory | Highlights |
 |---|---|---|---|
-| I | **Monograph suite** (4 implementations) | [`python/`](python/) · [`julia/`](julia/) · [`java-webapp/`](java-webapp/) · [`Interactive Viz/`](Interactive%20Viz/) | Klein quartic, Dirac operator, 64 spinor structures, 7-format reports; **78** pytest + **16** Julia testsets |
-| II | **Einstein Direct** | [`Einstein Direct/`](Einstein%20Direct/) | Hilbert action → Einstein equations (10⁻⁴¹); z = 9.35 depth record; clock-pair theorem; OPEN9 closed 9/9; **58+10 tests**, 47 JSON verdicts |
-| III | **theorems12** | [`theorems12/`](theorems12/) | **20 theorem-monographs** (EN + RU, DOCX + PDF = 80 files), every statement traceable to a machine output |
-| IV | **Collapse Hawking Bridge** v2.1.0 | [`Collapse Hawking Bridge/`](Collapse%20Hawking%20Bridge/) | $M_{BH}=M_{in}\cdot\tilde f(\varepsilon)$; campaigns C1–C3b+C6; audit **IVP-15** (3 FAILs found → remediated); Page curve; CMB contact 4.5016e22 kg; **63 tests**, 7-language twins (7.08e-13), 68 hi-res figures, 14-sheet workbook |
-| V | **QHB — Quark–Hawking Bridge** v2.3.0 | [`QHB/`](QHB/) | confinement = false-vacuum escape; campaigns C1–C12; registry of **30 claims** with falsifiers; **Lean 4 / Mathlib: 18 closed kernels**, CI fails on `sorryAx`; external bounds X1–X13; Iron-QA gates; **154 collected tests** |
-| VI | **QCD Bridge Suite** (Strong CP) | [`docs/qcd_bridge/`](docs/qcd_bridge/) · [`code/`](code/) · [`QCD Bridge/`](QCD%20Bridge/) | $\bar\theta_{eff}=\delta_C\,N\langle\lambda\rangle\,\mathcal S_{GUE}=0$ (BF ≥ 99 at κ_T > 2.62); 9 sections; **55 figures + 19 4D animations**; 7-format reports × 2 engines |
-| VII | **DSI laboratory** v2.0.0 | [`dsi_lab/`](dsi_lab/) | 7 deterministic experiments + engine package `dsilab/`, **Lean 4 layer**, 6-language core, claim ledger, monograph EN/RU; findings D1 (Hurwitz tower) and E1 (GUE centering) |
-| VIII | **Audit & Transfer appendix** | [`audit_transfer/`](audit_transfer/) | monograph audit (typos E1–E7); closure $c_{K3}=1-\cos(2\pi/22)$; stability lemma Sh.3 (F ≥ n/2, sharpness 5n/7) |
+| I | **Monograph suite** (4 implementations) | [`python/`](code/python/None) · [`julia/`](code/julia/None) · [`java-webapp/`](code/java-webapp/None) · [`Interactive Viz/`](Interactive%20Viz/None) | Klein quartic, Dirac operator, 64 spinor structures, 7-format reports; **78** pytest + **16** Julia testsets |
+| II | **Einstein Direct** | [`Einstein Direct/`](Einstein%20Direct/None) | Hilbert action → Einstein equations (10⁻⁴¹); z = 9.35 depth record; clock-pair theorem; OPEN9 closed 9/9; **58+10 tests**, 47 JSON verdicts |
+| III | **theorems12** | [`theorems12/`](theorems12/None) | **20 theorem-monographs** (EN + RU, DOCX + PDF = 80 files), every statement traceable to a machine output |
+| IV | **Collapse Hawking Bridge** v2.1.0 | [`Collapse Hawking Bridge/`](Collapse%20Hawking%20Bridge/None) | $M_{BH}=M_{in}\cdot\tilde f(\varepsilon)$; campaigns C1–C3b+C6; audit **IVP-15** (3 FAILs found → remediated); Page curve; CMB contact 4.5016e22 kg; **63 tests**, 7-language twins (7.08e-13), 68 hi-res figures, 14-sheet workbook |
+| V | **QHB — Quark–Hawking Bridge** v2.3.0 | [`QHB/`](QHB/None) | confinement = false-vacuum escape; campaigns C1–C12; registry of **30 claims** with falsifiers; **Lean 4 / Mathlib: 18 closed kernels**, CI fails on `sorryAx`; external bounds X1–X13; Iron-QA gates; **154 collected tests** |
+| VI | **QCD Bridge Suite** (Strong CP) | [`docs/qcd_bridge/`](docs/qcd_bridge/None) · [`code/`](code/None) · [`QCD Bridge/`](QCD%20Bridge/None) | $\bar\theta_{eff}=\delta_C\,N\langle\lambda\rangle\,\mathcal S_{GUE}=0$ (BF ≥ 99 at κ_T > 2.62); 9 sections; **55 figures + 19 4D animations**; 7-format reports × 2 engines |
+| VII | **DSI laboratory** v2.0.0 | [`dsi_lab/`](dsi_lab/None) | 7 deterministic experiments + engine package `dsilab/`, **Lean 4 layer**, 6-language core, claim ledger, monograph EN/RU; findings D1 (Hurwitz tower) and E1 (GUE centering) |
+| VIII | **Audit & Transfer appendix** | [`audit_transfer/`](code/audit_transfer/None) | monograph audit (typos E1–E7); closure $c_{K3}=1-\cos(2\pi/22)$; stability lemma Sh.3 (F ≥ n/2, sharpness 5n/7) |
 
 > [!WARNING]
 > Status disclaimers: the QNM values are a *hypothesis-model estimate*, not a prediction;
@@ -388,10 +388,10 @@ verification (CI checks that all implementations produce the same numbers).
 
 | Implementation | Language / stack | Type | Directory | Tests |
 |---|---|---|---|---|
-| Full verification & simulation | Python 3.10+ | CLI with interactive menu | [`python/`](python/) | **78** test functions |
-| Full verification & simulation | Julia 1.9+ | REPL with interactive menu | [`julia/`](julia/) | **16** `@testset`s |
-| Web application | Java 17 + Spring Boot | REST API + Web UI (:8080) | [`java-webapp/`](java-webapp/) | CI run |
-| Interactive visualization | Next.js 15 + React 19 | Real-time dashboard (:3000) | [`Interactive Viz/`](Interactive%20Viz/) | client-side compute |
+| Full verification & simulation | Python 3.10+ | CLI with interactive menu | [`python/`](code/python/None) | **78** test functions |
+| Full verification & simulation | Julia 1.9+ | REPL with interactive menu | [`julia/`](code/julia/None) | **16** `@testset`s |
+| Web application | Java 17 + Spring Boot | REST API + Web UI (:8080) | [`java-webapp/`](code/java-webapp/None) | CI run |
+| Interactive visualization | Next.js 15 + React 19 | Real-time dashboard (:3000) | [`Interactive Viz/`](Interactive%20Viz/None) | client-side compute |
 
 All implementations share: interactive parameter configuration (including arbitrary
 precision), hypothesis testing with user-defined spinor structures, reports in
@@ -427,7 +427,7 @@ automorphism group PSL(2,7) of order 168 and a hyperbolic metric ($R=-2$). On it
 - **4D spin manifold** — $\delta_{eff}$ is conformally invariant; compatibility with
   Seiberg–Witten ($b_2^+=3>1$). **K3**: $b_2=22$, Hodge decomposition
   $b_2=h^{1,1}+2h^{2,0}=20+2=22$, Dirac index $\hat A(K3)=2$.
-- **Strong CP problem** (v3.0 extension, [Programme VI](#programme-vi--qcd-bridge-suite-strong-cp)).
+- **Strong CP problem** (v3.0 extension, [Programme VI](#programme-vi--qcd-bridge-suite-strong-cpNone)).
 
 ### Enhanced verification (v2.0)
 
@@ -443,7 +443,7 @@ automorphism group PSL(2,7) of order 168 and a hyperbolic metric ($R=-2$). On it
 
 ## Programme II — Einstein Direct: the direct-solution laboratory
 
-[`Einstein Direct/`](Einstein%20Direct/) is the core of the second research line: the
+[`Einstein Direct/`](Einstein%20Direct/None) is the core of the second research line: the
 Choptyuk problem attacked **directly** from the classical Einstein equations derived from
 the Hilbert action; every statement is machine-verified, and every negative result is a
 first-class outcome.
@@ -547,11 +547,11 @@ All machines: deterministic, BLAS = 1, JSON output with full configuration, pinn
 
 ## Programme III — theorems12: twenty theorem-monographs
 
-[`theorems12/`](theorems12/) is the carrying monograph layer: **twenty separate
+[`theorems12/`](theorems12/None) is the carrying monograph layer: **twenty separate
 monographs**, each fixing one rigorous machine theorem of the direct-solution programme as
 a self-contained document. Every theorem is published **first in English
-([`monographs_en/`](theorems12/monographs_en/)), then as a full Russian set
-([`monographs_ru/`](theorems12/monographs_ru/))** — 80 files (DOCX + PDF × 20 × 2
+([`monographs_en/`](theorems12/monographs_en/None)), then as a full Russian set
+([`monographs_ru/`](theorems12/monographs_ru/None))** — 80 files (DOCX + PDF × 20 × 2
 languages). The canonical cycle №1–12 covers the exact symbolic layer (№1–6, SymPy in
 exact arithmetic over Q(√3) and Q(π)) and the machine-certified layer (№7–12: interval
 certificates, censuses, deterministic campaigns); the supplementary series №13–20 is
@@ -563,26 +563,26 @@ traceable to a machine output.
 
 | № | Theorem | Statement (one line) | Machine | EN | RU |
 |---|---|---|---|---|---|
-| 1 | Pair clocks | Book GCD = $T_0h^2(4T_0h^2-27)/4$, $\tau^*=27/4$; brick: $\tau^*=1323/(196-\pi^2)$ — one common root, defect 0.0 | `clock_closure_t1c.py` | [pdf](theorems12/monographs_en/theorem_01_clock_pair_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_01_clock_pair_RU.pdf) |
-| 2 | Brick ladder | $\tau^*(\delta)=27/(4-\delta^2)$ exactly on **12/12** steps $\delta_k=\pi/k$; the clock is brick-invariant | `brick_scan_tick.py` | [pdf](theorems12/monographs_en/theorem_02_brick_ladder_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_02_brick_ladder_RU.pdf) |
-| 3 | Static factorization | $UV_{\xi3}=2\,R1h\,Mdef_{\xi5}$ identically; $S\cap C$ = three families; census G1–G3: 0 new branches | `global_static_search.py` | [pdf](theorems12/monographs_en/theorem_03_factorization_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_03_factorization_RU.pdf) |
-| 4 | Weight rule | The tables factor as $(\lambda+p)\ldots F$ (12/12); $M_3^TM_3=(1+\lambda^2)M_2^TM_2$, ±i are phantoms | `sympy_third_order.py` | [pdf](theorems12/monographs_en/theorem_04_weight_rule_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_04_weight_rule_RU.pdf) |
-| 5 | dd-closure | rank Uk = 9 exactly (Q(√3)); $B=[[0,-350/61],[0,0]]$ — nilpotent Jordan-2, $\delta_{mono}=0$ | `sympy_dd_closure.py` | [pdf](theorems12/monographs_en/theorem_05_dd_closure_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_05_dd_closure_RU.pdf) |
-| 6 | Flat line | The unique solution manifold through x* is the flat line: F = r = V = 0 exactly; the flow leaves S: \|D_rV\| = (39.2±0.2)·A | `march_dae_nonlinear.py` | [pdf](theorems12/monographs_en/theorem_06_flat_line_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_06_flat_line_RU.pdf) |
-| 7 | Holonomy | Holonomy admissible only diagonal; the exact family $\tau^*(\kappa)=27/(2\kappa)$; Berry closes ln τ* to +0.062% | `sympy_spectrum_tau_star.py` | [pdf](theorems12/monographs_en/theorem_07_holonomy_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_07_holonomy_RU.pdf) |
-| 8 | Identity + soft pole | $\tau^*(\delta_C)=\tau^*_{T1c}=1323/(196-\pi^2)$ — two paths, one number; the 45/8 pole is simple, coincides exactly with the root of char(2) | `sympy_center_o7.py` + `puiseux_soft_pole.py` | [pdf](theorems12/monographs_en/theorem_08_identity_pole_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_08_identity_pole_RU.pdf) |
-| 9 | Krawczyk census | Interval census: 1 IN-box at the convention point, 511 OUT-boxes; 2D slice: **OUT 100.00%** | `krawczyk_census.py` | [pdf](theorems12/monographs_en/theorem_09_krawczyk_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_09_krawczyk_RU.pdf) |
-| 10 | Structural barrier | The book elimination ideal = {0}; PSLQ zero with positive controls; π/7 is transcendental ⇒ algebraic books cannot select π/7 | `brick_selection.py` | [pdf](theorems12/monographs_en/theorem_10_barrier_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_10_barrier_RU.pdf) |
-| 11 | Depth wall | The wall is window-policy sensitive: z 1.78 → 7.20 → **8.56** (root anchor, +19%); the 4th echo peak reached | `deep_echo_v21.py` + `v22` | [pdf](theorems12/monographs_en/theorem_11_depth_wall_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_11_depth_wall_RU.pdf) |
-| 12 | Cluster of honest negatives | $\Delta_{eff}=0.611\pm0.446$ — **NOT DSS** (3.44 excluded at 6.3σ); γ = 0.109±0.105 against 0.374; mass pole M ≈ 4·du; certificate Π = I + B·T up to z = 30 | `choptuik_scaling.py` + others | [pdf](theorems12/monographs_en/theorem_12_honest_negatives_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_12_honest_negatives_RU.pdf) |
-| 13 | Spinor corrections | Exact quanta $b_C=\pi^2/98$, $a_C=\pi^5/369754$; no κ leakage into geometry; phantoms ≤ 3.10% of kπ/30 | `sympy_spinor_corrections.py` | [pdf](theorems12/monographs_en/theorem_13_spinor_corrections_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_13_spinor_corrections_RU.pdf) |
-| 14 | Figure-cycle predictor | The "pyramid–cone–bowl" cycle carries 36 compensated states inside S; return defect 0.064, period 6 | `hexcycle_dae.py` | [pdf](theorems12/monographs_en/theorem_14_hexcycle_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_14_hexcycle_RU.pdf) |
-| 15 | Second flows | Degree 22 = 9λ⁴·Q18; **0 genuine modes on the baseline** — the limit-cycle variables add no linear dynamics | `second_flows_exact.py` | [pdf](theorems12/monographs_en/theorem_15_second_flows_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_15_second_flows_RU.pdf) |
-| 16 | Ring record | The multi-zoom machine reaches **z = 9.3536** (7 Q-peaks); the Thorne bundle 0.6687 vs 2/3 in data; τ* honestly unmeasured | `grid_machine_annulus.py` | [pdf](theorems12/monographs_en/theorem_16_annulus_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_16_annulus_RU.pdf) |
-| 17 | Roberts validation | The double-null solver reproduces the exact Roberts (1984) solution with **2nd-order convergence** (errors ÷4 per grid doubling) | `roberts_test.py` | [pdf](theorems12/monographs_en/theorem_17_roberts_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_17_roberts_RU.pdf) |
-| 18 | Center hierarchy | The O1–O5 ladder derives all central amplitudes; **χ-corrections vanish at χ = 0** | `sympy_center.py` | [pdf](theorems12/monographs_en/theorem_18_center_hierarchy_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_18_center_hierarchy_RU.pdf) |
-| 19 | P4 Einstein–Hilbert closure | The cycle of forms lives inside **G = κT** (all station equations ∝ components); the 4/3 ring and the 1/3 clock are derived, not postulated | `sympy_p4_einstein_hilbert.py` | [pdf](theorems12/monographs_en/theorem_19_p4_einstein_hilbert_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_19_p4_einstein_hilbert_RU.pdf) |
-| 20 | Hilbert derivation | The whole double-null Einstein–scalar system is derived from the **Hilbert action** in one SymPy run (1.9 s); Roberts residual 4×10⁻⁴¹ | `sympy_derivation.py` | [pdf](theorems12/monographs_en/theorem_20_hilbert_derivation_EN.pdf) | [pdf](theorems12/monographs_ru/theorem_20_hilbert_derivation_RU.pdf) |
+| 1 | Pair clocks | Book GCD = $T_0h^2(4T_0h^2-27)/4$, $\tau^*=27/4$; brick: $\tau^*=1323/(196-\pi^2)$ — one common root, defect 0.0 | `clock_closure_t1c.py` | [pdf](theorems12/monographs_en/theorem_01_clock_pair_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_01_clock_pair_RU.pdfNone) |
+| 2 | Brick ladder | $\tau^*(\delta)=27/(4-\delta^2)$ exactly on **12/12** steps $\delta_k=\pi/k$; the clock is brick-invariant | `brick_scan_tick.py` | [pdf](theorems12/monographs_en/theorem_02_brick_ladder_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_02_brick_ladder_RU.pdfNone) |
+| 3 | Static factorization | $UV_{\xi3}=2\,R1h\,Mdef_{\xi5}$ identically; $S\cap C$ = three families; census G1–G3: 0 new branches | `global_static_search.py` | [pdf](theorems12/monographs_en/theorem_03_factorization_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_03_factorization_RU.pdfNone) |
+| 4 | Weight rule | The tables factor as $(\lambda+p)\ldots F$ (12/12); $M_3^TM_3=(1+\lambda^2)M_2^TM_2$, ±i are phantoms | `sympy_third_order.py` | [pdf](theorems12/monographs_en/theorem_04_weight_rule_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_04_weight_rule_RU.pdfNone) |
+| 5 | dd-closure | rank Uk = 9 exactly (Q(√3)); $B=[[0,-350/61],[0,0]]$ — nilpotent Jordan-2, $\delta_{mono}=0$ | `sympy_dd_closure.py` | [pdf](theorems12/monographs_en/theorem_05_dd_closure_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_05_dd_closure_RU.pdfNone) |
+| 6 | Flat line | The unique solution manifold through x* is the flat line: F = r = V = 0 exactly; the flow leaves S: \|D_rV\| = (39.2±0.2)·A | `march_dae_nonlinear.py` | [pdf](theorems12/monographs_en/theorem_06_flat_line_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_06_flat_line_RU.pdfNone) |
+| 7 | Holonomy | Holonomy admissible only diagonal; the exact family $\tau^*(\kappa)=27/(2\kappa)$; Berry closes ln τ* to +0.062% | `sympy_spectrum_tau_star.py` | [pdf](theorems12/monographs_en/theorem_07_holonomy_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_07_holonomy_RU.pdfNone) |
+| 8 | Identity + soft pole | $\tau^*(\delta_C)=\tau^*_{T1c}=1323/(196-\pi^2)$ — two paths, one number; the 45/8 pole is simple, coincides exactly with the root of char(2) | `sympy_center_o7.py` + `puiseux_soft_pole.py` | [pdf](theorems12/monographs_en/theorem_08_identity_pole_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_08_identity_pole_RU.pdfNone) |
+| 9 | Krawczyk census | Interval census: 1 IN-box at the convention point, 511 OUT-boxes; 2D slice: **OUT 100.00%** | `krawczyk_census.py` | [pdf](theorems12/monographs_en/theorem_09_krawczyk_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_09_krawczyk_RU.pdfNone) |
+| 10 | Structural barrier | The book elimination ideal = {0}; PSLQ zero with positive controls; π/7 is transcendental ⇒ algebraic books cannot select π/7 | `brick_selection.py` | [pdf](theorems12/monographs_en/theorem_10_barrier_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_10_barrier_RU.pdfNone) |
+| 11 | Depth wall | The wall is window-policy sensitive: z 1.78 → 7.20 → **8.56** (root anchor, +19%); the 4th echo peak reached | `deep_echo_v21.py` + `v22` | [pdf](theorems12/monographs_en/theorem_11_depth_wall_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_11_depth_wall_RU.pdfNone) |
+| 12 | Cluster of honest negatives | $\Delta_{eff}=0.611\pm0.446$ — **NOT DSS** (3.44 excluded at 6.3σ); γ = 0.109±0.105 against 0.374; mass pole M ≈ 4·du; certificate Π = I + B·T up to z = 30 | `choptuik_scaling.py` + others | [pdf](theorems12/monographs_en/theorem_12_honest_negatives_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_12_honest_negatives_RU.pdfNone) |
+| 13 | Spinor corrections | Exact quanta $b_C=\pi^2/98$, $a_C=\pi^5/369754$; no κ leakage into geometry; phantoms ≤ 3.10% of kπ/30 | `sympy_spinor_corrections.py` | [pdf](theorems12/monographs_en/theorem_13_spinor_corrections_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_13_spinor_corrections_RU.pdfNone) |
+| 14 | Figure-cycle predictor | The "pyramid–cone–bowl" cycle carries 36 compensated states inside S; return defect 0.064, period 6 | `hexcycle_dae.py` | [pdf](theorems12/monographs_en/theorem_14_hexcycle_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_14_hexcycle_RU.pdfNone) |
+| 15 | Second flows | Degree 22 = 9λ⁴·Q18; **0 genuine modes on the baseline** — the limit-cycle variables add no linear dynamics | `second_flows_exact.py` | [pdf](theorems12/monographs_en/theorem_15_second_flows_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_15_second_flows_RU.pdfNone) |
+| 16 | Ring record | The multi-zoom machine reaches **z = 9.3536** (7 Q-peaks); the Thorne bundle 0.6687 vs 2/3 in data; τ* honestly unmeasured | `grid_machine_annulus.py` | [pdf](theorems12/monographs_en/theorem_16_annulus_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_16_annulus_RU.pdfNone) |
+| 17 | Roberts validation | The double-null solver reproduces the exact Roberts (1984) solution with **2nd-order convergence** (errors ÷4 per grid doubling) | `roberts_test.py` | [pdf](theorems12/monographs_en/theorem_17_roberts_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_17_roberts_RU.pdfNone) |
+| 18 | Center hierarchy | The O1–O5 ladder derives all central amplitudes; **χ-corrections vanish at χ = 0** | `sympy_center.py` | [pdf](theorems12/monographs_en/theorem_18_center_hierarchy_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_18_center_hierarchy_RU.pdfNone) |
+| 19 | P4 Einstein–Hilbert closure | The cycle of forms lives inside **G = κT** (all station equations ∝ components); the 4/3 ring and the 1/3 clock are derived, not postulated | `sympy_p4_einstein_hilbert.py` | [pdf](theorems12/monographs_en/theorem_19_p4_einstein_hilbert_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_19_p4_einstein_hilbert_RU.pdfNone) |
+| 20 | Hilbert derivation | The whole double-null Einstein–scalar system is derived from the **Hilbert action** in one SymPy run (1.9 s); Roberts residual 4×10⁻⁴¹ | `sympy_derivation.py` | [pdf](theorems12/monographs_en/theorem_20_hilbert_derivation_EN.pdfNone) | [pdf](theorems12/monographs_ru/theorem_20_hilbert_derivation_RU.pdfNone) |
 
 </details>
 
@@ -596,7 +596,7 @@ in the same rank as the exact theorems.
 
 ## Programme IV — Collapse Hawking Bridge (v2.1.0)
 
-[`Collapse Hawking Bridge/`](Collapse%20Hawking%20Bridge/) is the encyclopaedic package
+[`Collapse Hawking Bridge/`](Collapse%20Hawking%20Bridge/None) is the encyclopaedic package
 that builds the **dimensionless bridge from critical collapse to black-hole
 thermodynamics**: the dimensionless birth profile is universal, and the scale is the only
 contribution of the initial data.
@@ -642,7 +642,7 @@ $$
 
 ### The engine from inside (2 030 lines, NumPy-only)
 
-[`engine/solver.py`](Collapse%20Hawking%20Bridge/engine/solver.py) integrates the spherical
+[`engine/solver.py`](Collapse%20Hawking%20Bridge/engine/solver.pyNone) integrates the spherical
 collapse system of a massless scalar field in double-null coordinates
 
 $$
@@ -698,7 +698,7 @@ flowchart LR
 The bridge $M_{BH}=M_{in}\cdot\tilde f(\varepsilon)$ is applied to five input scales (the
 Planck mass $m_P$, the asteroidal $10^{12}$ kg, the CMB contact $4.50\cdot10^{22}$ kg, the
 Earth mass $M_\oplus$, the solar mass $M_\odot$) and three ensemble members — the full
-15×23 matrix is in [`data/bridge/bridge_master.csv`](Collapse%20Hawking%20Bridge/data/README.md)
+15×23 matrix is in [`data/bridge/bridge_master.csv`](Collapse%20Hawking%20Bridge/data/README.mdNone)
 (23 columns: identity · geometry · thermo · radiation · curvature · comparison):
 
 | Quantity | $M_\odot$ (stellar) | $10^{12}$ kg (asteroidal) | $4.5016\cdot10^{22}$ kg (CMB) |
@@ -714,7 +714,7 @@ Earth mass $M_\oplus$, the solar mass $M_\odot$) and three ensemble members — 
 > the cross-language twins (C/C++/JS — executed and diffed at 7.08e-13 agreement); they are
 > also pinned by tests. The values for the other 12 of 15 rows of the matrix are in
 > `bridge_master.csv` and the 14-sheet workbook
-> [`bridge_workbook.xlsx`](Collapse%20Hawking%20Bridge/tables/README.md).
+> [`bridge_workbook.xlsx`](Collapse%20Hawking%20Bridge/tables/README.mdNone).
 
 <details>
 <summary><b>🖼️ Map of all 17 hi-res architectures (600 DPI, 4440×2880, ×4 variants)</b></summary>
@@ -742,7 +742,7 @@ measurement machine with all its shelves, floors and anchors:
 | hq_16 | Page detail | Page curves, τ* = 1−2^(−3/2), Haar max dev 0.0042 bits |
 | hq_17 | Roberts validation | error vs N, orders 2.03/2.09 |
 
-Paths: [`figures_hires/{en,ru}/{light,dark}/`](Collapse%20Hawking%20Bridge/figures_hires/ru/dark/) —
+Paths: [`figures_hires/{en,ru}/{light,dark}/`](Collapse%20Hawking%20Bridge/figures_hires/ru/dark/None) —
 17 files × 4 directories = 68 PNG; regeneration: `python3 scripts/hires_figures.py [--figs …]`.
 
 </details>
@@ -815,23 +815,23 @@ pre-registered before the comparisons, FAIL is a first-class documented outcome)
 All three FAIL findings were fixed in **v2.0.1** (F-1: the false A* convergence retracted;
 F-2: C3b recomputed with per-grid thresholds; F-3: honest monitoring of the C1 links) and
 aligned in **v2.1.0**. Protocol:
-[`independent_verification/PROTOCOL.md`](Collapse%20Hawking%20Bridge/independent_verification/PROTOCOL.md).
+[`independent_verification/PROTOCOL.md`](Collapse%20Hawking%20Bridge/independent_verification/PROTOCOL.mdNone).
 
 ### What is inside the package
 
 | Artifact | Volume | Path |
 |---|---|---|
-| Collapse engine (double nulls, RK2-Heun, NumPy-only) | 2 030 lines | [`engine/solver.py`](Collapse%20Hawking%20Bridge/engine/solver.py) |
-| `chbridge` package (constants, Hawking, Page, bridge, ladders, 7/7 mpmath validation) | 6 modules | [`chbridge/`](Collapse%20Hawking%20Bridge/chbridge/) |
-| 300 DPI figures (7 × RU/EN × light/dark) | 28 PNG | [`figures/`](Collapse%20Hawking%20Bridge/figures/) |
-| 600 DPI figures (17 architectures × 4 variants) | 68 PNG | [`figures_hires/`](Collapse%20Hawking%20Bridge/figures_hires/) |
-| Animations (4 plots × RU/EN, GIF + MP4) | 16 files | [`animations/`](Collapse%20Hawking%20Bridge/animations/) |
-| Excel workbook (14 sheets, computed values only) | 1 XLSX | [`tables/bridge_workbook.xlsx`](Collapse%20Hawking%20Bridge/tables/README.md) |
-| Monographs (theorems T1–T10 + encyclopaedic appendix, RU/EN × DOCX/PDF) | 8 documents | [`monograph/`](Collapse%20Hawking%20Bridge/monograph/) |
-| Data (13 CSV/JSON, byte-exact deterministic rebuild) | 13 files | [`data/bridge/`](Collapse%20Hawking%20Bridge/data/) |
-| Tests | **63** (7 files) | [`tests/`](Collapse%20Hawking%20Bridge/tests/) |
-| Cross-language twins (12 control quantities, max deviation 7.08e-13) | Python + **C · C++ · JavaScript** (VERIFIED) · **Julia · Rust · Go** (portable) | [`multilang/`](Collapse%20Hawking%20Bridge/multilang/) |
-| Provenance scripts (figures/animations/data/logo/workbook — from the verdicts) | 9 scripts | [`scripts/`](Collapse%20Hawking%20Bridge/scripts/) |
+| Collapse engine (double nulls, RK2-Heun, NumPy-only) | 2 030 lines | [`engine/solver.py`](Collapse%20Hawking%20Bridge/engine/solver.pyNone) |
+| `chbridge` package (constants, Hawking, Page, bridge, ladders, 7/7 mpmath validation) | 6 modules | [`chbridge/`](Collapse%20Hawking%20Bridge/chbridge/None) |
+| 300 DPI figures (7 × RU/EN × light/dark) | 28 PNG | [`figures/`](Collapse%20Hawking%20Bridge/figures/None) |
+| 600 DPI figures (17 architectures × 4 variants) | 68 PNG | [`figures_hires/`](Collapse%20Hawking%20Bridge/figures_hires/None) |
+| Animations (4 plots × RU/EN, GIF + MP4) | 16 files | [`animations/`](Collapse%20Hawking%20Bridge/animations/None) |
+| Excel workbook (14 sheets, computed values only) | 1 XLSX | [`tables/bridge_workbook.xlsx`](Collapse%20Hawking%20Bridge/tables/README.mdNone) |
+| Monographs (theorems T1–T10 + encyclopaedic appendix, RU/EN × DOCX/PDF) | 8 documents | [`monograph/`](Collapse%20Hawking%20Bridge/monograph/None) |
+| Data (13 CSV/JSON, byte-exact deterministic rebuild) | 13 files | [`data/bridge/`](Collapse%20Hawking%20Bridge/data/None) |
+| Tests | **63** (7 files) | [`tests/`](Collapse%20Hawking%20Bridge/tests/None) |
+| Cross-language twins (12 control quantities, max deviation 7.08e-13) | Python + **C · C++ · JavaScript** (VERIFIED) · **Julia · Rust · Go** (portable) | [`multilang/`](Collapse%20Hawking%20Bridge/multilang/None) |
+| Provenance scripts (figures/animations/data/logo/workbook — from the verdicts) | 9 scripts | [`scripts/`](Collapse%20Hawking%20Bridge/scripts/None) |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="Collapse%20Hawking%20Bridge/figures/ru/dark/fig_map.png">
@@ -853,13 +853,13 @@ aligned in **v2.1.0**. Protocol:
 > $S_{BH}=k_Bc^3A/(4G\hbar)$ with the golden CMB-contact point at 4.50×10²² kg; the Page
 > curve of the three ensemble members (near_floor 0.2877 · mid 0.2684 · saturated 1.0) with
 > the kink exactly at $\tau^*=1-2^{-3/2}$. The full set of 7 plots — in
-> [`figures/ru/`](Collapse%20Hawking%20Bridge/figures/ru/).
+> [`figures/ru/`](Collapse%20Hawking%20Bridge/figures/ru/None).
 
 ---
 
 ## Programme V — QHB: the Quark–Hawking Bridge (v2.3.0)
 
-[`QHB/`](QHB/) is the programme in which **confinement is modelled as false-vacuum
+[`QHB/`](QHB/None) is the programme in which **confinement is modelled as false-vacuum
 escape**: a three-quark system connected by a Y-shaped string with a vortex anchor
 tunnels out of the confinement valley; the tunnelling probability
 **T(0) = 9.2146×10⁻¹³** acts as the "no free quarks" gate. The package does not predict
@@ -917,7 +917,7 @@ The cosmological block of the same layer: the cooling deadline **t_death = 673·
 
 ### The claims-registry status map
 
-The registry [`data/claims.json`](QHB/data/claims.json) holds **30 claims**, each with
+The registry [`data/claims.json`](QHB/data/claims.jsonNone) holds **30 claims**, each with
 RU/EN wording, a one-line **falsifier**, a 5-field uncertainty budget (statistical ·
 systematic · model · numerical · external) and table addresses:
 
@@ -996,13 +996,13 @@ Formalization of the theorem layer T1–T20 in Lean 4 (toolchain v4.21.0, Mathli
 
 | File | Kernels | What is closed |
 |---|---|---|
-| [`QHB_T19_Mathlib.lean`](QHB/monolith/lean/QHB_T19_Mathlib.lean) | **8**, no `sorry` | the full port of T19: the charpoly of the block operator $\chi(C_0)=(\lambda^2+(2+\gamma)^2)\lambda^2(\lambda^2+3(1+2\gamma))$; the splitting identity $\nu_{tr}^2-\nu_{int}^2=(\gamma-1)^2/(2\pi)^2$; degeneration at γ = 1; the Singer threshold γ < 1/2 |
-| [`QHB_Theorems.lean`](QHB/monolith/lean/QHB_Theorems.lean) | **10** | T14_sup_lemma, T14_worst_case, T16_gamma, T17 (2 kernels), T19 (3 kernels), T20_stall_monotone (**erratum v2.3.0**: the monotonicity sign corrected), T20_cooling_deadline |
-| [`QHB_AxiomAudit.lean`](QHB/monolith/lean/QHB_AxiomAudit.lean) | audit | `#print axioms` of all **18 kernels**; **CI fails on any `sorryAx`** |
+| [`QHB_T19_Mathlib.lean`](QHB/monolith/lean/QHB_T19_Mathlib.leanNone) | **8**, no `sorry` | the full port of T19: the charpoly of the block operator $\chi(C_0)=(\lambda^2+(2+\gamma)^2)\lambda^2(\lambda^2+3(1+2\gamma))$; the splitting identity $\nu_{tr}^2-\nu_{int}^2=(\gamma-1)^2/(2\pi)^2$; degeneration at γ = 1; the Singer threshold γ < 1/2 |
+| [`QHB_Theorems.lean`](QHB/monolith/lean/QHB_Theorems.leanNone) | **10** | T14_sup_lemma, T14_worst_case, T16_gamma, T17 (2 kernels), T19 (3 kernels), T20_stall_monotone (**erratum v2.3.0**: the monotonicity sign corrected), T20_cooling_deadline |
+| [`QHB_AxiomAudit.lean`](QHB/monolith/lean/QHB_AxiomAudit.leanNone) | audit | `#print axioms` of all **18 kernels**; **CI fails on any `sorryAx`** |
 
 Build: `lake update && lake exe cache get! && lake build`, then
 `lake env lean QHB_AxiomAudit.lean`. The QHB verification layers (mermaid in
-[`QHB/README.md`](QHB/README.md)): canon v1.3.0 → extra v2.0.0 (mpmath dps=100) →
+[`QHB/README.md`](QHB/README.mdNone)): canon v1.3.0 → extra v2.0.0 (mpmath dps=100) →
 roadmap v2.1.0 (R1–R7) → analytic v2.2.0 (T19, cosmology, **5 convergence ladders**:
 time/step/volume/budget/sampling, RK4 order p = 4.0956) → github layer v2.3.0
 (Mathlib, X1–X13, Iron-QA).
@@ -1012,9 +1012,9 @@ time/step/volume/budget/sampling, RK4 order p = 4.0956) → github layer v2.3.0
 The table of external experimental bounds on kernels/strangelets — X1 (de Rújula–Glashow
 1984) through X13 (CTAO/HESS J1731-347 2025), including X9 (SQM-ISS on the ISS) and X10
 (IceCube 2025) — with row addresses in
-[`monolith/roadmap_research/roadmap_results.json`](QHB/monolith/roadmap_research/roadmap_results.json).
+[`monolith/roadmap_research/roadmap_results.json`](QHB/monolith/roadmap_research/roadmap_results.jsonNone).
 The falsifier of the whole comparative layer: a confirmed nugget candidate above any
-X-row. The **Iron-QA gates** (4 gates in [`tools/`](QHB/tools/)): `check_json` (every JSON
+X-row. The **Iron-QA gates** (4 gates in [`tools/`](QHB/tools/None)): `check_json` (every JSON
 with layer-meta) · `check_numbers` (headline numbers via dotted-path with tolerances) ·
 `check_release` (version/CHANGELOG/sums/links) · `check_lean_kernels` (no `sorry`).
 
@@ -1022,17 +1022,17 @@ with layer-meta) · `check_numbers` (headline numbers via dotted-path with toler
 
 | Artifact | Volume | Path |
 |---|---|---|
-| Canonical `qhb` package (9 modules: core, vortex, asymmetry, phase_map, claims, …) | ~1 500 lines | [`qhb/`](QHB/qhb/) |
-| Claims registry | **30 claims** (7 exact · 12 measured-law · 9 honest-negative · 1 hypothesis · 1 comparison) — each with RU/EN wording, a falsifier and a 5-field budget | [`data/claims.json`](QHB/data/claims.json) |
-| Tests | **154 collected** (63 functions, 7 files) | [`tests/`](QHB/tests/) |
-| Monograph (17 chapters + appendix A, RU/EN × PDF/DOCX) | 63/61 pp. | [`MONOGRAPH/`](QHB/MONOGRAPH/) |
-| Three-volume docs (theory/campaigns/15 steps, RU/EN) | 12 files | [`docs/monographs/`](QHB/docs/monographs/) |
-| Lean layer | 18 closed kernels | [`monolith/lean/`](QHB/monolith/lean/) |
-| Analytic layer v2.2.0 (T19 griddev 0.0 · cosmology: t_death = 673·t_c, t_lim = 4.04×10⁻¹¹, a 22-order rock · 5 ladders) | 4 scripts + 3 JSON | [`monolith/analytic_layer/`](QHB/monolith/analytic_layer/) |
-| Roadmap layer v2.1.0 (R1–R7) + extra layer v2.0.0 (dps=100, cross-version 4.18×10⁻⁵) | scripts + JSON | [`monolith/roadmap_research/`](QHB/monolith/roadmap_research/) |
-| Excel workbook (25 sheets) | 1 XLSX | [`workbook/QHB_results_v1.3.0.xlsx`](QHB/workbook/) |
-| GitHub Pages landing | index.html + banners | [`docs/index.html`](QHB/docs/index.html) |
-| Legacy snapshot v1.2.0 (11 campaigns, IVP-11, 3 animations, twins) | full package | [`legacy_v1.2.0/`](QHB/legacy_v1.2.0/) |
+| Canonical `qhb` package (9 modules: core, vortex, asymmetry, phase_map, claims, …) | ~1 500 lines | [`qhb/`](QHB/qhb/None) |
+| Claims registry | **30 claims** (7 exact · 12 measured-law · 9 honest-negative · 1 hypothesis · 1 comparison) — each with RU/EN wording, a falsifier and a 5-field budget | [`data/claims.json`](QHB/data/claims.jsonNone) |
+| Tests | **154 collected** (63 functions, 7 files) | [`tests/`](QHB/tests/None) |
+| Monograph (17 chapters + appendix A, RU/EN × PDF/DOCX) | 63/61 pp. | [`MONOGRAPH/`](QHB/MONOGRAPH/None) |
+| Three-volume docs (theory/campaigns/15 steps, RU/EN) | 12 files | [`docs/monographs/`](QHB/docs/monographs/None) |
+| Lean layer | 18 closed kernels | [`monolith/lean/`](QHB/monolith/lean/None) |
+| Analytic layer v2.2.0 (T19 griddev 0.0 · cosmology: t_death = 673·t_c, t_lim = 4.04×10⁻¹¹, a 22-order rock · 5 ladders) | 4 scripts + 3 JSON | [`monolith/analytic_layer/`](QHB/monolith/analytic_layer/None) |
+| Roadmap layer v2.1.0 (R1–R7) + extra layer v2.0.0 (dps=100, cross-version 4.18×10⁻⁵) | scripts + JSON | [`monolith/roadmap_research/`](QHB/monolith/roadmap_research/None) |
+| Excel workbook (25 sheets) | 1 XLSX | [`workbook/QHB_results_v1.3.0.xlsx`](QHB/workbook/None) |
+| GitHub Pages landing | index.html + banners | [`docs/index.html`](QHB/docs/index.htmlNone) |
+| Legacy snapshot v1.2.0 (11 campaigns, IVP-11, 3 animations, twins) | full package | [`legacy_v1.2.0/`](QHB/legacy_v1.2.0/None) |
 
 ---
 
@@ -1050,13 +1050,13 @@ because the Wigner semicircle is symmetric and zeroes $\langle\lambda\rangle$ in
 regime (verified at lattice $\kappa_T>2.62$, 95% CL, BF(GUE/Poi) ≥ 99; at the best-fit
 $\hat\kappa_T=8.45$ — BF = 510, "decisive"). No new fields, scales or symmetries are
 introduced. The full chain and the epistemic-pairing argument:
-[`docs/qcd_bridge/README.md`](docs/qcd_bridge/README.md).
+[`docs/qcd_bridge/README.md`](docs/qcd_bridge/README.mdNone).
 
 | Artifact | Content |
 |---|---|
-| Monographs | [`docs/qcd_bridge/choptyuk_qcd_bridge.pdf`](docs/qcd_bridge/choptyuk_qcd_bridge.pdf) + RU/EN DOCX in [`monograph/`](monograph/) (9 sections, ~23 MB each) |
-| [`code/`](code/) — engines | Python (canon) · Julia · Java (no external dependencies) · Next.js web — 7-format reports in each |
-| [`QCD Bridge/`](QCD%20Bridge/) — artifacts | **55 figures** (9 sections × 3D+4D × PNG 600 DPI + PDF + SVG), **19 animations** (9 MP4 + 9 GIF 4D + manifests), verification configs, sample reports in 7 formats × 2 engines |
+| Monographs | [`docs/qcd_bridge/choptyuk_qcd_bridge.pdf`](docs/qcd_bridge/choptyuk_qcd_bridge.pdfNone) + RU/EN DOCX in [`monograph/`](monograph/None) (9 sections, ~23 MB each) |
+| [`code/`](code/None) — engines | Python (canon) · Julia · Java (no external dependencies) · Next.js web — 7-format reports in each |
+| [`QCD Bridge/`](QCD%20Bridge/None) — artifacts | **55 figures** (9 sections × 3D+4D × PNG 600 DPI + PDF + SVG), **19 animations** (9 MP4 + 9 GIF 4D + manifests), verification configs, sample reports in 7 formats × 2 engines |
 | 9 sections | O_χ RMT → RMT sweep → K3 ladder → N-scaling → τ-relaxation → κ_T lattice → Cabibbo coincidence → CP chain → the CMS HIN-25-012 jet bridge |
 
 ```bash
@@ -1096,7 +1096,7 @@ PNG + PDF + SVG, a manifest with the parameters and elapsed time of every run) a
 
 ### VII. DSI laboratory — 7 deterministic experiments
 
-[`dsi_lab/`](dsi_lab/) is a self-contained package (no dependencies on the parent repo,
+[`dsi_lab/`](dsi_lab/None) is a self-contained package (no dependencies on the parent repo,
 reproducibility ~1e-13) around the dynamics of spectral invariants:
 
 | Experiment | Essence | Result |
@@ -1110,15 +1110,15 @@ reproducibility ~1e-13) around the dynamics of spectral invariants:
 | exp7 | the e ≥ 1 threshold | theorems A/B/C proven (identity 5.9e-16 on 24 000 pairs) |
 
 Artifacts: 7 JSON verdicts, 15 figures × RU/EN, 8 reports (PDF+DOCX × EN/RU),
-**51 pytest checks**, the engine package [`dsilab/`](dsi_lab/dsilab/README.md),
-the Lean 4 layer [`lean4/`](dsi_lab/lean4/README.md), the six-language core
-[`multilang/`](dsi_lab/multilang/README.md), the logo/avatars and the launch
-animations, the claim ledger [`docs/claim_ledger.md`](dsi_lab/docs/claim_ledger.md)
-and the EN/RU monographs [`monograph/`](dsi_lab/monograph/README.md).
+**51 pytest checks**, the engine package [`dsilab/`](dsi_lab/dsilab/README.mdNone),
+the Lean 4 layer [`lean4/`](dsi_lab/lean4/README.mdNone), the six-language core
+[`multilang/`](dsi_lab/multilang/README.mdNone), the logo/avatars and the launch
+animations, the claim ledger [`docs/claim_ledger.md`](dsi_lab/docs/claim_ledger.mdNone)
+and the EN/RU monographs [`monograph/`](dsi_lab/monograph/README.mdNone).
 
 ### VIII. Audit & Transfer Appendix (v1.0)
 
-[`audit_transfer/`](audit_transfer/) is the editorial-verification appendix to the
+[`audit_transfer/`](code/audit_transfer/None) is the editorial-verification appendix to the
 monographs: three results, fully machine-verified (Python + Julia, deterministic, zero
 fitting parameters):
 
@@ -1161,12 +1161,12 @@ All 513 figures of the repository are generated **from committed JSON verdicts**
 </table>
 
 > [!TIP]
-> The full sets: CHB — 7 plots × 4 variants ([`figures/ru/dark/…`](Collapse%20Hawking%20Bridge/figures/ru/dark/))
-> and 17 architectures × 4 variants in 600 DPI ([`figures_hires/`](Collapse%20Hawking%20Bridge/figures_hires/ru/dark/));
-> Einstein Direct — 10 plots ([`figures/fig_ru/`](Einstein%20Direct/figures/fig_ru/),
-> [`fig_en/`](Einstein%20Direct/figures/fig_en/)); QCD Bridge — 9 sections × 3D+4D
-> ([`QCD Bridge/figures/`](QCD%20Bridge/figures/), manifest included); QHB — 16
-> roadmap/analytics plots ([`monolith/`](QHB/monolith/)) and ~200 figures in [`QHB/docs/`](QHB/docs/).
+> The full sets: CHB — 7 plots × 4 variants ([`figures/ru/dark/…`](Collapse%20Hawking%20Bridge/figures/ru/dark/None))
+> and 17 architectures × 4 variants in 600 DPI ([`figures_hires/`](Collapse%20Hawking%20Bridge/figures_hires/ru/dark/None));
+> Einstein Direct — 10 plots ([`figures/fig_ru/`](Einstein%20Direct/figures/fig_ru/None),
+> [`fig_en/`](Einstein%20Direct/figures/fig_en/None)); QCD Bridge — 9 sections × 3D+4D
+> ([`QCD Bridge/figures/`](QCD%20Bridge/figures/None), manifest included); QHB — 16
+> roadmap/analytics plots ([`monolith/`](QHB/monolith/None)) and ~200 figures in [`QHB/docs/`](QHB/docs/None).
 
 ---
 
@@ -1177,17 +1177,17 @@ the original LaTeX/TeX sources, covers and figures):
 
 | Publication | Languages | Formats | Where |
 |---|---|---|---|
-| **"Spinor corrections b-C and a-C and the solution of the Choptyuk problem"** — the original monograph | RU · EN | DOCX + PDF + LaTeX | [`docs/monograph/`](docs/monograph/) (`Choptyuk_Monograph_*_Final` · `Braking_*_Enhanced`) |
-| **Bilingual verification monograph** — "what was verified, how, and with what verdict": the complete honest account of the programme, published **without document metadata** | RU/EN | PDF + DOCX | [`monograph/verification_monograph_bilingual.pdf`](monograph/verification_monograph_bilingual.pdf) |
-| **QCD bridge: strong CP** — the satellite monograph (9 sections) | RU · EN | DOCX (+ PDF in docs) | [`monograph/choptyuk_qcd_bridge_*.docx`](monograph/) |
-| **The 20-theorem cycle** — twenty self-contained theorem-monographs | EN + RU | DOCX + PDF × 20 × 2 = **80 files** | [`theorems12/`](theorems12/) |
-| **Einstein Direct**: campaign reports, hexcycle reports, the OPEN9 open-questions monograph | RU · EN | PDF × 2 + PDF × 2 + DOCX/PDF × 2 | [`Einstein Direct/`](Einstein%20Direct/) + [`open9/monographs/`](Einstein%20Direct/open9/monographs/) |
-| **CHB**: the theorem volume T1–T10 + the encyclopaedic appendix (13 parts) | RU · EN | DOCX + PDF × 2 × 2 = 8 documents | [`Collapse Hawking Bridge/monograph/`](Collapse%20Hawking%20Bridge/monograph/) |
-| **QHB**: the unified monograph (17 chapters) + the three-volume docs | RU · EN | PDF/DOCX × 2 + 12 files | [`QHB/MONOGRAPH/`](QHB/MONOGRAPH/) + [`QHB/docs/monographs/`](QHB/docs/monographs/) |
-| **QHB legacy v1.2.0**: theorems + appendix | RU · EN | DOCX + PDF × 2 × 2 | [`QHB/legacy_v1.2.0/monograph/`](QHB/legacy_v1.2.0/monograph/) |
-| **DSI lab**: the analytic attack + the open-problems report (+ covers) | EN · RU | PDF + DOCX × 2 × 2 | [`dsi_lab/reports/`](dsi_lab/) |
-| **Audit & Transfer**: the "Audit and Transfer" appendix + the Sh.3 lemma article | RU | PDF + LaTeX + covers | [`audit_transfer/appendix/`](audit_transfer/appendix/) · [`lemma_article/`](audit_transfer/lemma_article/) |
-| Jupyter verification notebook (18 cells, self-contained) | — | .ipynb | [`notebooks/choptyuk_verification.ipynb`](notebooks/choptyuk_verification.ipynb) |
+| **"Spinor corrections b-C and a-C and the solution of the Choptyuk problem"** — the original monograph | RU · EN | DOCX + PDF + LaTeX | [`docs/monograph/`](docs/monograph/None) (`Choptyuk_Monograph_*_Final` · `Braking_*_Enhanced`) |
+| **Bilingual verification monograph** — "what was verified, how, and with what verdict": the complete honest account of the programme, published **without document metadata** | RU/EN | PDF + DOCX | [`monograph/verification_monograph_bilingual.pdf`](monograph/verification_monograph_bilingual.pdfNone) |
+| **QCD bridge: strong CP** — the satellite monograph (9 sections) | RU · EN | DOCX (+ PDF in docs) | [`monograph/choptyuk_qcd_bridge_*.docx`](monograph/None) |
+| **The 20-theorem cycle** — twenty self-contained theorem-monographs | EN + RU | DOCX + PDF × 20 × 2 = **80 files** | [`theorems12/`](theorems12/None) |
+| **Einstein Direct**: campaign reports, hexcycle reports, the OPEN9 open-questions monograph | RU · EN | PDF × 2 + PDF × 2 + DOCX/PDF × 2 | [`Einstein Direct/`](Einstein%20Direct/None) + [`open9/monographs/`](Einstein%20Direct/open9/monographs/None) |
+| **CHB**: the theorem volume T1–T10 + the encyclopaedic appendix (13 parts) | RU · EN | DOCX + PDF × 2 × 2 = 8 documents | [`Collapse Hawking Bridge/monograph/`](Collapse%20Hawking%20Bridge/monograph/None) |
+| **QHB**: the unified monograph (17 chapters) + the three-volume docs | RU · EN | PDF/DOCX × 2 + 12 files | [`QHB/MONOGRAPH/`](QHB/MONOGRAPH/None) + [`QHB/docs/monographs/`](QHB/docs/monographs/None) |
+| **QHB legacy v1.2.0**: theorems + appendix | RU · EN | DOCX + PDF × 2 × 2 | [`QHB/legacy_v1.2.0/monograph/`](QHB/legacy_v1.2.0/monograph/None) |
+| **DSI lab**: the analytic attack + the open-problems report (+ covers) | EN · RU | PDF + DOCX × 2 × 2 | [`dsi_lab/reports/`](dsi_lab/None) |
+| **Audit & Transfer**: the "Audit and Transfer" appendix + the Sh.3 lemma article | RU | PDF + LaTeX + covers | [`audit_transfer/appendix/`](code/audit_transfer/appendix/None) · [`lemma_article/`](code/audit_transfer/lemma_article/None) |
+| Jupyter verification notebook (18 cells, self-contained) | — | .ipynb | [`notebooks/choptyuk_verification.ipynb`](notebooks/choptyuk_verification.ipynbNone) |
 
 ---
 
@@ -1195,11 +1195,11 @@ the original LaTeX/TeX sources, covers and figures):
 
 | Resource | What it is | Link |
 |---|---|---|
-| 🌐 **Documentation site** | MkDocs Material (API, tutorials: quick-start, LIGO analysis, interactive menu; mathematics: Klein quartic, K3, Dirac; development: CI/CD, releases) | [wild8highlander.github.io/choptuik_ac_bc](https://wild8highlander.github.io/choptuik_ac_bc/) · sources: [`docs-site/`](docs-site/) |
-| 📁 **Verification dossier** | a 915-line self-contained dossier of **every** verification: what is checked, by which machine, which numbers, which verdict, which caveats and the exact reproduction command | [`verification/README.md`](verification/README.md) |
-| 🏛️ **Architecture** | the mermaid diagram "theory → 4 implementations → CI/CD" | [`docs/architecture/ARCHITECTURE.md`](docs/architecture/ARCHITECTURE.md) |
-| 🔌 **REST API** | documentation of the Java web application (`/api/verify`, `/api/reports?format=…`) | [`docs/api/REST_API.md`](docs/api/REST_API.md) |
-| 📓 **Notebook** | step-by-step verification: spinor phases → Klein invariants → Dirac → the Choptuik formula → sweeps → the "computed vs reference" table | [`notebooks/`](notebooks/) |
+| 🌐 **Documentation site** | MkDocs Material (API, tutorials: quick-start, LIGO analysis, interactive menu; mathematics: Klein quartic, K3, Dirac; development: CI/CD, releases) | [wild8highlander.github.io/choptuik_ac_bc](https://wild8highlander.github.io/choptuik_ac_bc/None) · sources: [`docs-site/`](docs/docs-site/None) |
+| 📁 **Verification dossier** | a 915-line self-contained dossier of **every** verification: what is checked, by which machine, which numbers, which verdict, which caveats and the exact reproduction command | [`verification/README.md`](verification/README.mdNone) |
+| 🏛️ **Architecture** | the mermaid diagram "theory → 4 implementations → CI/CD" | [`docs/architecture/ARCHITECTURE.md`](docs/architecture/ARCHITECTURE.mdNone) |
+| 🔌 **REST API** | documentation of the Java web application (`/api/verify`, `/api/reports?format=…`) | [`docs/api/REST_API.md`](docs/api/REST_API.mdNone) |
+| 📓 **Notebook** | step-by-step verification: spinor phases → Klein invariants → Dirac → the Choptuik formula → sweeps → the "computed vs reference" table | [`notebooks/`](notebooks/None) |
 | 🗺️ **Every folder's README** | a detailed English readme in every directory (167 markdown files in the repo) | — |
 
 The site section map (`docs-site/docs/`):
@@ -1220,27 +1220,27 @@ All 21 top-level directories, their roles, stacks and entry points:
 
 | Directory | Role | Stack | Entry points / tests |
 |---|---|---|---|
-| [`python/`](python/) | Programme I, canonical implementation | Python 3.10+, NumPy/SciPy/mpmath | `python run.py` (CLI) · `pytest tests/` (78) |
-| [`julia/`](julia/) | Programme I, Julia mirror | Julia 1.9+ | `julia --project=. run.jl` · `Pkg.test()` (16 testsets) |
-| [`java-webapp/`](java-webapp/) | Programme I, web application | Java 17, Spring Boot, Thymeleaf | `mvn clean package` · `:8080` |
-| [`Interactive Viz/`](Interactive%20Viz/) | Programme I, real-time dashboard | Next.js 15, React 19, TS, Tailwind | `npm run dev` · `:3000` · 8 routes |
-| [`Einstein Direct/`](Einstein%20Direct/) | Programme II, direct-solution lab | Python + SymPy + NumPy | 60+ machines · `pytest tests/` (58+10) · 47 JSON verdicts |
-| [`theorems12/`](theorems12/) | Programme III, theorem cycle | DOCX/PDF publications | 80 files · pinned by the ED suite |
-| [`Collapse Hawking Bridge/`](Collapse%20Hawking%20Bridge/) | Programme IV | Python, NumPy-only engine | `make test validate data` · `pytest tests/` (63) |
-| [`QHB/`](QHB/) | Programme V | Python + Lean 4/Mathlib | `make all` · `pytest tests/` (154) · `lake build` (18 kernels) |
-| [`QCD Bridge/`](QCD%20Bridge/) | Programme VI artifacts | PNG/PDF/SVG + GIF/MP4 | figures manifest · configs · 7-format reports × 2 engines |
-| [`code/`](code/) | Programme VI engines | Python · Julia · Java · Next.js | `code/python/run.py --config …` · CI cross-comparison |
-| [`docs/qcd_bridge/`](docs/qcd_bridge/) | Programme VI monograph + JSON | PDF/TeX + JSON | `choptyuk_qcd_bridge.pdf` · honesty/lattice JSON |
-| [`dsi_lab/`](dsi_lab/) | Programme VII | Python + Lean 4 + C/C++/JS/Rust/Go/Julia | `make verify` (test + validate + run) · 7 JSON verdicts · `dsilab.validate` 13/13 |
-| [`audit_transfer/`](audit_transfer/) | Programme VIII | Python + Julia | `python3 audit_transfer/python/run_all.py` |
-| [`docs/`](docs/) | monographs (80 MB), architecture, REST API | DOCX/PDF/MD | `docs/monograph/` · `ARCHITECTURE.md` |
-| [`monograph/`](monograph/) | bilingual verification monograph + QCD DOCX | PDF/DOCX | metadata-free editions |
-| [`docs-site/`](docs-site/) | MkDocs Material site | mkdocs + MathJax | `mkdocs serve` · deployed by `pages.yml` |
-| [`verification/`](verification/) | the verification dossier | MD (915 lines) | claim → command → JSON index |
-| [`notebooks/`](notebooks/) | Jupyter verification | .ipynb (18 cells) | self-contained |
-| [`scripts/`](scripts/) | repo-level runners + QCD helpers | Python/Bash | `run_all.sh` · `run_verify.sh` · `run_viz.sh` |
-| [`docker/`](docker/) | container stack | Dockerfile + Compose | 3 services: verify · viz · webapp |
-| [`assets/`](assets/) · [`assets_logo/`](assets_logo/) | root logo (light/dark, PNG+SVG) + README charts | PNG/SVG | generator `make_root_logo.py` |
+| [`python/`](code/python/None) | Programme I, canonical implementation | Python 3.10+, NumPy/SciPy/mpmath | `python run.py` (CLI) · `pytest tests/` (78) |
+| [`julia/`](code/julia/None) | Programme I, Julia mirror | Julia 1.9+ | `julia --project=. run.jl` · `Pkg.test()` (16 testsets) |
+| [`java-webapp/`](code/java-webapp/None) | Programme I, web application | Java 17, Spring Boot, Thymeleaf | `mvn clean package` · `:8080` |
+| [`Interactive Viz/`](Interactive%20Viz/None) | Programme I, real-time dashboard | Next.js 15, React 19, TS, Tailwind | `npm run dev` · `:3000` · 8 routes |
+| [`Einstein Direct/`](Einstein%20Direct/None) | Programme II, direct-solution lab | Python + SymPy + NumPy | 60+ machines · `pytest tests/` (58+10) · 47 JSON verdicts |
+| [`theorems12/`](theorems12/None) | Programme III, theorem cycle | DOCX/PDF publications | 80 files · pinned by the ED suite |
+| [`Collapse Hawking Bridge/`](Collapse%20Hawking%20Bridge/None) | Programme IV | Python, NumPy-only engine | `make test validate data` · `pytest tests/` (63) |
+| [`QHB/`](QHB/None) | Programme V | Python + Lean 4/Mathlib | `make all` · `pytest tests/` (154) · `lake build` (18 kernels) |
+| [`QCD Bridge/`](QCD%20Bridge/None) | Programme VI artifacts | PNG/PDF/SVG + GIF/MP4 | figures manifest · configs · 7-format reports × 2 engines |
+| [`code/`](code/None) | Programme VI engines | Python · Julia · Java · Next.js | `code/python/run.py --config …` · CI cross-comparison |
+| [`docs/qcd_bridge/`](docs/qcd_bridge/None) | Programme VI monograph + JSON | PDF/TeX + JSON | `choptyuk_qcd_bridge.pdf` · honesty/lattice JSON |
+| [`dsi_lab/`](dsi_lab/None) | Programme VII | Python + Lean 4 + C/C++/JS/Rust/Go/Julia | `make verify` (test + validate + run) · 7 JSON verdicts · `dsilab.validate` 13/13 |
+| [`audit_transfer/`](code/audit_transfer/None) | Programme VIII | Python + Julia | `python3 audit_transfer/python/run_all.py` |
+| [`docs/`](docs/None) | monographs (80 MB), architecture, REST API | DOCX/PDF/MD | `docs/monograph/` · `ARCHITECTURE.md` |
+| [`monograph/`](monograph/None) | bilingual verification monograph + QCD DOCX | PDF/DOCX | metadata-free editions |
+| [`docs-site/`](docs/docs-site/None) | MkDocs Material site | mkdocs + MathJax | `mkdocs serve` · deployed by `pages.yml` |
+| [`verification/`](verification/None) | the verification dossier | MD (915 lines) | claim → command → JSON index |
+| [`notebooks/`](notebooks/None) | Jupyter verification | .ipynb (18 cells) | self-contained |
+| [`scripts/`](scripts/None) | repo-level runners + QCD helpers | Python/Bash | `run_all.sh` · `run_verify.sh` · `run_viz.sh` |
+| [`docker/`](docker/None) | container stack | Dockerfile + Compose | 3 services: verify · viz · webapp |
+| [`assets/`](assets/None) · [`assets_logo/`](assets_logo/None) | root logo (light/dark, PNG+SVG) + README charts | PNG/SVG | generator `make_root_logo.py` |
 
 ---
 
@@ -1260,7 +1260,7 @@ All 21 top-level directories, their roles, stacks and entry points:
 | `stale.yml` | daily | auto-stale for stalled issues/PRs |
 | `greeting.yml` | issues/PR opened | greets new contributors |
 | `labeler.yml` | PR/issues | auto-labeling by paths and titles |
-| `link-check.yml` | push/PR on `*.md`, monthly | markdown-link-check (config: [`mlc_config.json`](.github/mlc_config.json)) |
+| `link-check.yml` | push/PR on `*.md`, monthly | markdown-link-check (config: [`mlc_config.json`](.github/mlc_config.jsonNone)) |
 
 ### Reproducibility — one command away
 
@@ -1274,28 +1274,28 @@ make docker-run   # the full run through Docker
 
 | Mechanism | Details |
 |---|---|
-| **Docker Compose (3 services)** | [`docker/docker-compose.yml`](docker/): `python-verify` (3.12-slim + OpenBLAS), `interactive-viz` (node:20, :3000), `java-webapp` (maven + temurin 17, :8080) |
-| **Dev Container** | ubuntu-22.04 with preinstalled Python 3.12 (+JupyterLab), Julia 1.10, Java 17, Node 20; ports 3000/8080/8888; VS Code extensions; [`.devcontainer/`](.devcontainer/) |
+| **Docker Compose (3 services)** | [`docker/docker-compose.yml`](docker/None): `python-verify` (3.12-slim + OpenBLAS), `interactive-viz` (node:20, :3000), `java-webapp` (maven + temurin 17, :8080) |
+| **Dev Container** | ubuntu-22.04 with preinstalled Python 3.12 (+JupyterLab), Julia 1.10, Java 17, Node 20; ports 3000/8080/8888; VS Code extensions; [`.devcontainer/`](.devcontainer/None) |
 | **Pre-commit (15 hooks)** | ruff + ruff-format, mypy, prettier, markdownlint, shellcheck, check-yaml/json/toml, detect-private-key, **no-commit-to-branch main**, 1 MB file limit |
 | **Dependabot (5 ecosystems)** | pip ×2 (python + docs-site), npm (Interactive Viz), maven (java-webapp), github-actions |
 | **BLAS discipline** | every numerical machine pins BLAS threads = 1: multithreaded LAPACK shuffles the near-critical bisection and breaks reproducibility |
-| **Zenodo DOI** | a permanent DOI archive of every release: [10.5281/zenodo.15152720](https://doi.org/10.5281/zenodo.15152720) |
-| **Read the Docs** | config [.readthedocs.yaml](.readthedocs.yaml) (Sphinx) |
-| **Codecov** | 80% target (project and patch), 5 components ([codecov.yml](codecov.yml)) |
+| **Zenodo DOI** | a permanent DOI archive of every release: [DOI: to be assigned by Zenodo on first upload](https://zenodo.org/uploads/newNone) |
+| **Read the Docs** | config [.readthedocs.yaml](.readthedocs.yamlNone) (Sphinx) |
+| **Codecov** | 80% target (project and patch), 5 components ([codecov.yml](codecov.ymlNone)) |
 
 ### The four implementations in detail (Programme I)
 
 | Implementation | Inside |
 |---|---|
-| [`python/`](python/) | `src/` — 6 layers: **core** (klein_curve, spinor_phases, dirac_operator, choptyuk_formula, surfaces, hypothesis, qnm, enhanced_verification) · **verification** (verify_all, verify_enhanced) · **simulation** (δ_C, λ₁ sweeps) · **visualization** (600 DPI + PDF) · **reporting** (7 formats) · **ui** (interactive menu); `config/` + 3 presets (standard, high_precision, ligo_analysis); **78 test functions** |
-| [`julia/`](julia/) | 13 `src/` modules (a full mirror) + the umbrella `ChoptyukSpinor.jl`; the `run.jl` CLI; **16 `@testset`s** in `test/runtests.jl`; config + presets |
-| [`java-webapp/`](java-webapp/) | Spring Boot 17, port 8080; **4 controllers** (Web, Verification, Enhanced, Report) · **4 services** (Verification, Simulation, Plot, Report) · **10 models** (KleinCurve, SpinorPhases, DiracOperator, ChoptyukFormula, K3Surface, TyukovskyEquation, EinsteinQNMCorrection, QNMEvent, SurfaceSpec, HypothesisConfig); Thymeleaf pages dashboard/verify/simulate/hypothesis/reports; Apache Commons Math + JFreeChart + iText + POI |
-| [`Interactive Viz/`](Interactive%20Viz/) | Next.js 15 + React 19 + TypeScript + Tailwind + recharts + mathjs; **8 routes**: `/` (dashboard) · `/verify` · `/simulate` · `/hypothesis` · `/qnm` · `/surfaces` · `/structures` (64 structures) · `/enhanced` (K3, Tyukovsky, GR QNM); components live-chart, metric-card, parameter-slider, verification-status; everything is computed client-side (`src/lib/compute.ts`) |
+| [`python/`](code/python/None) | `src/` — 6 layers: **core** (klein_curve, spinor_phases, dirac_operator, choptyuk_formula, surfaces, hypothesis, qnm, enhanced_verification) · **verification** (verify_all, verify_enhanced) · **simulation** (δ_C, λ₁ sweeps) · **visualization** (600 DPI + PDF) · **reporting** (7 formats) · **ui** (interactive menu); `config/` + 3 presets (standard, high_precision, ligo_analysis); **78 test functions** |
+| [`julia/`](code/julia/None) | 13 `src/` modules (a full mirror) + the umbrella `ChoptyukSpinor.jl`; the `run.jl` CLI; **16 `@testset`s** in `test/runtests.jl`; config + presets |
+| [`java-webapp/`](code/java-webapp/None) | Spring Boot 17, port 8080; **4 controllers** (Web, Verification, Enhanced, Report) · **4 services** (Verification, Simulation, Plot, Report) · **10 models** (KleinCurve, SpinorPhases, DiracOperator, ChoptyukFormula, K3Surface, TyukovskyEquation, EinsteinQNMCorrection, QNMEvent, SurfaceSpec, HypothesisConfig); Thymeleaf pages dashboard/verify/simulate/hypothesis/reports; Apache Commons Math + JFreeChart + iText + POI |
+| [`Interactive Viz/`](Interactive%20Viz/None) | Next.js 15 + React 19 + TypeScript + Tailwind + recharts + mathjs; **8 routes**: `/` (dashboard) · `/verify` · `/simulate` · `/hypothesis` · `/qnm` · `/surfaces` · `/structures` (64 structures) · `/enhanced` (K3, Tyukovsky, GR QNM); components live-chart, metric-card, parameter-slider, verification-status; everything is computed client-side (`src/lib/compute.ts`) |
 
 ### The "Ink & Gold" figure design system
 
 All plots of the repository follow one style (the module
-[`scripts/figstyle.py`](Collapse%20Hawking%20Bridge/scripts/figstyle.py)):
+[`scripts/figstyle.py`](Collapse%20Hawking%20Bridge/scripts/figstyle.pyNone)):
 
 - **dark theme**: background `#0d0b08`, ink `#f2ead8`, gold `#d4af37`; **light**: background
   `#faf6ec`, ink `#1c1a15`, gold `#a8811c`;
@@ -1326,12 +1326,12 @@ All plots of the repository follow one style (the module
 
 | Task | Where | Difficulty |
 |---|---|---|
-| reproduce any number of the reproduction index and diff the JSON | [the index](#reproduction-index-every-number--command--json) | ★ |
-| run the CHB Julia/Rust/Go twins and diff the 12 quantities | [`multilang/`](Collapse%20Hawking%20Bridge/multilang/) | ★★ |
-| build the QHB Lean layer and check the absence of `sorryAx` | [`monolith/lean/`](QHB/monolith/lean/) | ★★ |
+| reproduce any number of the reproduction index and diff the JSON | [the index](#reproduction-index-every-number--command--jsonNone) | ★ |
+| run the CHB Julia/Rust/Go twins and diff the 12 quantities | [`multilang/`](Collapse%20Hawking%20Bridge/multilang/None) | ★★ |
+| build the QHB Lean layer and check the absence of `sorryAx` | [`monolith/lean/`](QHB/monolith/lean/None) | ★★ |
 | re-check p = 0.879±0.050 (the floor law) with an independent fit | IVP-12 CHB | ★★★ |
 | translate a package README into English or Russian | any package | ★★ |
-| new X-rows of the QHB external bounds (X14+) with web confirmation | [`roadmap_research/`](QHB/monolith/roadmap_research/) | ★★ |
+| new X-rows of the QHB external bounds (X14+) with web confirmation | [`roadmap_research/`](QHB/monolith/roadmap_research/None) | ★★ |
 
 ---
 
@@ -1782,24 +1782,24 @@ where (useful as a checklist when forking/cloning):
 | Feature | State | Where |
 |---|---|---|
 | **README formatting** | Mermaid (mindmap + flowchart + timeline), KaTeX ($$…$$), alerts `[!NOTE]/[!TIP]/[!IMPORTANT]/[!WARNING]`, `<details>`, `<picture>` dark/light, HTML tables, anchors, badge wall (40+ badges) | this file |
-| **Actions (11 workflows)** | CI matrix 3 OS × 3 Python, lint, Pages, Release (sigstore), Scorecard, periodic-verify, stale, greeting, labeler, link-check, verify-audit-transfer | [`.github/workflows/`](.github/workflows/) |
-| **Issue templates (7)** | Bug Report / Feature Request / Research Question (YAML) + New Surface / Verification Discrepancy (MD), blank issues disabled, contact links to Discussions | [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE/) |
-| **Discussion templates (3)** | New Mathematical Result · Q&A · Verification Discrepancy Report | [`.github/DISCUSSION_TEMPLATE/`](.github/DISCUSSION_TEMPLATE/) |
-| **PR template** | change-type checkboxes + a "Verification Impact" block (4 levels of verification impact + Changed Constants) | [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md) |
-| **Release notes config** | auto-categories of releases (breaking / theorems / campaigns / docs / infra) — moved to `.github/release.yml` where GitHub reads it | [`.github/release.yml`](.github/release.yml) |
-| **CODEOWNERS** | the single owner of all paths | [`CODEOWNERS`](CODEOWNERS) |
-| **SUPPORT / GOVERNANCE** | where to get help; the sole-maintainer model | [`SUPPORT.md`](SUPPORT.md) · [`GOVERNANCE.md`](GOVERNANCE.md) |
-| **CONTRIBUTING / Code of Conduct** | contribution guidelines; community standards | [`CONTRIBUTING.md`](CONTRIBUTING.md) · [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) |
-| **FUNDING** | GitHub Sponsors + Zenodo/DOI | [`.github/FUNDING.yml`](.github/FUNDING.yml) |
-| **CITATION.cff** | machine-readable citation (enables the "Cite this repository" button) | [`CITATION.cff`](CITATION.cff) |
-| **Zenodo DOI** | versioned snapshots of every release | [10.5281/zenodo.15152720](https://doi.org/10.5281/zenodo.15152720) |
-| **SECURITY.md** | the security policy (computational errors → a Verification Discrepancy issue) | [`SECURITY.md`](SECURITY.md) |
-| **GitHub Pages** | the MkDocs Material site + the online demo | [wild8highlander.github.io/choptuik_ac_bc](https://wild8highlander.github.io/choptuik_ac_bc/) |
-| **Dependabot** | 5 ecosystems: pip ×2, npm (Interactive Viz), maven, github-actions | [`.github/dependabot.yml`](.github/dependabot.yml) |
-| **Auto-labels** | path-based + title-based configs | [`.github/labeler/`](.github/labeler/) |
-| **Code quality** | pre-commit (15 hooks), markdownlint config (`.markdownlint.jsonc` + `.markdownlintignore`), Codecov (80%), editorconfig | [`.pre-commit-config.yaml`](.pre-commit-config.yaml) |
-| **Containers** | Dev Container (4 languages) + Docker Compose (3 services) | [`.devcontainer/`](.devcontainer/) · [`docker/`](docker/) |
-| **.zenodo.json** | machine-readable deposit metadata | [`.zenodo.json`](.zenodo.json) |
+| **Actions (11 workflows)** | CI matrix 3 OS × 3 Python, lint, Pages, Release (sigstore), Scorecard, periodic-verify, stale, greeting, labeler, link-check, verify-audit-transfer | [`.github/workflows/`](.github/workflows/None) |
+| **Issue templates (7)** | Bug Report / Feature Request / Research Question (YAML) + New Surface / Verification Discrepancy (MD), blank issues disabled, contact links to Discussions | [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE/None) |
+| **Discussion templates (3)** | New Mathematical Result · Q&A · Verification Discrepancy Report | [`.github/DISCUSSION_TEMPLATE/`](.github/DISCUSSION_TEMPLATE/None) |
+| **PR template** | change-type checkboxes + a "Verification Impact" block (4 levels of verification impact + Changed Constants) | [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.mdNone) |
+| **Release notes config** | auto-categories of releases (breaking / theorems / campaigns / docs / infra) — moved to `.github/release.yml` where GitHub reads it | [`.github/release.yml`](.github/release.ymlNone) |
+| **CODEOWNERS** | the single owner of all paths | [`CODEOWNERS`](CODEOWNERSNone) |
+| **SUPPORT / GOVERNANCE** | where to get help; the sole-maintainer model | [`SUPPORT.md`](SUPPORT.mdNone) · [`GOVERNANCE.md`](GOVERNANCE.mdNone) |
+| **CONTRIBUTING / Code of Conduct** | contribution guidelines; community standards | [`CONTRIBUTING.md`](CONTRIBUTING.mdNone) · [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.mdNone) |
+| **FUNDING** | GitHub Sponsors + Zenodo/DOI | [`.github/FUNDING.yml`](.github/FUNDING.ymlNone) |
+| **CITATION.cff** | machine-readable citation (enables the "Cite this repository" button) | [`CITATION.cff`](CITATION.cffNone) |
+| **Zenodo DOI** | versioned snapshots of every release | [DOI: to be assigned by Zenodo on first upload](https://zenodo.org/uploads/newNone) |
+| **SECURITY.md** | the security policy (computational errors → a Verification Discrepancy issue) | [`SECURITY.md`](SECURITY.mdNone) |
+| **GitHub Pages** | the MkDocs Material site + the online demo | [wild8highlander.github.io/choptuik_ac_bc](https://wild8highlander.github.io/choptuik_ac_bc/None) |
+| **Dependabot** | 5 ecosystems: pip ×2, npm (Interactive Viz), maven, github-actions | [`.github/dependabot.yml`](.github/dependabot.ymlNone) |
+| **Auto-labels** | path-based + title-based configs | [`.github/labeler/`](.github/labeler/None) |
+| **Code quality** | pre-commit (15 hooks), markdownlint config (`.markdownlint.jsonc` + `.markdownlintignore`), Codecov (80%), editorconfig | [`.pre-commit-config.yaml`](.pre-commit-config.yamlNone) |
+| **Containers** | Dev Container (4 languages) + Docker Compose (3 services) | [`.devcontainer/`](.devcontainer/None) · [`docker/`](docker/None) |
+| **.zenodo.json** | machine-readable deposit metadata | [`.zenodo.json`](.zenodo.jsonNone) |
 | **Social preview** | use `assets/logo/choptyuk_banner_dark.png` (Settings → Social preview); the round avatar source is `assets/logo/choptyuk_avatar_1024.png` | `assets/logo/` |
 | **Suggested topics** | `gravitation`, `numerical-relativity`, `critical-phenomena`, `qcd`, `lean4`, `julia`, `numpy`, `verification` | Settings → General → Topics |
 
@@ -1864,11 +1864,11 @@ token preflight check).
 
 | Stack | Minimum | Where the pins live |
 |---|---|---|
-| Python | 3.10+, numpy≥1.24, scipy≥1.10, mpmath≥1.3 | [`python/requirements.txt`](python/requirements.txt) · `Einstein Direct` deps inline |
-| Julia | 1.9+ (Project compat `julia = "1.9"`), JSON, Plots | [`julia/Project.toml`](julia/Project.toml) |
-| Java | 17+, Maven, Spring Boot 3 | [`java-webapp/pom.xml`](java-webapp/pom.xml) |
-| Node | 20 LTS, Next.js 15 (dashboard) / Next.js 16 (code/web) | [`Interactive Viz/package.json`](Interactive%20Viz/package.json) · [`code/web/package.json`](code/web/package.json) |
-| Lean | 4.21.0 + Mathlib (toolchain pinned) | [`QHB/monolith/lean/lean-toolchain`](QHB/monolith/lean/lean-toolchain) |
+| Python | 3.10+, numpy≥1.24, scipy≥1.10, mpmath≥1.3 | [`python/requirements.txt`](code/python/requirements.txtNone) · `Einstein Direct` deps inline |
+| Julia | 1.9+ (Project compat `julia = "1.9"`), JSON, Plots | [`julia/Project.toml`](code/julia/Project.tomlNone) |
+| Java | 17+, Maven, Spring Boot 3 | [`java-webapp/pom.xml`](code/java-webapp/pom.xmlNone) |
+| Node | 20 LTS, Next.js 15 (dashboard) / Next.js 16 (code/web) | [`Interactive Viz/package.json`](Interactive%20Viz/package.jsonNone) · [`code/web/package.json`](code/web/package.jsonNone) |
+| Lean | 4.21.0 + Mathlib (toolchain pinned) | [`QHB/monolith/lean/lean-toolchain`](QHB/monolith/lean/lean-toolchainNone) |
 
 > [!TIP]
 > The Docker variant of the whole stack: `docker compose -f docker/docker-compose.yml up`
@@ -1919,7 +1919,7 @@ Lean/Mathlib — theorems T1–T20, the pair clocks, the factorizations); **(2) 
 measurements** with budgets (A*, the floor, the echo, the QHB gap); **(3) literature
 comparisons** (γ_Ch, Δ ≈ 3.44 — not fits); **(4) hypotheses** (the QNM factor, strong CP,
 the septinial hypothesis) — always labelled and equipped with falsifiers. The registry is
-in the [honesty ledger](#the-honesty-ledger-proven--confirmed--rejected--retracted).
+in the [honesty ledger](#the-honesty-ledger-proven--confirmed--rejected--retractedNone).
 </details>
 
 <details>
@@ -1947,8 +1947,8 @@ machines.
 
 **A:** The most valuable contribution is **reproducing** the numbers (the Verification
 Discrepancy template) and independent re-checks of the machines. The process is in
-[CONTRIBUTING.md](CONTRIBUTING.md), the governance model is in
-[GOVERNANCE.md](GOVERNANCE.md), help is in [SUPPORT.md](SUPPORT.md). PRs pass the same CI
+[CONTRIBUTING.md](CONTRIBUTING.mdNone), the governance model is in
+[GOVERNANCE.md](GOVERNANCE.mdNone), help is in [SUPPORT.md](SUPPORT.mdNone). PRs pass the same CI
 and the CODEOWNERS review.
 </details>
 
@@ -1956,17 +1956,17 @@ and the CODEOWNERS review.
 <summary><b>Q: Why is the main README in Russian, not English?</b></summary>
 
 **A:** The author is a Russian speaker, and the flagship README is written in his working
-language ([`README_ru.md`](README_ru.md)); this English file is the international
+language ([`README_ru.md`](README_ru.mdNone)); this English file is the international
 showcase. Inside the packages the convention is reversed:
-[`README.md`](Collapse%20Hawking%20Bridge/README.md) — EN,
-[`README.ru.md`](Collapse%20Hawking%20Bridge/README.ru.md) — the RU mirror; the scientific
+[`README.md`](Collapse%20Hawking%20Bridge/README.mdNone) — EN,
+[`README.ru.md`](Collapse%20Hawking%20Bridge/README.ru.mdNone) — the RU mirror; the scientific
 terms in both languages are unified by the glossary below.
 </details>
 
 <details>
 <summary><b>Q: Can I use this in my own work?</b></summary>
 
-**A:** Viewing, citing and academic reference — yes ([LICENSE](LICENSE), Isaev
+**A:** Viewing, citing and academic reference — yes ([LICENSE](LICENSENone), Isaev
 Proprietary). Copying, modification, distribution and commercial use — only with the
 author's written permission. For citing individual packages use their own `CITATION.cff`
 (the "Cite this repository" button on GitHub reads the root file automatically).
@@ -2006,12 +2006,12 @@ author's written permission. For citing individual packages use their own `CITAT
 
 | Plot | Format | Languages | What it shows | Where |
 |---|---|---|---|---|
-| **anim_01_evaporation** | GIF + MP4 h264 | RU · EN | the Page transition: M(t) = M₀(1−t/t_evap)^(1/3), the phase changes exactly at τ* = 1−2^(−3/2) | [CHB/ru](Collapse%20Hawking%20Bridge/animations/ru/) · [en](Collapse%20Hawking%20Bridge/animations/en/) |
+| **anim_01_evaporation** | GIF + MP4 h264 | RU · EN | the Page transition: M(t) = M₀(1−t/t_evap)^(1/3), the phase changes exactly at τ* = 1−2^(−3/2) | [CHB/ru](Collapse%20Hawking%20Bridge/animations/ru/None) · [en](Collapse%20Hawking%20Bridge/animations/en/None) |
 | **anim_02_bifurcation** | GIF + MP4 | RU · EN | the birth of the f̃(ε) bifurcation over 13 committed runs + the line ε½ = 4.86e-3 | same |
 | **anim_03_slowdown** | GIF + MP4 | RU · EN | the critical slowdown v_qmax along ln ε, the fit v = a + b·ln ε (b = −0.0334) | same |
 | **anim_04_floor_law** | GIF + MP4 | RU · EN | three per-grid floors (0.0155 / 8.575e-3 / 4.245e-3) land one after another + the (13±1)/N guide | same |
-| **fig_s1…s9_*_4d_anim** | GIF + MP4 | EN | the 9 QCD-bridge sections in 4D evolution (O_χ spectrum → RMT sweep → K3 ladder → … → the jet bridge) | [QCD Bridge/animations](QCD%20Bridge/animations/) |
-| **3 legacy QHB animations** | GIF + MP4 | RU · EN | the gap, the phase map, the tunnelling window of the v1.2.0 edition | [QHB/legacy_v1.2.0/animations](QHB/legacy_v1.2.0/animations/) |
+| **fig_s1…s9_*_4d_anim** | GIF + MP4 | EN | the 9 QCD-bridge sections in 4D evolution (O_χ spectrum → RMT sweep → K3 ladder → … → the jet bridge) | [QCD Bridge/animations](QCD%20Bridge/animations/None) |
+| **3 legacy QHB animations** | GIF + MP4 | RU · EN | the gap, the phase map, the tunnelling window of the v1.2.0 edition | [QHB/legacy_v1.2.0/animations](QHB/legacy_v1.2.0/animations/None) |
 
 All animations are deterministic (`FuncAnimation`, no RNG), generated by scripts from
 committed data (`make_animations.py` CHB; `generate_animations_4d.py` QCD Bridge) and do
@@ -2045,24 +2045,24 @@ For the verification programme — the bilingual verification monograph:
 ```
 
 For individual packages — their own `CITATION.cff`:
-[`Collapse Hawking Bridge/CITATION.cff`](Collapse%20Hawking%20Bridge/CITATION.cff) ·
-[`QHB/CITATION.cff`](QHB/CITATION.cff). The **"Cite this repository"** button on GitHub
-reads the root [`CITATION.cff`](CITATION.cff) automatically.
+[`Collapse Hawking Bridge/CITATION.cff`](Collapse%20Hawking%20Bridge/CITATION.cffNone) ·
+[`QHB/CITATION.cff`](QHB/CITATION.cffNone). The **"Cite this repository"** button on GitHub
+reads the root [`CITATION.cff`](CITATION.cffNone) automatically.
 
-Zenodo DOI: [10.5281/zenodo.15152720](https://doi.org/10.5281/zenodo.15152720) ·
-machine-readable metadata: [`CITATION.cff`](CITATION.cff).
+Zenodo DOI: [DOI: to be assigned by Zenodo on first upload](https://zenodo.org/uploads/newNone) ·
+machine-readable metadata: [`CITATION.cff`](CITATION.cffNone).
 
 ---
 
 ## License & authorship
 
-**Isaev Proprietary License** — see [LICENSE](LICENSE): you may view and cite the work
+**Isaev Proprietary License** — see [LICENSE](LICENSENone): you may view and cite the work
 for academic reference, but you may NOT copy, modify, distribute, or use it commercially
 without the author's written permission. This is a **single-author repository** — all
 research, code, verification campaigns and documentation are the work of
-Ishak Khamzatovich Isaev ([@wild8highlander](https://github.com/wild8highlander));
-governance model: [GOVERNANCE.md](GOVERNANCE.md) · support: [SUPPORT.md](SUPPORT.md) ·
-contributing: [CONTRIBUTING.md](CONTRIBUTING.md) · conduct: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+Ishak Khamzatovich Isaev ([@wild8highlander](https://github.com/wild8highlanderNone));
+governance model: [GOVERNANCE.md](GOVERNANCE.mdNone) · support: [SUPPORT.md](SUPPORT.mdNone) ·
+contributing: [CONTRIBUTING.md](CONTRIBUTING.mdNone) · conduct: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.mdNone).
 
 ---
 

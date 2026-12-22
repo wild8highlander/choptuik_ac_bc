@@ -27,7 +27,7 @@ coverage:
         if_not_found: success
 
 ignore:
-  - "python/tests/.*"
+  - "code/python/tests/.*"
   - "python/src/__init__.py"
   - "python/setup.py"
   - "scripts/.*"

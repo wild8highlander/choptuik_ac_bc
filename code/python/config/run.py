@@ -14,8 +14,9 @@ import logging
 import sys
 from pathlib import Path
 
-# Ensure src is importable
-sys.path.insert(0, str(Path(__file__).parent))
+# Ensure src is importable — this file lives in config/, so the package
+# root (one level up) is what has to go on sys.path.
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from src.reporting.report_writer import ReportWriter
 from src.simulation.simulator import Simulator
@@ -51,7 +52,7 @@ def run_non_interactive(args):
 
     # Load preset if provided
     if args.preset:
-        preset_file = Path(__file__).parent / "presets" / f"{args.preset}.json"
+        preset_file = Path(__file__).resolve().parent.parent / "presets" / f"{args.preset}.json"
         if preset_file.exists():
             with open(preset_file) as f:
                 json.load(f)

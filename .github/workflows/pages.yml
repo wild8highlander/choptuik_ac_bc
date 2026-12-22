@@ -8,8 +8,8 @@ on:
   push:
     branches: [main]
     paths:
-      - 'docs-site/**'
-      - 'python/src/**'
+      - 'docs/docs-site/**'
+      - 'code/python/src/**'
       - '.github/workflows/pages.yml'
   workflow_dispatch:  # Allow manual trigger
 
@@ -42,25 +42,25 @@ jobs:
         with:
           python-version: ${{ env.PYTHON_VERSION }}
           cache: pip
-          cache-dependency-path: docs-site/requirements.txt
+          cache-dependency-path: docs/docs-site/requirements.txt
 
       - name: Install Python package
         run: |
           pip install --upgrade pip
-          pip install -e python/
+          pip install -e code/python/
 
       - name: Install MkDocs and plugins
         run: |
-          pip install -r docs-site/requirements.txt
+          pip install -r docs/docs-site/requirements.txt
 
       - name: Build documentation site
-        working-directory: docs-site
+        working-directory: docs/docs-site
         run: mkdocs build
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: docs-site/site
+          path: docs/docs-site/site
 
   # ── Deploy job ─────────────────────────────────────────────
   deploy:
